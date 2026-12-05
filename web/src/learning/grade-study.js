@@ -16,12 +16,12 @@ export function markStudyWord(progress,row,result,storage=globalThis.localStorag
  try{storage.setItem(STUDY_KEY,JSON.stringify(progress));return true;}catch{return false;}
 }
 const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n;};
-export function renderGradeStudy(root,rows,grade,back){
+export function renderGradeStudy(root,rows,grade,back,options={}){
  const progress=readStudyProgress(),queue=selectStudyWords(rows,progress);let index=0,known=0,review=0,saveFailed=false;
- const head=el('section','daily-pagehead'),exit=el('button','ghost','등급별 어휘로 돌아가기');exit.type='button';exit.onclick=back;head.append(el('span','daily-kicker','STUDY'),el('h1','',grade+'등급 어휘 학습'),el('p','','뜻을 먼저 떠올리고 확인한 뒤, 스스로 학습 상태를 표시해요.'),exit);
+ const head=el('section','daily-pagehead'),exit=el('button','ghost',options.backLabel||'등급별 어휘로 돌아가기');exit.type='button';exit.onclick=back;head.append(el('span','daily-kicker','STUDY'),el('h1','',options.title||grade+'등급 어휘 학습'),el('p','','뜻을 먼저 떠올리고 확인한 뒤, 스스로 학습 상태를 표시해요.'),exit);
  const card=el('section','daily-library grade-study');root.replaceChildren(head,card);
  function draw(){
-  card.replaceChildren();if(index>=queue.length){card.append(el('h2','','학습 완료'),el('p','',queue.length+'개 어휘 · 알고 있어요 '+known+'개 · 복습할래요 '+review+'개'),el('p','note','자기 평가 기록이며 실제 어휘력 점수는 아니에요.'));if(saveFailed)card.append(el('p','note','이 기기에 기록을 저장하지 못했어요.'));const again=el('button','primary','등급별 어휘로 돌아가기');again.onclick=back;card.append(again);return;}
+  card.replaceChildren();if(index>=queue.length){card.append(el('h2','','학습 완료'),el('p','',queue.length+'개 어휘 · 알고 있어요 '+known+'개 · 복습할래요 '+review+'개'),el('p','note','자기 평가 기록이며 실제 어휘력 점수는 아니에요.'));if(saveFailed)card.append(el('p','note','이 기기에 기록을 저장하지 못했어요.'));const again=el('button','primary',options.backLabel||'등급별 어휘로 돌아가기');again.onclick=back;card.append(again);return;}
   const w=queue[index],indicator=el('p','daily-listcount',(index+1)+' / '+queue.length),meter=el('progress','grade-study-progress');meter.max=queue.length;meter.value=index;meter.setAttribute('aria-label','학습 진행률');
   const term=el('h2','grade-study-word',w.word);const detail=el('p','muted',[w.homonym&&w.homonym!=='0'?'동형어 '+w.homonym:'',w.pos,w.origin].filter(Boolean).join(' · '));
   const reveal=el('button','primary','뜻 확인하기');reveal.type='button';const definition=el('div','grade-study-definition hidden');definition.append(el('h3','','뜻풀이'),el('p','',w.definition));definition.style.whiteSpace='pre-line';
