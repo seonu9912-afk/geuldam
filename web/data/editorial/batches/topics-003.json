@@ -1,7 +1,7 @@
 {
   "id": "topics-003",
   "owner": "codex-initial",
-  "state": "in-review",
+  "state": "verified",
   "sourceIds": [
     36018,
     22664,
@@ -121,6 +121,1122 @@
     10410,
     10423
   ],
-  "reviews": [],
-  "lessons": []
+  "reviews": [
+    {
+      "sourceId": 36018,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T14",
+      "reason": "문제의 상태를 살핀 뒤 필요한 대책을 실제로 행한다는 점에서 막연한 대응과 구별한다."
+    },
+    {
+      "sourceId": 22664,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T04",
+      "reason": "갈등 당사자들이 협력해 의견을 나누는 행위와 합의에 도달한 결과를 가른다."
+    },
+    {
+      "sourceId": 27933,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T19",
+      "reason": "글에 드러나 있는 조건과 독자가 추론해야 하는 조건을 설명하는 데 쓴다."
+    },
+    {
+      "sourceId": 21473,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T12",
+      "reason": "확인한 단서를 바탕으로 잠정적인 판단을 내리는 뜻을 단정과 구별한다. 통계적 추정은 다른 뜻이다."
+    },
+    {
+      "sourceId": 21757,
+      "senseIndex": 0,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T05",
+      "reason": "논거와 결론의 관계가 이치에 맞는지 평가하는 일반 뜻을 익힌다. 형식 논리의 타당성과 구별해 사례에 적용한다."
+    },
+    {
+      "sourceId": 33178,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T31",
+      "reason": "잎의 세포 안에서 광합성이 이루어지는 구조를 색소인 엽록소와 구별한다."
+    },
+    {
+      "sourceId": 22604,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T23",
+      "reason": "다른 법률의 근거가 되는 국가의 기본 법규를 가리킨다. 제도와 기본권을 함께 읽는 단계에 둔다."
+    },
+    {
+      "sourceId": 29169,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T23",
+      "reason": "국회가 만든 법률에 따른 정치 원리를 이해한다. 중국 고대 사상의 뜻은 따로 본다."
+    },
+    {
+      "sourceId": 24320,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T23",
+      "reason": "여러 사람이 함께 의논하는 과정으로 읽는다. 이미 형성된 대중 의견인 여론과 비교한다."
+    },
+    {
+      "sourceId": 31402,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "선정",
+      "topic": "S3-T14",
+      "reason": "초기 인류가 사냥으로 식량을 얻던 생활을 농경과 대조하여 역사 지문을 이해한다."
+    },
+    {
+      "sourceId": 21917,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "선정",
+      "topic": "S3-T14",
+      "reason": "나라를 다스리는 활동을 나타내어 역사 속 왕과 지배 집단의 역할을 설명한다."
+    },
+    {
+      "sourceId": 22633,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T25",
+      "reason": "기존 헌정 질서의 범위를 벗어나 정치·사회 제도의 기초를 바꾸는 뜻을 같은 질서 안에서 제도를 고치는 개혁과 비교한다."
+    },
+    {
+      "sourceId": 35307,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T24",
+      "reason": "욕구를 충족하는 물건을 재화라 하고 용역과 나누어 경제 기사를 읽는다."
+    },
+    {
+      "sourceId": 33695,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T24",
+      "reason": "눈에 보이는 물건과 달리 생산·소비에 필요한 서비스를 제공하는 활동을 구별한다."
+    },
+    {
+      "sourceId": 25162,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T24",
+      "reason": "이자 또는 이자의 비율을 가리키는 금융 용어로 차입·예금과 선택의 관계를 설명한다."
+    },
+    {
+      "sourceId": 22809,
+      "senseIndex": 0,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "두 통화의 교환 비율이 바뀔 때 일정한 외화 대금의 원화 환산액이 달라지는 과정을 해석한다."
+    },
+    {
+      "sourceId": 75,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T01",
+      "reason": "무엇이 살에 살짝 스칠 때의 감각을 표현한다. 무엇을 하고 싶어 참기 어렵다는 뜻과 구별한다."
+    },
+    {
+      "sourceId": 1317,
+      "senseIndex": 2,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T01",
+      "reason": "살을 찌르는 듯이 느낀 통증을 보호자에게 구체적으로 말할 수 있다."
+    },
+    {
+      "sourceId": 2816,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "보류",
+      "topic": "S1-T01",
+      "reason": "쓰리고 아린 느낌의 차이가 1단계 문장만으로 충분히 드러나는지 비교한다. 속쓰림과 마음의 고통도 다른 뜻이다."
+    },
+    {
+      "sourceId": 18844,
+      "senseIndex": 0,
+      "stage": 2,
+      "decision": "선정",
+      "topic": "S2-T05",
+      "reason": "매운 음식을 맛본 뒤 혀끝에서 느끼는 변화를 자세히 관찰하여 기술한다."
+    },
+    {
+      "sourceId": 3775,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T01",
+      "reason": "오래 앉았다 일어날 때 다리의 감각이 둔해진 경험을 표현한다."
+    },
+    {
+      "sourceId": 10520,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T01",
+      "reason": "찬바람을 맞은 손이 차갑게 느껴지는 장면을 짚어 몸의 상태를 말한다."
+    },
+    {
+      "sourceId": 18498,
+      "senseIndex": 1,
+      "stage": 2,
+      "decision": "보류",
+      "topic": "S2-T05",
+      "reason": "찌르는 듯한 통증을 뜻하는 따갑다와 가깝다. 상처의 느낌을 구별할 용례가 필요한지 비교한다."
+    },
+    {
+      "sourceId": 33791,
+      "senseIndex": 1,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T01",
+      "reason": "머리나 다친 부위가 되풀이해 쑤시는 느낌을 알려 줄 수 있다. 군중이 들끓는 첫 뜻과 분리한다."
+    },
+    {
+      "sourceId": 9976,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T01",
+      "reason": "오래 움직인 뒤 근육이 피로해 몸을 움직이기 어려운 상태를 설명한다."
+    },
+    {
+      "sourceId": 22,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T07",
+      "reason": "피부를 자꾸 긁고 싶은 증상을 보호자에게 구체적으로 알리는 건강 표현이다. 간지럽다와 겹치는 감각 중에서 증상 전달에 초점을 둔다."
+    },
+    {
+      "sourceId": 1318,
+      "senseIndex": 2,
+      "stage": 1,
+      "decision": "제외",
+      "topic": "S1-T01",
+      "reason": "찔리거나 꼬집힌 느낌은 선정한 따갑다로 표현할 수 있어 별도 핵심어로 반복할 필요가 작다."
+    },
+    {
+      "sourceId": 13142,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "제외",
+      "topic": "S1-T01",
+      "reason": "간지러운 감각의 되풀이를 나타내는 말이다. 대표 감각어 간지럽다에서 표현한 내용을 다시 편성할 필요가 낮다."
+    },
+    {
+      "sourceId": 7538,
+      "senseIndex": 2,
+      "stage": 2,
+      "decision": "선정",
+      "topic": "S2-T01",
+      "reason": "휴식 전후를 비교해 몸이 가볍고 상쾌해진 상태를 표현한다. 물건의 무게 뜻과 구별한다."
+    },
+    {
+      "sourceId": 5968,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T14",
+      "reason": "굳고 억센 사물의 상태를 천이나 종이에 빗대어 표현한다. 사람의 태도를 가리키는 뜻과 구분한다."
+    },
+    {
+      "sourceId": 928,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T14",
+      "reason": "빛이 아름답고 황홀한 모습을 나타내는 사전 뜻에 한정한다. 빛이 세서 보기 어렵다는 감각으로 바꾸어 연결하지 않는다."
+    },
+    {
+      "sourceId": 7493,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T01",
+      "reason": "멀리서 본 윤곽이나 들리는 소리가 분명하지 않은 경험을 묘사한다."
+    },
+    {
+      "sourceId": 39972,
+      "senseIndex": 0,
+      "stage": 5,
+      "decision": "보류",
+      "topic": "S5-T08",
+      "reason": "햇빛이 흐릿하다는 별도 동형어다. 문학 작품에서 일반적인 희미하다와 구별해 가르칠 근거를 확인한다."
+    },
+    {
+      "sourceId": 1378,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T01",
+      "reason": "가까이에서 잘 보이거나 분명하게 들린 감각을 희미하다와 대비해 말한다."
+    },
+    {
+      "sourceId": 936,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T11",
+      "reason": "눈으로 볼 수 있는 가까운 곳을 자기 몸을 기준으로 가리킨다. 가까운 장래의 뜻은 분리한다."
+    },
+    {
+      "sourceId": 25012,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "보류",
+      "topic": "S4-T05",
+      "reason": "밖에 소리를 내는 물체가 없는데 잡음이 들리는 상태다. 건강 지문에 필요한지, 일반적 감각 표현으로 충분한지 비교한다."
+    },
+    {
+      "sourceId": 3379,
+      "senseIndex": 2,
+      "stage": 2,
+      "decision": "보류",
+      "topic": "S2-T11",
+      "reason": "누가 종을 울리는 상황과 종이 울리는 상황의 표현을 비교할 수 있다. 두 동형어를 따로 학습할 필요를 검토한다."
+    },
+    {
+      "sourceId": 11168,
+      "senseIndex": 1,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T01",
+      "reason": "소리가 벽에 반사되어 퍼져 들리는 경험을 빈 방이나 복도의 소리로 설명한다."
+    },
+    {
+      "sourceId": 1292,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T13",
+      "reason": "내가 소리를 듣는 행동과 소리가 저절로 알아차려지는 상황을 대화 속에서 구별한다."
+    },
+    {
+      "sourceId": 1293,
+      "senseIndex": 1,
+      "stage": 3,
+      "decision": "보류",
+      "topic": "S3-T13",
+      "reason": "다른 사람이 듣도록 하는 뜻의 사동사다. 일상에서 더 일반적인 들려주다와 비교해 문법 회차 배치를 판단한다."
+    },
+    {
+      "sourceId": 8958,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "제외",
+      "topic": "S3-T13",
+      "reason": "남의 손에 무엇을 가지게 한다는 뜻은 듣는 감각과 관계없다. 널리 쓰는 사동 표현을 우선한다."
+    },
+    {
+      "sourceId": 15417,
+      "senseIndex": 0,
+      "stage": 2,
+      "decision": "보류",
+      "topic": "S2-T01",
+      "reason": "병에 걸린다는 뜻의 별도 동사다. 생활 건강 표현 병에 걸리다와 별도 선정이 필요한지 살핀다."
+    },
+    {
+      "sourceId": 7384,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T01",
+      "reason": "세지 않고 기분 좋게 느껴지는 냄새의 성질을 산책 장면 등에서 말한다."
+    },
+    {
+      "sourceId": 275,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T07",
+      "reason": "볶은 깨나 참기름에서 느낄 수 있는 맛과 냄새를 구체적으로 표현한다.",
+      "repeatReason": "음식의 감각을 나타내는 고유어와 수사 기관에 처벌을 구하는 告訴는 뜻·학습 활동이 다르다."
+    },
+    {
+      "sourceId": 7904,
+      "senseIndex": 1,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T23",
+      "reason": "피해자가 범죄 사실을 신고해 처벌을 구하는 절차로 신고나 민사 소송과 구별한다.",
+      "repeatReason": "음식의 감각을 나타내는 고유어와 수사 기관에 처벌을 구하는 告訴는 뜻·학습 활동이 다르다."
+    },
+    {
+      "sourceId": 17035,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T07",
+      "reason": "생선 등에서 나는 특징적인 냄새와 맛을 가리켜 음식에 대한 경험을 설명한다."
+    },
+    {
+      "sourceId": 15750,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T01",
+      "reason": "연기에서 나는 약간 맵고 싸한 냄새를 향긋하다와 대비해 표현한다."
+    },
+    {
+      "sourceId": 4810,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T09",
+      "reason": "꽃에서 맡을 수 있는 좋은 냄새를 생물의 특징을 관찰하는 표현에 연결한다."
+    },
+    {
+      "sourceId": 835,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "제외",
+      "topic": "S1-T01",
+      "reason": "냄새 자체는 일상에서 이미 자주 쓰는 기본말이다. 향긋하다·매캐하다 등 성질을 나누는 말을 우선한다."
+    },
+    {
+      "sourceId": 8085,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T07",
+      "reason": "숭늉·된장국 같은 음식에서 나는 맛과 냄새를 나타낸다. 이야기의 맛을 표현하는 뜻과 구별한다."
+    },
+    {
+      "sourceId": 8302,
+      "senseIndex": 0,
+      "stage": 2,
+      "decision": "선정",
+      "topic": "S2-T05",
+      "reason": "살갗이나 털이 윤기 없이 거친 모양을 관찰해 기술하는 데 쓴다. 성격을 뜻하는 것으로 확장하지 않는다."
+    },
+    {
+      "sourceId": 9693,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T01",
+      "reason": "손으로 만졌을 때 거칠지 않고 부드러운 느낌을 말한다. 사람의 태도를 가리키는 뜻과 구별한다."
+    },
+    {
+      "sourceId": 4323,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T14",
+      "reason": "물기가 조금 남아 젖은 상태를 마른 상태와 비교해 묘사한다."
+    },
+    {
+      "sourceId": 1750,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T14",
+      "reason": "물건이나 몸이 저절로 밀려 나가는 표면의 성질을 생활 속에서 표현한다."
+    },
+    {
+      "sourceId": 7596,
+      "senseIndex": 0,
+      "stage": 2,
+      "decision": "선정",
+      "topic": "S2-T06",
+      "reason": "하나에서 나누어진 각각의 부분을 가리켜 분류 결과를 설명한다. 문학 갈래라는 뜻은 뒤 단계에서 다룬다."
+    },
+    {
+      "sourceId": 6870,
+      "senseIndex": 0,
+      "stage": 2,
+      "decision": "제외",
+      "topic": "S2-T06",
+      "reason": "분류 결과를 일컫는 말로 이미 익숙하고 같은 회차의 갈래와 학습 기능이 겹친다."
+    },
+    {
+      "sourceId": 64,
+      "senseIndex": 1,
+      "stage": 2,
+      "decision": "선정",
+      "topic": "S2-T06",
+      "reason": "여러 대상의 특징을 하나하나 따로 설명할 때 쓰는 부사 용법에 초점을 둔다."
+    },
+    {
+      "sourceId": 380,
+      "senseIndex": 0,
+      "stage": 2,
+      "decision": "보류",
+      "topic": "S2-T06",
+      "reason": "기준으로 나눈다는 뜻에서 분류하다와 겹친다. 전체를 부분으로 나누는 별도 장면이 필요한지 비교한다."
+    },
+    {
+      "sourceId": 1694,
+      "senseIndex": 5,
+      "stage": 2,
+      "decision": "선정",
+      "topic": "S2-T06",
+      "reason": "끈으로 매는 뜻에서 벗어나 특징이 같은 것들을 한곳에 모은다는 뜻을 분류 활동에 적용한다."
+    },
+    {
+      "sourceId": 738,
+      "senseIndex": 1,
+      "stage": 2,
+      "decision": "선정",
+      "topic": "S2-T06",
+      "reason": "섞인 것들을 기준에 따라 갈라놓는 뜻을 나눗셈이나 몫의 분배와 구별한다."
+    },
+    {
+      "sourceId": 9819,
+      "senseIndex": 0,
+      "stage": 2,
+      "decision": "선정",
+      "topic": "S2-T06",
+      "reason": "종류별로 가르는 활동을 정확한 교과 동사로 표현하며 분류 결과를 설명한다."
+    },
+    {
+      "sourceId": 1675,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T09",
+      "reason": "함께 모여 있는 동물을 한 무리라고 부르며 주변 생물의 모습을 표현한다.",
+      "repeatReason": "함께 움직이는 집단을 가리키는 고유어와 정도나 이치에 어긋남을 가리키는 無理를 구별한다."
+    },
+    {
+      "sourceId": 5697,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "선정",
+      "topic": "S3-T09",
+      "reason": "이치에 맞지 않거나 정도가 지나친 해결 시도를 무리라고 판단하는 표현을 익힌다. 수학 뜻과 가른다.",
+      "repeatReason": "함께 움직이는 집단을 가리키는 고유어와 정도나 이치에 어긋남을 가리키는 無理를 구별한다."
+    },
+    {
+      "sourceId": 12640,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T11",
+      "reason": "자리를 알려 줄 때 한곳에 모였음을 표현한다. '그런데'라는 담화 표지와 다른 뜻이다."
+    },
+    {
+      "sourceId": 22416,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "보류",
+      "topic": "S4-T19",
+      "reason": "앞 내용에 다른 내용을 덧붙이는 접속 표현이다. 현대 글에서 그런데와 구별해 학습할 필요를 점검한다."
+    },
+    {
+      "sourceId": 39039,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "보류",
+      "topic": "S3-T10",
+      "reason": "집 밖의 트인 곳을 뜻하는 동형어는 이야기의 생활 장면에서 나타난다. 대표 어휘로 삼을 활용도를 더 살핀다."
+    },
+    {
+      "sourceId": 1326,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T11",
+      "reason": "물건이 한곳에 섞이지 않고 떨어져 놓인 위치를 주변 사물로 설명한다."
+    },
+    {
+      "sourceId": 34073,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "선정",
+      "topic": "S3-T06",
+      "reason": "둘 사이의 정도나 양상이 비슷한 점을 가리킨다. 두 대상에 함께 나타나는 특징을 뜻하는 공통점과 비교해 자료를 읽는다."
+    },
+    {
+      "sourceId": 7980,
+      "senseIndex": 0,
+      "stage": 2,
+      "decision": "제외",
+      "topic": "S2-T06",
+      "reason": "두루 통한다는 뜻은 앞 회차의 공통점에서 이미 다룬다. 교재의 별도 핵심 슬롯은 중복된다."
+    },
+    {
+      "sourceId": 7230,
+      "senseIndex": 0,
+      "stage": 2,
+      "decision": "선정",
+      "topic": "S2-T05",
+      "reason": "한 대상만의 성질을 관찰해 묘사하는 기준으로 쓰인다. 한 번에 보이는 여러 특징과 비교한다."
+    },
+    {
+      "sourceId": 13233,
+      "senseIndex": 0,
+      "stage": 2,
+      "decision": "선정",
+      "topic": "S2-T06",
+      "reason": "모은 집단 안에서도 하나씩 따로 살피는 상태를 묶음 전체와 대비한다."
+    },
+    {
+      "sourceId": 8922,
+      "senseIndex": 0,
+      "stage": 2,
+      "decision": "선정",
+      "topic": "S2-T06",
+      "reason": "분류하기 전 서로 다른 물건들이 어지럽게 섞인 상태를 설명하고 기준을 적용할 출발점으로 삼는다."
+    },
+    {
+      "sourceId": 2438,
+      "senseIndex": 0,
+      "stage": 2,
+      "decision": "선정",
+      "topic": "S2-T17",
+      "reason": "둘 이상의 것이 한데 합쳐지는 뜻을 물질을 섞어 보는 관찰에 쓴다. 말과 행동의 비유 뜻을 가른다."
+    },
+    {
+      "sourceId": 259,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T04",
+      "reason": "여러 개에서 내가 원하는 하나를 뽑는 생활 행동을 설명한다. 고르게 퍼져 있다는 형용사와 다르다.",
+      "repeatReason": "동사는 여럿 중에서 선택하는 행동, 형용사는 차이 없이 일정한 모습을 나타낸다."
+    },
+    {
+      "sourceId": 260,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T14",
+      "reason": "높낮이나 크기가 차이 없이 일정한 모습을 묘사한다. 선택한다는 뜻의 동사와 구별한다.",
+      "repeatReason": "동사는 여럿 중에서 선택하는 행동, 형용사는 차이 없이 일정한 모습을 나타낸다."
+    },
+    {
+      "sourceId": 9333,
+      "senseIndex": 1,
+      "stage": 3,
+      "decision": "선정",
+      "topic": "S3-T15",
+      "reason": "나라 사이에 물품을 사고파는 상황을 지역 간 매매와 구분해 경제생활을 설명한다."
+    },
+    {
+      "sourceId": 16021,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "제외",
+      "topic": "S3-T15",
+      "reason": "무역에 업종을 덧붙인 뜻이라 나라 간 거래라는 핵심과 겹친다. 산업 분류 자료에서 참고한다."
+    },
+    {
+      "sourceId": 13888,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T26",
+      "reason": "국가 간 물자 교환을 지역적 관계와 연결한다. 거래 자체는 초등의 무역에서 배운다."
+    },
+    {
+      "sourceId": 38223,
+      "senseIndex": 0,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "정부 간 무역 관계를 설명하는 통상 지문에서 협정과 관세 조치를 읽는 데 쓰인다.",
+      "repeatReason": "通商은 국가 간 무역, 通常은 일반적으로라는 범위 표시다. 같은 표기의 두 쓰임을 다른 글에서 익힌다."
+    },
+    {
+      "sourceId": 38224,
+      "senseIndex": 1,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T19",
+      "reason": "'일상적인 경우에는'이라는 부사로 글의 규정이 적용되는 일반 범위를 나타낸다. 나라 간 거래를 가리키는 동형어와 구분한다.",
+      "repeatReason": "通商은 국가 간 무역, 通常은 일반적으로라는 범위 표시다. 같은 표기의 두 쓰임을 다른 글에서 익힌다."
+    },
+    {
+      "sourceId": 13819,
+      "senseIndex": 0,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "수입품에 부과되는 세금이 가격과 거래 선택에 미치는 영향을 사례로 분석한다. 국가별로 관세의 적용 대상이 다름을 고려한다."
+    },
+    {
+      "sourceId": 18086,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "제외",
+      "topic": "S3-T15",
+      "reason": "수출과 수입을 한데 부르는 말로 두 방향을 각각 익히면 뜻을 구성할 수 있다."
+    },
+    {
+      "sourceId": 31513,
+      "senseIndex": 0,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "들어온 금액과 나간 금액을 함께 따지는 뜻으로 흑자·적자와 연결한다. 미등재 복합어에 새 ID를 부여하지 않는다."
+    },
+    {
+      "sourceId": 31514,
+      "senseIndex": 1,
+      "stage": 4,
+      "decision": "보류",
+      "topic": "S4-T29",
+      "reason": "천연수지와 합성수지의 총칭이다. 물질 분류 회차에서 원료별 차이를 다룰지 보류한다."
+    },
+    {
+      "sourceId": 22955,
+      "senseIndex": 1,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "국제 거래 자료에서 들어온 금액이 나간 금액을 웃도는 상태를 설명한다. 검은 글자라는 뜻은 제외한다."
+    },
+    {
+      "sourceId": 20274,
+      "senseIndex": 1,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "국제 거래 자료에서 지출이 수입을 넘을 때 나타나는 결손과 그 변화를 해석한다."
+    },
+    {
+      "sourceId": 19308,
+      "senseIndex": 0,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "외국 돈뿐 아니라 외화 표시 수표·증권까지 포괄하는 뜻을 나라 간 결제 수단과 연결한다."
+    },
+    {
+      "sourceId": 19309,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "제외",
+      "topic": "S3-T10",
+      "reason": "외국 영화를 줄인 표현이다. 같은 표기의 금융 개념과 분리하고, 영화 서사를 읽는 핵심 개념을 우선한다."
+    },
+    {
+      "sourceId": 33621,
+      "senseIndex": 0,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "원본이 가리키는 외국 거래용 환어음을 외화 일반과 구별하여 당사자 간 결제 관계를 읽는다."
+    },
+    {
+      "sourceId": 39700,
+      "senseIndex": 1,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "서로 다른 화폐를 교환하는 행위를 환율이라는 비율과 구별해 외화 지불에 적용한다."
+    },
+    {
+      "sourceId": 9654,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "선정",
+      "topic": "S3-T07",
+      "reason": "조건이 달라진 뒤 값이나 상태가 바뀌었다는 결과를 자료에 근거해 서술한다."
+    },
+    {
+      "sourceId": 26599,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T26",
+      "reason": "국내를 향한 일과 나라 밖을 향한 활동을 구별해 지역 간 교류의 범위를 해석한다."
+    },
+    {
+      "sourceId": 18087,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "제외",
+      "topic": "S3-T15",
+      "reason": "수출의 대상 물품을 가리키는 파생 표현이다. 교역의 방향을 익히는 수출로 핵심을 배울 수 있다."
+    },
+    {
+      "sourceId": 10411,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "제외",
+      "topic": "S3-T15",
+      "reason": "수입과 물품의 의미가 투명한 합성어라 수입이라는 행위를 다루는 회차와 개념이 겹친다."
+    },
+    {
+      "sourceId": 18083,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "보류",
+      "topic": "S3-T17",
+      "reason": "국가별 교류 자료에서 관점에 따라 수출국이 달라진다. 이미 익힌 수출에 비해 별도 핵심어로 교육 가치가 있는지 검토한다."
+    },
+    {
+      "sourceId": 11558,
+      "senseIndex": 1,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T26",
+      "reason": "지역 간 교류를 가로막는 요인을 물리적인 벽에 빗대어 설명하는 뜻을 읽는다."
+    },
+    {
+      "sourceId": 16226,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T23",
+      "reason": "정식 세관 절차를 거치지 않는 물품 수출입이라는 법적 의미를 정상 거래와 구별한다."
+    },
+    {
+      "sourceId": 13820,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "제외",
+      "topic": "S4-T23",
+      "reason": "특정 행정 기관의 명칭보다 관세와 세관의 기능을 익히는 편이 여러 자료에 전이된다."
+    },
+    {
+      "sourceId": 12775,
+      "senseIndex": 1,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "통상 협정에서 정부 간 약정이 시장 개방과 관세의 적용 조건을 정할 수 있음을 파악한다."
+    },
+    {
+      "sourceId": 13230,
+      "senseIndex": 1,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T26",
+      "reason": "교류를 제한하던 조건을 푼다는 뜻을 시장·국경을 다룬 자료에서 읽는다."
+    },
+    {
+      "sourceId": 24865,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T26",
+      "reason": "사람과 물자가 오가는 범위가 국경을 넘어서게 되는 변화를 지역 자료와 연결한다."
+    },
+    {
+      "sourceId": 16676,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "선정",
+      "topic": "S3-T03",
+      "reason": "상대가 입힌 피해를 되갚는 행동을 화해·조정과 비교해 갈등이 이어지는 까닭을 설명한다."
+    },
+    {
+      "sourceId": 26710,
+      "senseIndex": 1,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "국내 판매가나 생산비보다 싼 수출 가격이라는 뜻을 관세를 둘러싼 통상 분쟁과 연결한다."
+    },
+    {
+      "sourceId": 21094,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "보류",
+      "topic": "S4-T23",
+      "reason": "장관을 보좌하는 공직 명칭이며 돈을 빌리는 차관과 무관하다. 국가 기관을 다루는 회차에서 학습 범위를 검토한다."
+    },
+    {
+      "sourceId": 33604,
+      "senseIndex": 0,
+      "stage": 2,
+      "decision": "제외",
+      "topic": "S2-T10",
+      "reason": "한 글자라는 말이다. 금융에서 찾던 외국 자본의 의미와 다르며 글자 수를 세는 말로 별도 선정할 필요가 낮다."
+    },
+    {
+      "sourceId": 11193,
+      "senseIndex": 1,
+      "stage": 3,
+      "decision": "보류",
+      "topic": "S3-T14",
+      "reason": "무엇을 처음 시작한 사람을 가리킨다. 돈이나 물품을 지원하는 원조와 구분해 인물 서술의 쓰임을 살핀다."
+    },
+    {
+      "sourceId": 19482,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T26",
+      "reason": "다른 지역이나 나라에 돈이나 물품을 지원하는 활동을 대가를 주고받는 교역과 대비한다."
+    },
+    {
+      "sourceId": 4501,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T13",
+      "reason": "전화로 서로 말을 주고받는 활동을 연락 수단과 연결한다. 화폐라는 동형어는 다른 뜻이다.",
+      "repeatReason": "通話는 전화로 나누는 말이고 通貨는 경제적 지불 수단이다. 장면과 학습 단계가 다르다."
+    },
+    {
+      "sourceId": 12393,
+      "senseIndex": 0,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "유통·지불 기능을 수행하는 화폐를 가리켜 나라별로 거래 대금을 어떤 통화로 표시하는지 읽는다.",
+      "repeatReason": "通話는 전화로 나누는 말이고 通貨는 경제적 지불 수단이다. 장면과 학습 단계가 다르다."
+    },
+    {
+      "sourceId": 5021,
+      "senseIndex": 1,
+      "stage": 3,
+      "decision": "선정",
+      "topic": "S3-T02",
+      "reason": "선택할 때 어떤 대상이 자신과 타인에게 지니는 중요성을 설명한다. 가격이나 쓰임만을 뜻하는 말과 구별한다."
+    },
+    {
+      "sourceId": 39689,
+      "senseIndex": 0,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "다른 통화로 표시된 금액을 같은 기준으로 바꾸어 국제 거래 지표를 비교한다."
+    },
+    {
+      "sourceId": 13463,
+      "senseIndex": 1,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "매매 대금이나 증권을 주고받아 거래 관계를 끝맺는 의미를 환전이나 서류 결재와 구별한다."
+    },
+    {
+      "sourceId": 17921,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "선정",
+      "topic": "S3-T15",
+      "reason": "은행 등을 통해 돈을 부치는 행위를 생활 경제 장면에서 이해한다."
+    },
+    {
+      "sourceId": 10400,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "선정",
+      "topic": "S3-T15",
+      "reason": "업무 처리를 맡긴 대가로 내는 비용을 상품 가격과 구별해 거래 비용을 설명한다."
+    },
+    {
+      "sourceId": 31958,
+      "senseIndex": 0,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "은행이 대외 거래의 신용을 보증하는 문서로서 수입자와 수출자 사이의 결제 과정을 설명한다."
+    },
+    {
+      "sourceId": 10410,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "선정",
+      "topic": "S3-T15",
+      "reason": "다른 나라의 상품이나 기술을 사들인다는 뜻을 국가의 관점에서 수출과 비교한다."
+    },
+    {
+      "sourceId": 10423,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "선정",
+      "topic": "S3-T15",
+      "reason": "국내 상품이나 기술이 외국으로 이동하는 방향을 수입과 짝지어 읽는다."
+    }
+  ],
+  "lessons": [
+    {
+      "topic": "S1-T01",
+      "slot": 1,
+      "title": "몸에서 느껴지는 신호 말하기",
+      "items": [
+        [
+          75,
+          0
+        ],
+        [
+          1317,
+          2
+        ],
+        [
+          10520,
+          0
+        ],
+        [
+          3775,
+          0
+        ],
+        [
+          9976,
+          0
+        ],
+        [
+          33791,
+          1
+        ]
+      ]
+    },
+    {
+      "topic": "S1-T01",
+      "slot": 2,
+      "title": "보고 듣고 맡고 만져 본 느낌",
+      "items": [
+        [
+          7493,
+          0
+        ],
+        [
+          1378,
+          0
+        ],
+        [
+          11168,
+          1
+        ],
+        [
+          7384,
+          0
+        ],
+        [
+          15750,
+          0
+        ],
+        [
+          9693,
+          0
+        ]
+      ]
+    },
+    {
+      "topic": "S2-T06",
+      "slot": 2,
+      "title": "뒤섞인 대상을 기준에 따라 나누기",
+      "items": [
+        [
+          8922,
+          0
+        ],
+        [
+          64,
+          1
+        ],
+        [
+          1694,
+          5
+        ],
+        [
+          738,
+          1
+        ],
+        [
+          9819,
+          0
+        ],
+        [
+          7596,
+          0
+        ],
+        [
+          13233,
+          0
+        ],
+        [
+          38349,
+          0
+        ]
+      ]
+    },
+    {
+      "topic": "S5-T14",
+      "slot": 4,
+      "title": "국경을 넘는 거래와 대금 결제",
+      "items": [
+        [
+          38223,
+          0
+        ],
+        [
+          12775,
+          1
+        ],
+        [
+          13819,
+          0
+        ],
+        [
+          26710,
+          1
+        ],
+        [
+          12393,
+          0
+        ],
+        [
+          19308,
+          0
+        ],
+        [
+          22809,
+          0
+        ],
+        [
+          39700,
+          1
+        ],
+        [
+          39689,
+          0
+        ],
+        [
+          31958,
+          0
+        ],
+        [
+          33621,
+          0
+        ],
+        [
+          13463,
+          1
+        ],
+        [
+          31513,
+          0
+        ],
+        [
+          22955,
+          1
+        ],
+        [
+          20274,
+          1
+        ]
+      ]
+    }
+  ]
 }

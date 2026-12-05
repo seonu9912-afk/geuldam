@@ -196,5 +196,131 @@
     "decision": "보류",
     "topic": "S4-T25",
     "reason": "사료로 확인한 역사적 사실을 일컫는 말이다. 논설문의 일반적인 사실과 구별하여 역사 자료 해석 회차에서 검토한다."
+  },
+  {
+    "batch": "topics-003",
+    "sourceId": 2816,
+    "senseIndex": 0,
+    "stage": 1,
+    "decision": "보류",
+    "topic": "S1-T01",
+    "reason": "쓰리고 아린 느낌의 차이가 1단계 문장만으로 충분히 드러나는지 비교한다. 속쓰림과 마음의 고통도 다른 뜻이다."
+  },
+  {
+    "batch": "topics-003",
+    "sourceId": 18498,
+    "senseIndex": 1,
+    "stage": 2,
+    "decision": "보류",
+    "topic": "S2-T05",
+    "reason": "찌르는 듯한 통증을 뜻하는 따갑다와 가깝다. 상처의 느낌을 구별할 용례가 필요한지 비교한다."
+  },
+  {
+    "batch": "topics-003",
+    "sourceId": 39972,
+    "senseIndex": 0,
+    "stage": 5,
+    "decision": "보류",
+    "topic": "S5-T08",
+    "reason": "햇빛이 흐릿하다는 별도 동형어다. 문학 작품에서 일반적인 희미하다와 구별해 가르칠 근거를 확인한다."
+  },
+  {
+    "batch": "topics-003",
+    "sourceId": 25012,
+    "senseIndex": 0,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T05",
+    "reason": "밖에 소리를 내는 물체가 없는데 잡음이 들리는 상태다. 건강 지문에 필요한지, 일반적 감각 표현으로 충분한지 비교한다."
+  },
+  {
+    "batch": "topics-003",
+    "sourceId": 3379,
+    "senseIndex": 2,
+    "stage": 2,
+    "decision": "보류",
+    "topic": "S2-T11",
+    "reason": "누가 종을 울리는 상황과 종이 울리는 상황의 표현을 비교할 수 있다. 두 동형어를 따로 학습할 필요를 검토한다."
+  },
+  {
+    "batch": "topics-003",
+    "sourceId": 1293,
+    "senseIndex": 1,
+    "stage": 3,
+    "decision": "보류",
+    "topic": "S3-T13",
+    "reason": "다른 사람이 듣도록 하는 뜻의 사동사다. 일상에서 더 일반적인 들려주다와 비교해 문법 회차 배치를 판단한다."
+  },
+  {
+    "batch": "topics-003",
+    "sourceId": 15417,
+    "senseIndex": 0,
+    "stage": 2,
+    "decision": "보류",
+    "topic": "S2-T01",
+    "reason": "병에 걸린다는 뜻의 별도 동사다. 생활 건강 표현 병에 걸리다와 별도 선정이 필요한지 살핀다."
+  },
+  {
+    "batch": "topics-003",
+    "sourceId": 380,
+    "senseIndex": 0,
+    "stage": 2,
+    "decision": "보류",
+    "topic": "S2-T06",
+    "reason": "기준으로 나눈다는 뜻에서 분류하다와 겹친다. 전체를 부분으로 나누는 별도 장면이 필요한지 비교한다."
+  },
+  {
+    "batch": "topics-003",
+    "sourceId": 22416,
+    "senseIndex": 0,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T19",
+    "reason": "앞 내용에 다른 내용을 덧붙이는 접속 표현이다. 현대 글에서 그런데와 구별해 학습할 필요를 점검한다."
+  },
+  {
+    "batch": "topics-003",
+    "sourceId": 39039,
+    "senseIndex": 0,
+    "stage": 3,
+    "decision": "보류",
+    "topic": "S3-T10",
+    "reason": "집 밖의 트인 곳을 뜻하는 동형어는 이야기의 생활 장면에서 나타난다. 대표 어휘로 삼을 활용도를 더 살핀다."
+  },
+  {
+    "batch": "topics-003",
+    "sourceId": 31514,
+    "senseIndex": 1,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T29",
+    "reason": "천연수지와 합성수지의 총칭이다. 물질 분류 회차에서 원료별 차이를 다룰지 보류한다."
+  },
+  {
+    "batch": "topics-003",
+    "sourceId": 18083,
+    "senseIndex": 0,
+    "stage": 3,
+    "decision": "보류",
+    "topic": "S3-T17",
+    "reason": "국가별 교류 자료에서 관점에 따라 수출국이 달라진다. 이미 익힌 수출에 비해 별도 핵심어로 교육 가치가 있는지 검토한다."
+  },
+  {
+    "batch": "topics-003",
+    "sourceId": 21094,
+    "senseIndex": 0,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T23",
+    "reason": "장관을 보좌하는 공직 명칭이며 돈을 빌리는 차관과 무관하다. 국가 기관을 다루는 회차에서 학습 범위를 검토한다."
+  },
+  {
+    "batch": "topics-003",
+    "sourceId": 11193,
+    "senseIndex": 1,
+    "stage": 3,
+    "decision": "보류",
+    "topic": "S3-T14",
+    "reason": "무엇을 처음 시작한 사람을 가리킨다. 돈이나 물품을 지원하는 원조와 구분해 인물 서술의 쓰임을 살핀다."
   }
 ]

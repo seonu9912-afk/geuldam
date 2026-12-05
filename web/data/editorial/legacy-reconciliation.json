@@ -96,8 +96,15 @@
       {
         "word": "조치하다",
         "sourceId": 36018,
-        "decisions": [],
-        "status": "미검토"
+        "decisions": [
+          {
+            "decision": "선정",
+            "stage": 4,
+            "topic": "S4-T14",
+            "senseIndex": 0
+          }
+        ],
+        "status": "판정 연결"
       },
       {
         "word": "권고하다",
@@ -115,8 +122,15 @@
       {
         "word": "협의하다",
         "sourceId": 22664,
-        "decisions": [],
-        "status": "미검토"
+        "decisions": [
+          {
+            "decision": "선정",
+            "stage": 4,
+            "topic": "S4-T04",
+            "senseIndex": 0
+          }
+        ],
+        "status": "판정 연결"
       },
       {
         "word": "승인하다",
@@ -147,8 +161,15 @@
       {
         "word": "명시하다",
         "sourceId": 27933,
-        "decisions": [],
-        "status": "미검토"
+        "decisions": [
+          {
+            "decision": "선정",
+            "stage": 4,
+            "topic": "S4-T19",
+            "senseIndex": 0
+          }
+        ],
+        "status": "판정 연결"
       },
       {
         "word": "보류하다",
@@ -288,8 +309,15 @@
       {
         "word": "추정하다",
         "sourceId": 21473,
-        "decisions": [],
-        "status": "미검토"
+        "decisions": [
+          {
+            "decision": "선정",
+            "stage": 4,
+            "topic": "S4-T12",
+            "senseIndex": 0
+          }
+        ],
+        "status": "판정 연결"
       },
       {
         "word": "추론",
@@ -359,8 +387,15 @@
       {
         "word": "타당성",
         "sourceId": 21757,
-        "decisions": [],
-        "status": "미검토"
+        "decisions": [
+          {
+            "decision": "선정",
+            "stage": 5,
+            "topic": "S5-T05",
+            "senseIndex": 0
+          }
+        ],
+        "status": "판정 연결"
       }
     ]
   },
@@ -383,8 +418,15 @@
       {
         "word": "엽록체",
         "sourceId": 33178,
-        "decisions": [],
-        "status": "미검토"
+        "decisions": [
+          {
+            "decision": "선정",
+            "stage": 4,
+            "topic": "S4-T31",
+            "senseIndex": 0
+          }
+        ],
+        "status": "판정 연결"
       },
       {
         "word": "엽록소",
@@ -601,14 +643,28 @@
       {
         "word": "헌법",
         "sourceId": 22604,
-        "decisions": [],
-        "status": "미검토"
+        "decisions": [
+          {
+            "decision": "선정",
+            "stage": 4,
+            "topic": "S4-T23",
+            "senseIndex": 0
+          }
+        ],
+        "status": "판정 연결"
       },
       {
         "word": "법치주의",
         "sourceId": 29169,
-        "decisions": [],
-        "status": "미검토"
+        "decisions": [
+          {
+            "decision": "선정",
+            "stage": 4,
+            "topic": "S4-T23",
+            "senseIndex": 0
+          }
+        ],
+        "status": "판정 연결"
       },
       {
         "word": "권력 분립",
@@ -651,8 +707,15 @@
       {
         "word": "공론",
         "sourceId": 24320,
-        "decisions": [],
-        "status": "미검토"
+        "decisions": [
+          {
+            "decision": "선정",
+            "stage": 4,
+            "topic": "S4-T23",
+            "senseIndex": 0
+          }
+        ],
+        "status": "판정 연결"
       },
       {
         "word": "여론",
@@ -740,8 +803,15 @@
       {
         "word": "수렵",
         "sourceId": 31402,
-        "decisions": [],
-        "status": "미검토"
+        "decisions": [
+          {
+            "decision": "선정",
+            "stage": 3,
+            "topic": "S3-T14",
+            "senseIndex": 0
+          }
+        ],
+        "status": "판정 연결"
       },
       {
         "word": "채집",
@@ -798,8 +868,15 @@
       {
         "word": "통치",
         "sourceId": 21917,
-        "decisions": [],
-        "status": "미검토"
+        "decisions": [
+          {
+            "decision": "선정",
+            "stage": 3,
+            "topic": "S3-T14",
+            "senseIndex": 0
+          }
+        ],
+        "status": "판정 연결"
       },
       {
         "word": "중앙 집권",
@@ -842,8 +919,15 @@
       {
         "word": "혁명",
         "sourceId": 22633,
-        "decisions": [],
-        "status": "미검토"
+        "decisions": [
+          {
+            "decision": "선정",
+            "stage": 4,
+            "topic": "S4-T25",
+            "senseIndex": 0
+          }
+        ],
+        "status": "판정 연결"
       },
       {
         "word": "개항",
@@ -891,14 +975,28 @@
       {
         "word": "재화",
         "sourceId": 35307,
-        "decisions": [],
-        "status": "미검토"
+        "decisions": [
+          {
+            "decision": "선정",
+            "stage": 4,
+            "topic": "S4-T24",
+            "senseIndex": 0
+          }
+        ],
+        "status": "판정 연결"
       },
       {
         "word": "용역",
         "sourceId": 33695,
-        "decisions": [],
-        "status": "미검토"
+        "decisions": [
+          {
+            "decision": "선정",
+            "stage": 4,
+            "topic": "S4-T24",
+            "senseIndex": 0
+          }
+        ],
+        "status": "판정 연결"
       },
       {
         "word": "수요",
@@ -994,14 +1092,28 @@
       {
         "word": "금리",
         "sourceId": 25162,
-        "decisions": [],
-        "status": "미검토"
+        "decisions": [
+          {
+            "decision": "선정",
+            "stage": 4,
+            "topic": "S4-T24",
+            "senseIndex": 0
+          }
+        ],
+        "status": "판정 연결"
       },
       {
         "word": "환율",
         "sourceId": 22809,
-        "decisions": [],
-        "status": "미검토"
+        "decisions": [
+          {
+            "decision": "선정",
+            "stage": 5,
+            "topic": "S5-T14",
+            "senseIndex": 0
+          }
+        ],
+        "status": "판정 연결"
       },
       {
         "word": "신용",
