@@ -1,27 +1,27 @@
 {
   "rows": 40000,
   "senses": 64740,
-  "linkedRows": 11552,
-  "linkedSenses": 14110,
-  "links": 15601,
-  "unlinkedRows": 28447,
+  "linkedRows": 11541,
+  "linkedSenses": 14091,
+  "links": 15578,
+  "unlinkedRows": 28458,
   "referenceRows": 1,
   "ambiguousFieldSenses": 1257,
   "stages": [
     7410,
     5531,
-    9994,
-    16910,
-    155
+    10347,
+    15632,
+    1080
   ],
   "linkedStages": [
     2273,
     1621,
-    2951,
-    4557,
-    150
+    3015,
+    3874,
+    758
   ],
-  "topicsCovered": 324,
+  "topicsCovered": 345,
   "teacherAgreement": 25,
   "teacherDisagreement": 4,
   "teacherHold": 3,
@@ -239,25 +239,48 @@
       ]
     }
   },
-  "broadRows": 4784,
-  "stageOnlyRows": 23663,
-  "strongLinks": 8878,
-  "mediumLinks": 6103,
-  "reviewLinks": 7770,
+  "broadRows": 4794,
+  "stageOnlyRows": 23664,
+  "strongLinks": 8857,
+  "mediumLinks": 6101,
+  "reviewLinks": 7736,
   "curatedRows": 568,
   "manualSenseRows": 11,
   "commonRows": 4166,
-  "advancedFieldRows": 67,
+  "advancedFieldRows": 43,
   "highCuratedRows": 114,
   "matchedCuratedHeadwords": 1213,
   "curatedHeadwords": 2317,
-  "version": "1.3-curated",
+  "version": "1.4-stage-review",
   "topicStageRows": [
     2029,
     1476,
-    3387,
-    4787,
-    150
+    3451,
+    4141,
+    734
   ],
-  "curatedLinks": 620
+  "curatedLinks": 620,
+  "stageReasons": {
+    "official-base": 22609,
+    "curated-topic": 568,
+    "manual-sense": 11,
+    "middle-default-review": 15425,
+    "concrete-familiar": 326,
+    "reference": 1,
+    "academic-semantic": 740,
+    "elementary-anchor": 27,
+    "explicit-semantic": 8,
+    "middle-anchor": 60,
+    "advanced-anchor": 138,
+    "literary-expression": 9,
+    "literary-idiom": 74,
+    "advanced-field-anchor": 4
+  },
+  "grade5Stages": [
+    0,
+    3,
+    382,
+    15565,
+    1050
+  ]
 }
