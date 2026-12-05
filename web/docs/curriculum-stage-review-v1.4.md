@@ -1,29 +1,29 @@
-# 권장 학습 단계 재분류 v1.4
+# 권장 학습 단계 재분류 v1.4.1
 
-기존 v1.3 주제 분류 개선(559개 주제, 직접 연결 및 의미별 검토)을 보존하고 공식 5등급 17,000행의 권장 학습 단계를 재검토했다. 교육적 개념 목록 및 교과 개념, 수능 학술·문학 용례, 뜻풀이의 학술성·추상성·구체성, 이전 등급 어근을 함께 활용했다. 기존 교과/의미 수동 연결을 우선하며, 동형어와 다의어는 별도 검토가 필요하다. 고등 단계 목표 비율을 강제하지 않았다. 분류별 이유 코드가 여섯 번째 필드에 기록된다. middle-default-review는 확정 중등이 아니라 기존 등급에서 파생된 잠정 단계이다. 원본 등급·원본 ID·학습 기록 유지. 말뭉치/교과서/학생 실증 검증 미완료.
+기존 v1.3 주제 개선을 보존하고 공식 5등급 17,000행의 권장 학습 단계를 집중 재검토했다. 기초 교과 개념을 보호하고 수능 학술·문학 개념, 뜻풀이의 학술성·추상성·구체성, 이전 등급 어근을 함께 활용했다. 기존 교과/의미 수동 연결을 우선한다. 고등 단계 목표 비율을 강제하지 않았다. 분류별 이유 코드가 여섯 번째 필드에 기록된다. middle-default-review는 확정 중등이 아니라 기존 등급에서 파생된 잠정 단계이다. advanced-candidate-review는 고등 확장 후보이며 실제 학생 수준 검증 전이다. 원본 등급·원본 ID·학습 기록 유지. 말뭉치/교과서/학생 실증 검증 미완료. 주제 연결 여부는 단계 판정과 별개이다.
 
 {
   "rows": 40000,
   "senses": 64740,
-  "linkedRows": 11541,
-  "linkedSenses": 14091,
-  "links": 15578,
-  "unlinkedRows": 28458,
+  "linkedRows": 11542,
+  "linkedSenses": 14092,
+  "links": 15579,
+  "unlinkedRows": 28457,
   "referenceRows": 1,
   "ambiguousFieldSenses": 1257,
   "stages": [
     7410,
     5531,
-    10347,
-    15632,
-    1080
+    10358,
+    15516,
+    1185
   ],
   "linkedStages": [
     2273,
     1621,
-    3015,
-    3874,
-    758
+    3025,
+    3839,
+    784
   ],
   "topicsCovered": 345,
   "teacherAgreement": 25,
@@ -243,48 +243,51 @@
       ]
     }
   },
-  "broadRows": 4794,
-  "stageOnlyRows": 23664,
-  "strongLinks": 8857,
+  "broadRows": 4792,
+  "stageOnlyRows": 23665,
+  "strongLinks": 8858,
   "mediumLinks": 6101,
-  "reviewLinks": 7736,
+  "reviewLinks": 7734,
   "curatedRows": 568,
   "manualSenseRows": 11,
   "commonRows": 4166,
-  "advancedFieldRows": 43,
+  "advancedFieldRows": 41,
   "highCuratedRows": 114,
   "matchedCuratedHeadwords": 1213,
   "curatedHeadwords": 2317,
-  "version": "1.4-stage-review",
+  "version": "1.4.1-stage-review",
   "topicStageRows": [
     2029,
     1476,
-    3451,
-    4141,
-    734
+    3461,
+    4114,
+    752
   ],
   "curatedLinks": 620,
   "stageReasons": {
     "official-base": 22609,
     "curated-topic": 568,
     "manual-sense": 11,
-    "middle-default-review": 15425,
+    "middle-default-review": 15265,
     "concrete-familiar": 326,
     "reference": 1,
-    "academic-semantic": 740,
+    "academic-semantic": 715,
     "elementary-anchor": 27,
+    "middle-curriculum-anchor": 70,
     "explicit-semantic": 8,
-    "middle-anchor": 60,
-    "advanced-anchor": 138,
+    "middle-anchor": 34,
+    "advanced-candidate-review": 136,
+    "advanced-anchor": 132,
     "literary-expression": 9,
     "literary-idiom": 74,
+    "elementary-curriculum-anchor": 11,
     "advanced-field-anchor": 4
   },
   "grade5Stages": [
     0,
     3,
-    382,
-    15565,
-    1050
+    393,
+    15449,
+    1155
   ]
 }

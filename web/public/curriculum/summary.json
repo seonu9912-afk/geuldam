@@ -1,25 +1,25 @@
 {
   "rows": 40000,
   "senses": 64740,
-  "linkedRows": 11541,
-  "linkedSenses": 14091,
-  "links": 15578,
-  "unlinkedRows": 28458,
+  "linkedRows": 11542,
+  "linkedSenses": 14092,
+  "links": 15579,
+  "unlinkedRows": 28457,
   "referenceRows": 1,
   "ambiguousFieldSenses": 1257,
   "stages": [
     7410,
     5531,
-    10347,
-    15632,
-    1080
+    10358,
+    15516,
+    1185
   ],
   "linkedStages": [
     2273,
     1621,
-    3015,
-    3874,
-    758
+    3025,
+    3839,
+    784
   ],
   "topicsCovered": 345,
   "teacherAgreement": 25,
@@ -239,48 +239,51 @@
       ]
     }
   },
-  "broadRows": 4794,
-  "stageOnlyRows": 23664,
-  "strongLinks": 8857,
+  "broadRows": 4792,
+  "stageOnlyRows": 23665,
+  "strongLinks": 8858,
   "mediumLinks": 6101,
-  "reviewLinks": 7736,
+  "reviewLinks": 7734,
   "curatedRows": 568,
   "manualSenseRows": 11,
   "commonRows": 4166,
-  "advancedFieldRows": 43,
+  "advancedFieldRows": 41,
   "highCuratedRows": 114,
   "matchedCuratedHeadwords": 1213,
   "curatedHeadwords": 2317,
-  "version": "1.4-stage-review",
+  "version": "1.4.1-stage-review",
   "topicStageRows": [
     2029,
     1476,
-    3451,
-    4141,
-    734
+    3461,
+    4114,
+    752
   ],
   "curatedLinks": 620,
   "stageReasons": {
     "official-base": 22609,
     "curated-topic": 568,
     "manual-sense": 11,
-    "middle-default-review": 15425,
+    "middle-default-review": 15265,
     "concrete-familiar": 326,
     "reference": 1,
-    "academic-semantic": 740,
+    "academic-semantic": 715,
     "elementary-anchor": 27,
+    "middle-curriculum-anchor": 70,
     "explicit-semantic": 8,
-    "middle-anchor": 60,
-    "advanced-anchor": 138,
+    "middle-anchor": 34,
+    "advanced-candidate-review": 136,
+    "advanced-anchor": 132,
     "literary-expression": 9,
     "literary-idiom": 74,
+    "elementary-curriculum-anchor": 11,
     "advanced-field-anchor": 4
   },
   "grade5Stages": [
     0,
     3,
-    382,
-    15565,
-    1050
+    393,
+    15449,
+    1155
   ]
 }
