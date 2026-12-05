@@ -4,7 +4,7 @@
 
 ## 기준 자료
 
-작업 브랜치는 `editorial/five-stage-curriculum`이다. 제안서의 단계별 인원과 같은 분포를 가진 `7e3bda3`의 v1.5.0 분류를 잠정 기준으로 쓴다. 국립국어원 2023년 「국어 기초 어휘 선정 및 어휘 등급화 목록 전체」(공공누리 제1유형)의 원본 등급과 학습 단계는 별도 필드다. 출처 링크와 이용 조건은 [원본 메타데이터](../public/grades/source.json)에 있다.
+작업 브랜치는 `editorial/five-stage-curriculum`이다. 제안서의 단계별 어휘 수과 같은 분포를 가진 `7e3bda3`의 v1.5.0 분류를 잠정 기준으로 쓴다. 국립국어원 2023년 「국어 기초 어휘 선정 및 어휘 등급화 목록 전체」(공공누리 제1유형)의 원본 등급과 학습 단계는 별도 필드다. 출처 링크와 이용 조건은 [원본 메타데이터](../public/grades/source.json)에 있다.
 
 | 대조 항목 | 제안서 기록 | 작업 브랜치 실측 |
 |---|---:|---:|
@@ -40,6 +40,8 @@ node web/scripts/editorial.mjs status
 node web/scripts/editorial.mjs next all 150
 node web/scripts/editorial.mjs next S2-T06 150
 node web/scripts/editorial.mjs lookup 채권
+node web/scripts/editorial.mjs pool S4-T31
+node web/scripts/editorial.mjs audit
 ```
 
 `next all`은 기존 교사·초안 및 브랜치 경계 어휘를 우선 제시하고, 이들이 소진되면 나머지 원본 전체를 ID 순으로 포함한다. 주제 조회는 표제어, 원본 뜻, 기존 주제명을 검색하며 기존 링크 유무로 대상을 제한하지 않는다. 짧거나 일반적인 검색어에는 동음어와 비관련 뜻도 섞인다. `next all 150 검색어`로 주제 밖에서도 탐색할 수 있다. `curriculum.json`의 `searchSeeds`는 탐색 표현이다. 원본에 실제 연결한 단계 기준어는 `anchors`에 있다.
@@ -57,6 +59,8 @@ node web/scripts/editorial.mjs packet review-002 > /tmp/review-002.json
 ```
 
 같은 체크아웃에서는 파일 잠금으로 선점을 직렬화한다. 다른 체크아웃에서는 선점 커밋의 일반 push 성공 후 의미 편집을 시작한다. 동시 push가 거절되면 원격 변경을 받아 겹친 선점 ID를 대조하고 새 후보로 대체한 후 검증·push한다. 공개된 선점을 임의로 빼앗거나 강제 push하지 않는다. 중단된 묶음은 같은 ID를 유지하고 담당자 인수 및 이미 검토한 항목을 기록한다.
+
+미편성 선정어는 `pool`로 조회한다. `audit`은 기존 분류와 두 단계 이상 차이 나는 선정어, 같은 표제어·관련 파생형, 교사 기록과 대조할 항목, 빈 회차를 제시한다. 판정자는 서로 다른 개념이나 의도적인 심화인지 원본 뜻과 맥락으로 확인한다.
 
 편집 대상은 `web/data/editorial/batches/<묶음>.json`이다. `sourceIds`는 작업 범위, `reviews`는 판정, `lessons`는 회차다. 초기 단위는 100~200개 또는 한 세부 주제다. 한 어휘의 서로 다른 뜻은 같은 원본 담당 묶음에 추가한다. 선정·제외·보류를 입력한 뒤 모든 선점 ID가 검토되고 의미 대조가 끝나면 상태를 `verified`로 바꾼다. 초안 상태에서 기록한 판정은 완료율에 더해지지 않는다.
 

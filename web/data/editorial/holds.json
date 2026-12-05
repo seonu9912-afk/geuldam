@@ -1,5 +1,122 @@
 [
   {
+    "batch": "archive-002",
+    "sourceId": 25650,
+    "senseIndex": 0,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T18",
+    "reason": "소나무의 생김새와 고전 시가에서의 상징을 구별해야 한다. 수록 작품과 함께 확인한다."
+  },
+  {
+    "batch": "archive-002",
+    "sourceId": 28895,
+    "senseIndex": 0,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T23",
+    "reason": "국방 관련 지출의 범위가 좁아 중학교 핵심어인지, 고등 재정 지문의 배경어인지 재검토한다."
+  },
+  {
+    "batch": "archive-002",
+    "sourceId": 34178,
+    "senseIndex": 0,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T32",
+    "reason": "달력과 계절을 맞추는 배경지식이 필요해 지구의 운동 회차의 개념 우선순위와 비교한다."
+  },
+  {
+    "batch": "archive-002",
+    "sourceId": 37241,
+    "senseIndex": 0,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T20",
+    "reason": "표기법과 정의가 겹친다. 단어별 표기 관습을 별도로 다룰 사례가 있는지 확인한다."
+  },
+  {
+    "batch": "archive-002",
+    "sourceId": 19584,
+    "senseIndex": 1,
+    "stage": 5,
+    "decision": "보류",
+    "topic": "S5-T06",
+    "reason": "의미가 있다는 有意의 뜻이다. 통계적 유의성을 담은 별도 뜻이 없으므로 용례 검토 전 보류한다."
+  },
+  {
+    "batch": "archive-002",
+    "sourceId": 23280,
+    "senseIndex": 0,
+    "stage": 5,
+    "decision": "보류",
+    "topic": "S5-T18",
+    "reason": "전자기파의 범위에서 비교할 수 있으나 교사 평정이 유보다. 방사선 종류를 얼마나 세분할지 보류한다."
+  },
+  {
+    "batch": "archive-002",
+    "sourceId": 23282,
+    "senseIndex": 0,
+    "stage": 5,
+    "decision": "보류",
+    "topic": "S5-T08",
+    "reason": "감동과 탄복이 함께 드는 어감은 문어 독해에 유용하지만 미학적 형식보다 인물 심리를 읽는 예가 더 적절한지 살핀다."
+  },
+  {
+    "batch": "archive-002",
+    "sourceId": 26465,
+    "senseIndex": 0,
+    "stage": 5,
+    "decision": "보류",
+    "topic": "S5-T13",
+    "reason": "정당의 이해와 전략을 함께 가리킨다. 시사적 용례에서 정치적 평가와 제도적 설명을 가를 필요가 있다."
+  },
+  {
+    "batch": "archive-002",
+    "sourceId": 29591,
+    "senseIndex": 0,
+    "stage": 3,
+    "decision": "보류",
+    "topic": "S3-T14",
+    "reason": "고대 국가 부여는 같은 글자의 교사 선정과 다르다. 역사 고유 명칭의 우선순위를 다른 국가명과 비교한다."
+  },
+  {
+    "batch": "archive-002",
+    "sourceId": 30896,
+    "senseIndex": 0,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T09",
+    "reason": "같은 뜻을 가진 선입견과 겹친다. 두 개를 별도 선정하지 않고 교사 4단계 평정과 실제 표기 빈도를 함께 검토한다."
+  },
+  {
+    "batch": "archive-002",
+    "sourceId": 34258,
+    "senseIndex": 0,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T20",
+    "reason": "음운의 분절 단위인 음소는 현 회차에서 최소대립쌍으로 가르치는 음운과 예가 겹친다. 비분절 단위까지 함께 다룰지 검토한다."
+  },
+  {
+    "batch": "archive-002",
+    "sourceId": 20022,
+    "senseIndex": 1,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T24",
+    "reason": "이 사전 뜻은 노동력까지 포함한다. 노동과 자본을 구별하는 기초 경제 설명과 혼동할 수 있어 교과 지문의 용례와 다른 뜻을 비교한다."
+  },
+  {
+    "batch": "archive-002",
+    "sourceId": 21189,
+    "senseIndex": 0,
+    "stage": 3,
+    "decision": "보류",
+    "topic": "S3-T18",
+    "reason": "생물 표본을 모으는 활동으로 쓰이지만 원본 뜻이 일반적인 수집을 포괄한다. 역사 시대의 채집 활동과 대표 주제를 비교한다."
+  },
+  {
     "batch": "foundation-001",
     "sourceId": 13238,
     "senseIndex": 0,

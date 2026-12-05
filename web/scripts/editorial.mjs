@@ -262,6 +262,35 @@ switch(cmd) {
     const ids=[...rows].filter(([id,r])=>String(id)===args[0]||r.word===args[0]).map(([id])=>id);
     print(ids.map(describe));break;
   }
+  case 'pool': {
+    const [topic]=args;ensure(!topic || topics.has(topic),'주제 ID');
+    print([...selected].filter(([k,r])=>!formed.has(k) && (!topic || r.topic===topic)).map(([,r])=>({
+      ...r,word:rows.get(r.sourceId).word,meaning:senses.get(r.sourceId)[r.senseIndex].meaning
+    })));
+    break;
+  }
+  case 'audit': {
+    const summarize=r=>({word:rows.get(r.sourceId).word,sourceId:r.sourceId,senseIndex:r.senseIndex,stage:r.stage,topic:r.topic});
+    const families=new Map();
+    for(const r of selected.values()){
+      const word=rows.get(r.sourceId).word;
+      const stem=word.replace(/(?:하다|되다|시키다|스럽다)$/u,'');
+      if(stem.length>=2) append(families,stem,r);
+    }
+    print({
+      unfilledTopics:byTopic.filter(t=>t.compiled<t.target).map(t=>({id:t.id,selected:t.selected,needed:t.target-t.compiled})),
+      repeatedHeadwords:[...headwords].filter(([,rs])=>rs.length>1).map(([word,rs])=>({word,entries:rs.map(summarize)})),
+      relatedForms:[...families].filter(([,rs])=>new Set(rs.map(r=>rows.get(r.sourceId).word)).size>1).map(([stem,rs])=>({stem,entries:rs.map(summarize)})),
+      wideStageChanges:[...selected.values()].filter(r=>Math.abs(r.stage-classifications.get(r.sourceId)[1])>=2).map(summarize),
+      teacherComparisons:[...selected.values()].flatMap(r=>{
+        const matching=teacherWords.get(rows.get(r.sourceId).word)??[];
+        const compare=matching.filter(t=>(stageOK(t.stage)&&r.stage!==t.stage)||(r.stage===4 && ['excluded','hold'].includes(t.decision)));
+        return compare.length?[{...summarize(r),teacher:compare}]:[];
+      }),
+      absentTeacherHeadwords:teacherReferences.filter(t=>!t.candidateIds.length).map(t=>t.word)
+    });
+    break;
+  }
   case 'status': {const {byTopic,...summary}=progress;print(summary);break;}
-  default: throw Error('check | build | next [all|주제ID] [1~200] [검색어] | claim 묶음 담당 [all|주제ID] [크기] | packet 묶음 | lookup ID/표제어 | status');
+  default: throw Error('check | build | next [all|주제ID] [1~200] [검색어] | claim 묶음 담당 [all|주제ID] [크기] | packet 묶음 | lookup ID/표제어 | pool [주제ID] | audit | status');
 }
