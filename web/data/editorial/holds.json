@@ -198,6 +198,159 @@
     "reason": "사료로 확인한 역사적 사실을 일컫는 말이다. 논설문의 일반적인 사실과 구별하여 역사 자료 해석 회차에서 검토한다."
   },
   {
+    "batch": "spiral-005",
+    "sourceId": 770,
+    "senseIndex": 1,
+    "stage": 1,
+    "decision": "보류",
+    "topic": "S1-T12",
+    "reason": "환한 동안이라는 뜻은 하루 전체와 구분할 수 있다. 하루·낮과 예문이 얼마나 겹치는지 보고 결정한다."
+  },
+  {
+    "batch": "spiral-005",
+    "sourceId": 7325,
+    "senseIndex": 2,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T18",
+    "reason": "짧게 지속되는 정권이나 생활을 빗대는 표현이다. 작품이나 기사 속에서 비유를 따로 설명할 가치가 있는지 살핀다."
+  },
+  {
+    "batch": "spiral-005",
+    "sourceId": 8095,
+    "senseIndex": 1,
+    "stage": 2,
+    "decision": "보류",
+    "topic": "S2-T11",
+    "reason": "개지 않고 비·눈이 이어지는 날씨를 주관적으로 표현한다. 날씨 관측 기록에는 평가 어감이 있다는 점을 고려한다."
+  },
+  {
+    "batch": "spiral-005",
+    "sourceId": 29926,
+    "senseIndex": 0,
+    "stage": 2,
+    "decision": "보류",
+    "topic": "S2-T19",
+    "reason": "구름의 작은 무늬를 관찰하는 말이다. 뭉게구름·새털구름을 먼저 익힌 뒤 이름을 추가할 필요를 비교한다."
+  },
+  {
+    "batch": "spiral-005",
+    "sourceId": 33449,
+    "senseIndex": 0,
+    "stage": 5,
+    "decision": "보류",
+    "topic": "S5-T24",
+    "reason": "온실 효과와 기후 변화의 관계는 중요하다. 사전 첫 구절이 자연적인 온실 효과까지 대기 오염과 동일시하는 것처럼 읽힐 수 있어 과학 설명을 대조한다."
+  },
+  {
+    "batch": "spiral-005",
+    "sourceId": 9287,
+    "senseIndex": 0,
+    "stage": 3,
+    "decision": "보류",
+    "topic": "S3-T20",
+    "reason": "태양계 행성의 크기를 비교하는 좋은 사례다. 개별 이름과 행성·위성이라는 관계 개념의 우선순위를 비교한다."
+  },
+  {
+    "batch": "spiral-005",
+    "sourceId": 35456,
+    "senseIndex": 0,
+    "stage": 3,
+    "decision": "보류",
+    "topic": "S3-T17",
+    "reason": "전체를 그린 그림이나 지도를 뜻한다. 역사 지도 제목에서 이 말이 핵심 정보를 전달하는 사례를 확인한 뒤 고학년 선정 여부를 재검토한다."
+  },
+  {
+    "batch": "spiral-005",
+    "sourceId": 37825,
+    "senseIndex": 0,
+    "stage": 3,
+    "decision": "보류",
+    "topic": "S3-T19",
+    "reason": "당류를 가열해 변한 재료라는 뜻이 있으나 제품의 이름과 물질 변화 자체의 개념을 비교해 선정한다."
+  },
+  {
+    "batch": "spiral-005",
+    "sourceId": 31134,
+    "senseIndex": 0,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T29",
+    "reason": "이산화탄소가 물에 녹은 용액의 사례다. 물질 자체의 이름과 용해 현상 중심의 대표어를 비교한다."
+  },
+  {
+    "batch": "spiral-005",
+    "sourceId": 11615,
+    "senseIndex": 1,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T22",
+    "reason": "종교의 가르침을 널리 전하는 뜻은 문화 전파에서 쓸 수 있다. 종교 활동의 세부 명칭을 핵심으로 삼을지 검토한다."
+  },
+  {
+    "batch": "spiral-005",
+    "sourceId": 25703,
+    "senseIndex": 0,
+    "stage": 5,
+    "decision": "보류",
+    "topic": "S5-T16",
+    "reason": "어지러운 정치라는 압축된 한자어다. 고전이나 역사 서술에서 실제로 필요한지 일반적인 표현과 비교한다."
+  },
+  {
+    "batch": "spiral-005",
+    "sourceId": 27631,
+    "senseIndex": 0,
+    "stage": 5,
+    "decision": "보류",
+    "topic": "S5-T16",
+    "reason": "정치나 풍속의 쇠퇴를 바라보는 평가적 표현이다. 종교별 종말관과 다른 첫 뜻을 사료에서 확인할 필요가 있다."
+  },
+  {
+    "batch": "spiral-005",
+    "sourceId": 30238,
+    "senseIndex": 1,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T25",
+    "reason": "조선의 네 정치 집단을 가리키는 뜻과 생각에 잠긴다는 뜻을 분리했다. 붕당 개념에 비해 별도로 가르칠 가치가 있는지 보류한다."
+  },
+  {
+    "batch": "spiral-005",
+    "sourceId": 33174,
+    "senseIndex": 0,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T17",
+    "reason": "남의 사정을 몰래 살피는 행동은 서사에서 동기 해석에 쓸 수 있다. 작품 속 사건 전개에 필요한지 비교한다."
+  },
+  {
+    "batch": "spiral-005",
+    "sourceId": 33238,
+    "senseIndex": 1,
+    "stage": 5,
+    "decision": "보류",
+    "topic": "S5-T12",
+    "reason": "보편적 진리의 의미가 시간에 따라 바뀌지 않는다는 철학적 뜻이다. 진리·보편성에 비해 별도 선정 가치가 있는지 보류한다."
+  },
+  {
+    "batch": "spiral-005",
+    "sourceId": 38919,
+    "senseIndex": 1,
+    "stage": 5,
+    "decision": "보류",
+    "topic": "S5-T02",
+    "reason": "다른 가능성이 없다는 성질은 필연성에서 이미 선정했다. 논리적 양상을 구분하는 선명한 심화 활동이 있으면 재검토한다."
+  },
+  {
+    "batch": "spiral-005",
+    "sourceId": 39116,
+    "senseIndex": 1,
+    "stage": 5,
+    "decision": "보류",
+    "topic": "S5-T05",
+    "reason": "논리 법칙에 잘 맞는 성질을 가리키지만 타당성과 별도 개념으로 가르칠 구체적 대조가 충분한지 확인한다."
+  },
+  {
     "batch": "topics-003",
     "sourceId": 2816,
     "senseIndex": 0,
