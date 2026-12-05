@@ -1,27 +1,27 @@
 {
   "rows": 40000,
   "senses": 64740,
-  "linkedRows": 3370,
-  "linkedSenses": 3671,
-  "links": 3801,
-  "unlinkedRows": 36629,
+  "linkedRows": 7170,
+  "linkedSenses": 8358,
+  "links": 9868,
+  "unlinkedRows": 32829,
   "referenceRows": 1,
   "ambiguousFieldSenses": 1257,
   "stages": [
     7500,
     5500,
     10007,
-    16979,
-    14
+    16916,
+    77
   ],
   "linkedStages": [
-    524,
-    440,
-    1024,
-    1374,
-    8
+    1119,
+    950,
+    1978,
+    3057,
+    66
   ],
-  "topicsCovered": 244,
+  "topicsCovered": 266,
   "teacherAgreement": 26,
   "teacherDisagreement": 3,
   "teacherHold": 3,
@@ -29,8 +29,17 @@
     "반응": {
       "grade": 2,
       "stage": 1,
-      "status": "review",
-      "topics": []
+      "status": "candidate",
+      "topics": [
+        [
+          3,
+          "3/과학/생명과 환경/우리 몸"
+        ],
+        [
+          4,
+          "3/과학/물질과 변화/용해와 용액"
+        ]
+      ]
     },
     "비례 1": {
       "grade": 4,
@@ -40,6 +49,10 @@
         [
           1,
           "3/수학/관계와 변화/비와 비율"
+        ],
+        [
+          3,
+          "3/미술/조형과 표현/표현 방법"
         ],
         [
           4,
@@ -156,5 +169,10 @@
         ]
       ]
     }
-  }
+  },
+  "broadRows": 5101,
+  "stageOnlyRows": 27728,
+  "strongLinks": 9040,
+  "mediumLinks": 828,
+  "reviewLinks": 7703
 }
