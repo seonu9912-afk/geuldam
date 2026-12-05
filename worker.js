@@ -28,7 +28,15 @@ export default {
         stage="upstream";
         const upstream=new URL("https://stdict.korean.go.kr/api/search.do");
         upstream.search=new URLSearchParams({key:env.STDICT_API_KEY,q,req_type:"json",advanced:"y",method:prefix?"start":"exact",type1:"word",num:prefix?"100":"10",...(prefix?{start:String(1+(pageNumber-1)*100),pos:"1",letter_s:"2",letter_e:"4"}:{})}).toString();
-        const response=await fetch(upstream,{signal:AbortSignal.timeout(8000),redirect:"manual",headers:{Accept:"application/json"}});
+        let response=await fetch(upstream,{signal:AbortSignal.timeout(8000),redirect:"manual",headers:{Accept:"application/json"}});
+        for(let i=0;i<3&&[301,302,303,307,308].includes(response.status);i++){
+          const loc=response.headers.get("location");
+          if(!loc)return json({error:"dictionary_unavailable",stage:"redirect_missing"},502);
+          const target=new URL(loc,upstream);
+          if(target.protocol!=="https:"||!["stdict.korean.go.kr","kdict.korean.go.kr"].includes(target.hostname)||target.port||target.username||target.password||!target.pathname.includes("/api/"))return json({error:"dictionary_unavailable",stage:"redirect_unsupported",host:["stdict.korean.go.kr","kdict.korean.go.kr"].includes(target.hostname)?target.hostname:"other",path:target.pathname.replace(/[^a-zA-Z0-9/_.-]/g,"").slice(0,120)},502);
+          for(const [k,v] of upstream.searchParams)if(!target.searchParams.has(k))target.searchParams.set(k,v);
+          response=await fetch(target,{signal:AbortSignal.timeout(8000),redirect:"manual",headers:{Accept:"application/json"}});
+        }
         if(!response.ok)return json({error:"dictionary_unavailable",stage:"upstream_http",status:response.status},502);
         stage="parse";
         const raw=await response.text();
