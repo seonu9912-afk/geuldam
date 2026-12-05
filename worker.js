@@ -8,24 +8,41 @@ export default {
     const url=new URL(request.url);
     if(request.method!=="GET"&&request.method!=="HEAD")return new Response("Method Not Allowed",{status:405,headers:{...headers,Allow:"GET, HEAD"}});
     if(url.pathname==="/api/health")return json({status:"ok",service:"geuldam",dictionaryConfigured:!!env.STDICT_API_KEY});
-    if(url.pathname==="/api/dictionary"){
+    if(url.pathname==="/api/dictionary"||url.pathname==="/api/dictionary/prefix"){
       if(request.method!=="GET")return json({error:"method_not_allowed"},405);
       const q=(url.searchParams.get("q")||"").normalize("NFC").trim();
-      if(!/^[가-힣]{2,30}$/.test(q))return json({error:"invalid_word"},400);
+      const prefix=url.pathname.endsWith("/prefix");
+      if(!(prefix?/^[가-힣]$/:/^[가-힣]{2,30}$/).test(q))return json({error:"invalid_word"},400);
       if(!env.STDICT_API_KEY)return json({error:"dictionary_not_configured"},503);
       try {
         const ip=request.headers.get("CF-Connecting-IP")||"unknown";
         if(!(await env.DICTIONARY_IP_LIMIT.limit({key:ip})).success)return json({error:"rate_limited"},429);
-        const cacheKey=new Request(url.origin+"/api/dictionary?q="+encodeURIComponent(q));
+        const pageNumber=prefix?Number(url.searchParams.get("page")||1):1;
+        if(!Number.isInteger(pageNumber)||pageNumber<1||pageNumber>3)return json({error:"invalid_page"},400);
+        const cacheKey=new Request(url.origin+url.pathname+"?q="+encodeURIComponent(q)+(prefix?"&page="+pageNumber:""));
         const hit=await caches.default.match(cacheKey);
         if(hit)return json(await hit.json());
         if(!(await env.DICTIONARY_UPSTREAM_LIMIT.limit({key:"dictionary"})).success)return json({error:"rate_limited"},429);
         const upstream=new URL("https://stdict.korean.go.kr/api/search.do");
-        upstream.search=new URLSearchParams({key:env.STDICT_API_KEY,q,req_type:"json",advanced:"y",method:"exact",type1:"word",num:"10"}).toString();
+        upstream.search=new URLSearchParams({key:env.STDICT_API_KEY,q,req_type:"json",advanced:"y",method:prefix?"start":"exact",type1:"word",num:prefix?"100":"10",...(prefix?{start:String(1+(pageNumber-1)*100),pos:"1",letter_s:"2",letter_e:"4"}:{})}).toString();
         const response=await fetch(upstream,{signal:AbortSignal.timeout(8000),redirect:"error",headers:{Accept:"application/json"}});
         if(!response.ok)return json({error:"dictionary_unavailable"},502);
         const body=await response.json();
         if(!body.channel||body.error||!Number.isFinite(Number(body.channel.total)))return json({error:"dictionary_unavailable"},502);
+        if(prefix){
+          const seen=new Set(),items=[];
+          for(const item of toList(body.channel.item)){
+            const word=clean(item.word);
+            const sense=toList(item.sense).find(s=>s.definition&&s.type==="일반어"&&!s.cat);
+            if(!/^[가-힣]{2,4}$/.test(word)||!word.startsWith(q)||seen.has(word)||item.pos!=="명사"||!sense)continue;
+            const definition=String(sense.definition).replace(/<[^>]*>/g,"").slice(0,1000);
+            if(/방언|옛말|비속어|욕설|낮잡아|은어|속되게|성교|성기|음경|질^|자위|강간/.test(definition))continue;
+            seen.add(word);items.push({word,definition});
+          }
+          const result={items,more:Number(body.channel.total)>pageNumber*100,limited:pageNumber===3&&Number(body.channel.total)>300,source:"국립국어원 표준국어대사전"};
+          ctx.waitUntil(caches.default.put(cacheKey,Response.json(result,{headers:{"Cache-Control":"public,max-age=86400"}})).catch(()=>{}));
+          return json(result);
+        }
         const item=toList(body.channel.item).find(x=>clean(x.word)===q);
         const sense=toList(item?.sense).find(s=>s.definition);
         const result={found:!!item,word:q,definition:sense?String(sense.definition).replace(/<[^>]*>/g,"").slice(0,1000):null,pos:item?.pos||sense?.pos||null,source:"국립국어원 표준국어대사전"};
