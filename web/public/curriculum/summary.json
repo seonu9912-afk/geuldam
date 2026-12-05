@@ -11,15 +11,15 @@
     7410,
     5531,
     10358,
-    15516,
-    1185
+    13372,
+    3329
   ],
   "linkedStages": [
     2273,
     1621,
     3025,
-    3839,
-    784
+    2988,
+    1635
   ],
   "topicsCovered": 345,
   "teacherAgreement": 25,
@@ -251,7 +251,7 @@
   "highCuratedRows": 114,
   "matchedCuratedHeadwords": 1213,
   "curatedHeadwords": 2317,
-  "version": "1.4.1-stage-review",
+  "version": "1.5.0-upper-secondary-review",
   "topicStageRows": [
     2029,
     1476,
@@ -264,7 +264,7 @@
     "official-base": 22609,
     "curated-topic": 568,
     "manual-sense": 11,
-    "middle-default-review": 15265,
+    "middle-default-review": 13121,
     "concrete-familiar": 326,
     "reference": 1,
     "academic-semantic": 715,
@@ -277,13 +277,18 @@
     "literary-expression": 9,
     "literary-idiom": 74,
     "elementary-curriculum-anchor": 11,
-    "advanced-field-anchor": 4
+    "advanced-field-anchor": 4,
+    "upper-secondary-general": 1525,
+    "upper-secondary-specialist": 581,
+    "upper-secondary-context": 9,
+    "upper-secondary-literary": 17,
+    "upper-secondary-idiom": 12
   },
   "grade5Stages": [
     0,
     3,
     393,
-    15449,
-    1155
+    13305,
+    3299
   ]
 }
