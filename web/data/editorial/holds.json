@@ -334,6 +334,15 @@
   },
   {
     "batch": "weather-004",
+    "sourceId": 1808,
+    "senseIndex": 1,
+    "stage": 2,
+    "decision": "보류",
+    "topic": "S2-T19",
+    "reason": "관측 기구 뜻은 풍향계(22286)의 뜻과 같다. 장난감과 혼동되는 바람개비는 참고 후보로 두고, 관측 단원에서는 풍향계를 우선 비교한다."
+  },
+  {
+    "batch": "weather-004",
     "sourceId": 2181,
     "senseIndex": 1,
     "stage": 1,
