@@ -18,5 +18,5 @@ export function bindPilot(rows,assignments=PILOT){
 }
 export function selectTopicRows(linked,stage,subject='',topic='',subtopic=''){
  const ids=new Set(TAXONOMY.filter(t=>t.stage===stage&&(!subject||t.subject===subject)&&(!topic||t.topic===topic)&&(!subtopic||t.subtopic===subtopic)).map(t=>t.id));
- const out=new Map();for(const a of linked){if(!ids.has(a.topicId)||a.priority==='reference')continue;const key=String(a.row.id)+'|'+a.meaning;if(!out.has(key))out.set(key,{...a.row,definition:a.meaning,sourceDefinition:a.row.definition,learningStage:a.stage,classificationStatus:a.status});}return [...out.values()];
+ const out=new Map();for(const a of linked){if(!ids.has(a.topicId)||a.priority==='reference')continue;const key=String(a.row.id)+'|'+a.meaning;if(!out.has(key))out.set(key,{...a.row,definition:a.meaning,sourceDefinition:a.row.definition,learningStage:a.learningStage??a.stage,classificationStatus:a.status,...(a.senseIndex==null?{}:{senseIndex:a.senseIndex,studyKey:String(a.row.id)+':sense:'+a.senseIndex})});}return [...out.values()];
 }

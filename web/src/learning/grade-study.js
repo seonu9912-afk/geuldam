@@ -1,10 +1,10 @@
 // Local self-assessment is intentionally separate from scored game answers.
 export const STUDY_KEY='dailyvocab.grade-study.v1';
 export function readStudyProgress(storage=globalThis.localStorage){try{const p=JSON.parse(storage.getItem(STUDY_KEY)||'null');if(p?.version===1&&p.entries&&typeof p.entries==='object'&&!Array.isArray(p.entries))return p;}catch{}return {version:1,entries:{}};}
-export function gradeStudyStats(rows,progress){const found=rows.map(w=>progress.entries[String(w.id)]).filter(Boolean);return {seen:found.length,review:found.filter(v=>v.lastResult==='review').length};}
+export function gradeStudyStats(rows,progress){const found=rows.map(w=>progress.entries[w.studyKey||String(w.id)]).filter(Boolean);return {seen:found.length,review:found.filter(v=>v.lastResult==='review').length};}
 export function selectStudyWords(rows,progress,limit=10,rng=Math.random){
  const review=[],fresh=[],known=[];
- for(const w of rows){const p=progress.entries[String(w.id)];(p?.lastResult==='review'?review:p?known:fresh).push(w);}
+ for(const w of rows){const p=progress.entries[w.studyKey||String(w.id)];(p?.lastResult==='review'?review:p?known:fresh).push(w);}
  function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(rng()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
  const queue=[],used=new Set();
  for(const group of [shuffle(review),shuffle(fresh),shuffle(known)])for(const w of group){if(queue.length>=limit)return queue;if(!used.has(w.word)){used.add(w.word);queue.push(w);}}
@@ -12,7 +12,7 @@ export function selectStudyWords(rows,progress,limit=10,rng=Math.random){
 }
 export function markStudyWord(progress,row,result,storage=globalThis.localStorage){
  if(!['known','review'].includes(result))throw Error('Invalid self-assessment');
- const key=String(row.id),previous=progress.entries[key];progress.entries[key]={grade:row.grade,seen:(previous?.seen||0)+1,lastResult:result,last:Date.now()};
+ const key=row.studyKey||String(row.id),previous=progress.entries[key];progress.entries[key]={grade:row.grade,seen:(previous?.seen||0)+1,lastResult:result,last:Date.now()};
  try{storage.setItem(STUDY_KEY,JSON.stringify(progress));return true;}catch{return false;}
 }
 const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n;};
