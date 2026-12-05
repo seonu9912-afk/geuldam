@@ -1,7 +1,7 @@
 {
   "id": "weather-004",
   "owner": "scheduled-editor",
-  "state": "in-review",
+  "state": "verified",
   "sourceIds": [
     248,
     777,
@@ -104,6 +104,870 @@
     1040,
     1048
   ],
-  "reviews": [],
-  "lessons": []
+  "reviews": [
+    {
+      "sourceId": 248,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T10",
+      "reason": "반복되는 한 해의 변화를 묶어 부르는 말로, 나무의 모습과 옷차림이 바뀌는 때를 설명한다."
+    },
+    {
+      "sourceId": 777,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T10",
+      "reason": "하루의 하늘·바람·비 상태를 묶어 오늘 본 일을 이야기하는 출발점이다."
+    },
+    {
+      "sourceId": 2503,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T10",
+      "reason": "비가 갑자기 세차게 내린 뒤 금방 그친 장면을 구체적인 이름으로 표현한다."
+    },
+    {
+      "sourceId": 2785,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T10",
+      "reason": "바람이나 날씨가 상당히 차갑게 느껴지는 때를 묘사한다. 사람의 태도와 구별한다."
+    },
+    {
+      "sourceId": 208,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "제외",
+      "topic": "S1-T10",
+      "reason": "추운 계절의 익숙한 이름은 예문에서 활용할 수 있다. 추위가 변하는 모습을 표현하는 말을 우선한다."
+    },
+    {
+      "sourceId": 3128,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "제외",
+      "topic": "S1-T10",
+      "reason": "계절 이름을 추가하는 것보다 여름비의 길이와 세기를 나타내는 말이 경험 표현을 더 넓힌다."
+    },
+    {
+      "sourceId": 50,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "제외",
+      "topic": "S1-T10",
+      "reason": "널리 익숙한 계절명이다. 단풍처럼 가을이 왔음을 판단할 수 있는 관찰 어휘를 우선한다."
+    },
+    {
+      "sourceId": 209,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "제외",
+      "topic": "S1-T10",
+      "reason": "겨울인 때를 뜻해 이미 쓰는 겨울과 교재에서 새로 배울 의미가 겹친다."
+    },
+    {
+      "sourceId": 278,
+      "senseIndex": 4,
+      "stage": 3,
+      "decision": "보류",
+      "topic": "S3-T12",
+      "reason": "날씨를 사납다고 평가하는 서술로 쓸 수 있으나 냄새나 성격을 나타내는 용례와 비교해 대표 뜻을 정할 필요가 있다."
+    },
+    {
+      "sourceId": 555,
+      "senseIndex": 0,
+      "stage": 2,
+      "decision": "선정",
+      "topic": "S2-T19",
+      "reason": "대기의 온도를 재어 비교하는 관찰 용어다. 단순히 덥거나 춥다고 느끼는 진술을 기록으로 발전시킨다."
+    },
+    {
+      "sourceId": 921,
+      "senseIndex": 5,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T32",
+      "reason": "태풍의 중심을 가리키는 기상 용어다. 신체 기관이나 하늘에서 내리는 눈에 잘못 연결되지 않도록 뜻을 특정했다."
+    },
+    {
+      "sourceId": 922,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "제외",
+      "topic": "S1-T10",
+      "reason": "하늘에서 내리는 눈은 저학년이 아는 현상 이름이다. 강한 바람이 동반된 눈보라를 별도로 배우는 편이 표현 확장에 알맞다."
+    },
+    {
+      "sourceId": 927,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T10",
+      "reason": "바람에 눈이 휘몰아치는 겨울 장면을 눈이 단순히 내리는 장면과 구별한다."
+    },
+    {
+      "sourceId": 1103,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T07",
+      "reason": "더운 기운이 몸에 미치는 영향을 말하며 쉬거나 물을 마실 필요를 설명한다."
+    },
+    {
+      "sourceId": 1344,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T07",
+      "reason": "활동 뒤 피부에 맺히는 액체를 가리켜 더위에 몸이 어떻게 반응했는지 전한다."
+    },
+    {
+      "sourceId": 1349,
+      "senseIndex": 2,
+      "stage": 2,
+      "decision": "선정",
+      "topic": "S2-T01",
+      "reason": "일을 하기에 알맞은 시기를 고르는 뜻을 생활 계획에 적용한다. 끼니와 계절 뜻은 따로 본다."
+    },
+    {
+      "sourceId": 1550,
+      "senseIndex": 2,
+      "stage": 3,
+      "decision": "선정",
+      "topic": "S3-T12",
+      "reason": "몹시 추운 날씨를 맵다고 표현하는 용법을 맛 표현과 대비해 묘사 글에 쓴다."
+    },
+    {
+      "sourceId": 1806,
+      "senseIndex": 0,
+      "stage": 2,
+      "decision": "선정",
+      "topic": "S2-T18",
+      "reason": "공기가 움직인다는 뜻을 바람이 물체를 밀거나 움직이는 관찰에 연결한다."
+    },
+    {
+      "sourceId": 1808,
+      "senseIndex": 1,
+      "stage": 2,
+      "decision": "선정",
+      "topic": "S2-T19",
+      "reason": "바람의 방향을 관측하는 기구 뜻을 장난감 뜻과 구분해 관측 기록에 쓴다."
+    },
+    {
+      "sourceId": 2063,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "제외",
+      "topic": "S1-T10",
+      "reason": "첫 계절의 이름은 일상 경험으로 충분하며 계절 어휘 수를 채우기 위해 별도 선정할 필요가 낮다."
+    },
+    {
+      "sourceId": 2064,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "제외",
+      "topic": "S1-T10",
+      "reason": "봄의 어느 날이라는 뜻은 봄과 날로 풀린다. 변화의 성격을 표현하는 새 말의 우선순위가 높다."
+    },
+    {
+      "sourceId": 2172,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "제외",
+      "topic": "S1-T10",
+      "reason": "비의 기본 의미를 전제로 소나기·빗줄기·장마를 비교할 수 있다. 기본 이름을 따로 반복할 필요가 낮다."
+    },
+    {
+      "sourceId": 2181,
+      "senseIndex": 1,
+      "stage": 1,
+      "decision": "보류",
+      "topic": "S1-T10",
+      "reason": "비가 내리면서 바람이 부는 뜻은 눈보라와 다른 장면이다. 비와 바람이 결합되는 표현의 추가 필요성을 비교한다."
+    },
+    {
+      "sourceId": 2212,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T10",
+      "reason": "비가 줄을 이룰 만큼 세차게 내리는 보이는 모습을 묘사하게 한다."
+    },
+    {
+      "sourceId": 2297,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "선정",
+      "topic": "S3-T17",
+      "reason": "강수량이 적은 지역에서 식물과 사람의 생활이 어떻게 달라지는지 읽는 지리 개념이다."
+    },
+    {
+      "sourceId": 2349,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T07",
+      "reason": "물에 넣고 끓이는 조리 동작을 굽기나 볶기와 구별한다. 무더운 날씨를 과장하는 뜻은 분리한다."
+    },
+    {
+      "sourceId": 2417,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "제외",
+      "topic": "S1-T07",
+      "reason": "씻는 일의 충분히 익숙한 명칭이다. 위생 행동을 세밀하게 표현하는 말이나 건강 상태 설명을 우선한다."
+    },
+    {
+      "sourceId": 2418,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "제외",
+      "topic": "S1-T07",
+      "reason": "샤워라는 명사에 행동이 더해진 말이다. 같은 씻기 경험에 별도 학습어를 배정할 필요가 작다."
+    },
+    {
+      "sourceId": 2823,
+      "senseIndex": 0,
+      "stage": 2,
+      "decision": "선정",
+      "topic": "S2-T02",
+      "reason": "외롭고 적적한 마음을 주변 사람이나 분위기와 연결해 설명한다. 음산한 날씨를 가리키는 뜻과 구분한다."
+    },
+    {
+      "sourceId": 3129,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "제외",
+      "topic": "S1-T10",
+      "reason": "이미 아는 여름에 철을 더해 같은 계절을 지칭하는 말로 새 의미가 작다."
+    },
+    {
+      "sourceId": 3210,
+      "senseIndex": 3,
+      "stage": 2,
+      "decision": "선정",
+      "topic": "S2-T08",
+      "reason": "계절이 왔다 가는 일이 반복되는 과정을 설명한다. 사람의 왕래와 다른 뜻을 익힌다."
+    },
+    {
+      "sourceId": 3213,
+      "senseIndex": 16,
+      "stage": 1,
+      "decision": "제외",
+      "topic": "S1-T10",
+      "reason": "비가 오다는 흔히 쓰는 결합이다. 많은 뜻 가운데 이 용법을 핵심 슬롯에 다시 넣는 것보다 비의 성질을 익히는 편이 효과적이다."
+    },
+    {
+      "sourceId": 3726,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T10",
+      "reason": "여름에 비가 여러 날 이어진 경험을 짧게 그치는 소나기와 대조한다."
+    },
+    {
+      "sourceId": 3776,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T12",
+      "reason": "해가 져서 어두워지는 때를 하루 일의 순서 속에서 묘사한다."
+    },
+    {
+      "sourceId": 3957,
+      "senseIndex": 5,
+      "stage": 1,
+      "decision": "제외",
+      "topic": "S1-T10",
+      "reason": "날씨가 좋다는 표현은 맑거나 고른 상태를 두루 일러 준다. 관찰한 차이를 더 구체화하는 표현을 우선한다."
+    },
+    {
+      "sourceId": 4053,
+      "senseIndex": 4,
+      "stage": 2,
+      "decision": "보류",
+      "topic": "S2-T01",
+      "reason": "방학 등을 보내는 뜻은 생활 계획과 연결되지만 일상의 보내다와 비교해 교육적 차이를 확인한다."
+    },
+    {
+      "sourceId": 4169,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T10",
+      "reason": "하늘이 흐려지는 변화에 쓰는 말임을 익히고 얼굴을 찡그리는 뜻과 구별한다."
+    },
+    {
+      "sourceId": 4182,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "제외",
+      "topic": "S1-T01",
+      "reason": "차갑게 닿는 느낌은 익숙한 기본 표현이다. 그 느낌으로 몸이 시린 상태를 말하는 선정어와 함께 예문에서 활용한다."
+    },
+    {
+      "sourceId": 4188,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "보류",
+      "topic": "S1-T14",
+      "reason": "대기의 온도와 물체의 온도를 함께 가리키는 말이다. 차갑다와 쓰임이 가까워 성질 회차의 대표어를 비교한다."
+    },
+    {
+      "sourceId": 4238,
+      "senseIndex": 2,
+      "stage": 2,
+      "decision": "선정",
+      "topic": "S2-T11",
+      "reason": "계절을 사람처럼 찾아온다고 표현할 때 생기는 효과를 실제 방문을 뜻하는 용법과 비교한다."
+    },
+    {
+      "sourceId": 4464,
+      "senseIndex": 0,
+      "stage": 2,
+      "decision": "선정",
+      "topic": "S2-T19",
+      "reason": "기상 보도에서 큰비·강한 바람을 동반할 수 있는 현상을 이름 붙여 관찰 기록과 연결한다."
+    },
+    {
+      "sourceId": 4615,
+      "senseIndex": 2,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T10",
+      "reason": "겨울인데도 바람이 없고 따뜻한 날을 나타낸다. 이불의 촉감과 구별한다."
+    },
+    {
+      "sourceId": 4630,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "선정",
+      "topic": "S3-T04",
+      "reason": "매우 세찬 바람에 대비할 행동을 안전 안내에서 읽는다. 풍력 계급의 전문 뜻은 분리한다."
+    },
+    {
+      "sourceId": 4657,
+      "senseIndex": 10,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T10",
+      "reason": "추웠던 날씨가 누그러지는 변화를 말한다. 매듭이 풀리거나 얼음이 녹는 뜻과 구별한다."
+    },
+    {
+      "sourceId": 4728,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T12",
+      "reason": "겨울 전체와 추위가 한창인 시기를 가르는 말로 일정 속 때를 짚게 한다."
+    },
+    {
+      "sourceId": 4751,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "제외",
+      "topic": "S1-T12",
+      "reason": "여름 더위가 한창인 때라는 구조가 한겨울과 대응한다. 두 낱말을 별도 항목으로 반복하기보다 비교 용례로 쓴다."
+    },
+    {
+      "sourceId": 5012,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "제외",
+      "topic": "S1-T10",
+      "reason": "계절과 바람의 결합만으로 뜻을 짐작할 수 있어 바람이 어떻게 느껴지는지 표현하는 말에 우선권을 둔다."
+    },
+    {
+      "sourceId": 5062,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T10",
+      "reason": "비가 그친 뒤 하늘이 맑아지는 변화를 하나의 동사로 표현한다."
+    },
+    {
+      "sourceId": 5093,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "제외",
+      "topic": "S1-T10",
+      "reason": "겨울철의 어느 날이라는 뜻은 구성 요소로 이해할 수 있다. 새로운 날씨 상태의 구별이 생기지 않는다."
+    },
+    {
+      "sourceId": 5094,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "제외",
+      "topic": "S1-T10",
+      "reason": "겨울에 부는 찬 바람은 예문에 쓸 수 있다. 쌀쌀하다 등 느낌을 나타내는 어휘가 여러 상황에 쓰인다."
+    },
+    {
+      "sourceId": 5281,
+      "senseIndex": 2,
+      "stage": 3,
+      "decision": "선정",
+      "topic": "S3-T17",
+      "reason": "하루 날씨와 달리 한 지역에 여러 해에 걸쳐 나타나는 기상 상태의 특성을 자료로 비교한다."
+    },
+    {
+      "sourceId": 6041,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "제외",
+      "topic": "S1-T05",
+      "reason": "물을 뿌리는 목욕 도구의 명칭이다. 물건을 다루는 행동을 늘리는 편이 저학년의 표현 목표에 가깝다."
+    },
+    {
+      "sourceId": 6376,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "제외",
+      "topic": "S1-T10",
+      "reason": "여름의 날이나 그날 날씨를 뜻해 여름·날과 교육 내용이 겹친다."
+    },
+    {
+      "sourceId": 6391,
+      "senseIndex": 3,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T32",
+      "reason": "위쪽보다 아래쪽 공기가 더 차가워지는 기상 현상을 가리킨다. 경기 형세가 뒤집히는 뜻과 분리한다."
+    },
+    {
+      "sourceId": 6928,
+      "senseIndex": 2,
+      "stage": 3,
+      "decision": "보류",
+      "topic": "S3-T12",
+      "reason": "날씨가 한계를 넘는 정도를 표현하는 말이다. 심함을 나타내는 다른 표현에 비해 적절한 맥락이 분명한지 재검토한다."
+    },
+    {
+      "sourceId": 7444,
+      "senseIndex": 1,
+      "stage": 2,
+      "decision": "선정",
+      "topic": "S2-T19",
+      "reason": "하늘이 뿌옇게 보이는 관찰과 바람에 이동한 먼지 현상을 연결한다. 단순히 누런 모래를 가리키는 뜻과 구별한다."
+    },
+    {
+      "sourceId": 7446,
+      "senseIndex": 2,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T32",
+      "reason": "바람에 실려 온 미세한 물질이 쌓여 이루어진 퇴적물을 읽는다. 공중에 먼지가 떠 있는 황사와 구별한다."
+    },
+    {
+      "sourceId": 10537,
+      "senseIndex": 0,
+      "stage": 2,
+      "decision": "선정",
+      "topic": "S2-T09",
+      "reason": "등장인물이 어느 시기나 때를 회상하는지 짚는 시간 표현으로 읽는다. 계절을 뜻하는 다른 용법과 구별한다."
+    },
+    {
+      "sourceId": 85,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "제외",
+      "topic": "S1-T09",
+      "reason": "바닷새를 소개하는 좋은 관찰 대상이지만 개별 새 이름보다 깃털·날개처럼 여러 새에 적용하는 말의 가치가 높다."
+    },
+    {
+      "sourceId": 106,
+      "senseIndex": 1,
+      "stage": 2,
+      "decision": "선정",
+      "topic": "S2-T16",
+      "reason": "먹는 둥근 부분이 덩이줄기라는 뜻을 고구마의 덩이뿌리와 비교해 식물의 구조를 관찰한다."
+    },
+    {
+      "sourceId": 127,
+      "senseIndex": 0,
+      "stage": 2,
+      "decision": "보류",
+      "topic": "S2-T16",
+      "reason": "올챙이에서 자라는 변화를 설명하기 좋은 동물이나 이름 자체와 한살이의 과정어 중 무엇을 핵심으로 할지 비교한다."
+    },
+    {
+      "sourceId": 129,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "보류",
+      "topic": "S1-T09",
+      "reason": "봄에 볼 수 있는 꽃나무의 사례다. 피다·시들다 등 여러 식물에 적용되는 관찰 어휘를 먼저 배치한다."
+    },
+    {
+      "sourceId": 132,
+      "senseIndex": 0,
+      "stage": 2,
+      "decision": "보류",
+      "topic": "S2-T16",
+      "reason": "곤충의 몸을 관찰하는 사례로 적합하지만 개미의 이름 자체를 새로 학습할 필요는 낮아 구체적 학습 목표를 확인한다."
+    },
+    {
+      "sourceId": 146,
+      "senseIndex": 0,
+      "stage": 2,
+      "decision": "선정",
+      "topic": "S2-T16",
+      "reason": "거미와 곤충의 다리 수·몸 구분을 관찰해 겉모습이 비슷해도 다른 무리임을 설명한다."
+    },
+    {
+      "sourceId": 148,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "제외",
+      "topic": "S1-T09",
+      "reason": "몸을 등딱지가 덮은 동물의 관찰 사례로 충분하다. 그 이름을 별도 학습 가치가 큰 항목으로 선정할 근거가 약하다."
+    },
+    {
+      "sourceId": 177,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "선정",
+      "topic": "S3-T19",
+      "reason": "저장된 화학 에너지가 전기 회로의 에너지원으로 쓰이는 생활 사례를 제공한다. 날씨와의 자동 연결은 채택하지 않는다."
+    },
+    {
+      "sourceId": 230,
+      "senseIndex": 1,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T31",
+      "reason": "생물이 자원이나 공간 등을 두고 경쟁하는 뜻을 사람끼리 겨루는 일반 뜻과 구분해 생태 관계를 설명한다."
+    },
+    {
+      "sourceId": 254,
+      "senseIndex": 1,
+      "stage": 2,
+      "decision": "선정",
+      "topic": "S2-T16",
+      "reason": "먹는 부분이 덩이뿌리라는 뜻을 감자의 덩이줄기와 나란히 관찰해 땅속 기관을 구별한다."
+    },
+    {
+      "sourceId": 255,
+      "senseIndex": 2,
+      "stage": 2,
+      "decision": "보류",
+      "topic": "S2-T11",
+      "reason": "동물의 살을 가리키는 익숙한 뜻 외에 물고기 전체를 이르는 쓰임이 있다. 실제 문장에서의 혼동 정도를 비교한다."
+    },
+    {
+      "sourceId": 256,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "제외",
+      "topic": "S1-T07",
+      "reason": "식탁에서 만나는 생선 이름이지만 음식의 맛·상태·건강을 표현하는 말보다 여러 장면에 쓸 여지가 작다."
+    },
+    {
+      "sourceId": 257,
+      "senseIndex": 0,
+      "stage": 2,
+      "decision": "선정",
+      "topic": "S2-T16",
+      "reason": "물속에 사는 생물이 모두 어류는 아님을 설명하는 분류 비교 사례다. 서식지와 새끼를 기르는 특징을 연결한다."
+    },
+    {
+      "sourceId": 277,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "제외",
+      "topic": "S1-T09",
+      "reason": "가시가 난 동물을 관찰하는 예로 쓰되 개별 명칭보다 몸의 겉모습을 설명하는 말이 더 넓게 쓰인다."
+    },
+    {
+      "sourceId": 279,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "제외",
+      "topic": "S1-T09",
+      "reason": "친숙한 반려동물의 이름이다. 처음 듣는 행동이나 상태를 표현하는 낱말의 우선순위가 높다."
+    },
+    {
+      "sourceId": 286,
+      "senseIndex": 1,
+      "stage": 1,
+      "decision": "제외",
+      "topic": "S1-T07",
+      "reason": "식재료 이름 자체는 익숙하고 매운맛은 다른 표현으로 여러 음식에 적용할 수 있어 예시로 둔다."
+    },
+    {
+      "sourceId": 295,
+      "senseIndex": 0,
+      "stage": 2,
+      "decision": "선정",
+      "topic": "S2-T16",
+      "reason": "여러 생물의 몸을 관찰하고 공통 특징을 가진 무리를 부르는 상위어로 쓴다."
+    },
+    {
+      "sourceId": 308,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "선정",
+      "topic": "S3-T18",
+      "reason": "눈에 보이는 곰팡이를 균류의 예로 알아보고 자라는 환경과 연결한다. 식물로 잘못 묶지 않도록 한다."
+    },
+    {
+      "sourceId": 320,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "보류",
+      "topic": "S4-T32",
+      "reason": "화석과 지층에서 과거의 지구 환경을 읽는 회차에 중생대 동물의 사례로 쓸 수 있다. 이름 자체보다 화석 증거를 해석하는 용어를 우선할지 비교한다."
+    },
+    {
+      "sourceId": 326,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "제외",
+      "topic": "S1-T09",
+      "reason": "화려한 깃의 예가 되는 새다. 특징을 표현하는 깃털의 학습이 다른 종의 관찰에도 적용된다."
+    },
+    {
+      "sourceId": 370,
+      "senseIndex": 1,
+      "stage": 4,
+      "decision": "보류",
+      "topic": "S4-T18",
+      "reason": "사람을 비유하는 용법은 작품 속 인물 태도를 읽는 데 쓸 수 있다. 특정 동물의 부정적 인상을 일반화하지 않는 문맥이 필요하다."
+    },
+    {
+      "sourceId": 400,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "제외",
+      "topic": "S1-T09",
+      "reason": "대표적인 가을꽃으로 관찰할 수 있으나 개별 종 이름은 식물 변화의 공통 표현보다 학습 전이가 작다."
+    },
+    {
+      "sourceId": 515,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "제외",
+      "topic": "S1-T09",
+      "reason": "관상용 물고기 이름은 학습자에게 대체로 익숙해 생김새나 움직임의 표현을 예시와 함께 익히는 편을 택한다."
+    },
+    {
+      "sourceId": 542,
+      "senseIndex": 1,
+      "stage": 4,
+      "decision": "보류",
+      "topic": "S4-T17",
+      "reason": "상상 속 동물을 가리키는 별도 뜻은 고전 서사에서 활용할 수 있다. 작품과 배경지식이 확보될 때 다시 검토한다."
+    },
+    {
+      "sourceId": 597,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T09",
+      "reason": "여러 새의 겉모습을 관찰해 몸을 덮은 부분의 이름과 느낌을 설명한다."
+    },
+    {
+      "sourceId": 615,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "제외",
+      "topic": "S1-T09",
+      "reason": "주변 새의 좋은 관찰 사례지만 개별 종 이름을 쌓기보다 여러 새에 공통되는 부위·동작을 학습한다."
+    },
+    {
+      "sourceId": 675,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "선정",
+      "topic": "S3-T18",
+      "reason": "식물의 번식 기관이라는 의미를 꽃의 구조와 기능에 연결한다. 아름다움을 가리키는 비유적 뜻은 분리한다."
+    },
+    {
+      "sourceId": 694,
+      "senseIndex": 1,
+      "stage": 2,
+      "decision": "선정",
+      "topic": "S2-T16",
+      "reason": "꽃에서 분비되는 당 성분 액체라는 뜻으로 식물과 찾아오는 곤충의 관계를 설명한다. 벌이 모아 둔 꿀과 구별한다."
+    },
+    {
+      "sourceId": 716,
+      "senseIndex": 0,
+      "stage": 2,
+      "decision": "선정",
+      "topic": "S2-T17",
+      "reason": "액체가 가열되어 거품이 솟는 모습을 관찰해 물질 변화의 기초 표현을 익힌다."
+    },
+    {
+      "sourceId": 746,
+      "senseIndex": 1,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T05",
+      "reason": "살아 있는 나무와 달리 가구나 물건을 만드는 재료를 가리키는 뜻으로 일상의 물건을 설명한다."
+    },
+    {
+      "sourceId": 750,
+      "senseIndex": 0,
+      "stage": 2,
+      "decision": "보류",
+      "topic": "S2-T16",
+      "reason": "생물의 성장 과정을 관찰하는 대표 사례지만 이름 자체의 우선순위는 애벌레·번데기 같은 과정 어휘와 비교한다."
+    },
+    {
+      "sourceId": 764,
+      "senseIndex": 0,
+      "stage": 2,
+      "decision": "보류",
+      "topic": "S2-T16",
+      "reason": "건조한 환경에 사는 생물의 예다. 적응을 설명하는 목표와 개별 이름을 학습하는 목표의 차이를 고려한다."
+    },
+    {
+      "sourceId": 772,
+      "senseIndex": 3,
+      "stage": 3,
+      "decision": "선정",
+      "topic": "S3-T18",
+      "reason": "씨에 붙어 바람에 날도록 돕는 부분을 알아보고 씨가 퍼지는 과정을 설명한다. 동물의 날개와 구별한다."
+    },
+    {
+      "sourceId": 880,
+      "senseIndex": 0,
+      "stage": 2,
+      "decision": "선정",
+      "topic": "S2-T17",
+      "reason": "얼음이 열을 받아 물이 되는 변화를 기술한다. 설탕이 물에 풀리는 뜻과 구별해 학습한다."
+    },
+    {
+      "sourceId": 946,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "제외",
+      "topic": "S1-T09",
+      "reason": "익숙한 동물 이름으로 살릴 수 있는 관찰 사례지만, 생물의 상태나 관계를 표현하는 말을 우선한다."
+    },
+    {
+      "sourceId": 969,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "제외",
+      "topic": "S1-T09",
+      "reason": "생물 관찰의 예로 쓸 수 있으나 종류의 명칭만 익히는 활동보다 움직임과 특징의 표현을 우선한다."
+    },
+    {
+      "sourceId": 1008,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T10",
+      "reason": "날씨가 달라지며 잎 색이 변한 모습을 가을을 알아보는 단서로 말한다."
+    },
+    {
+      "sourceId": 1012,
+      "senseIndex": 2,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T12",
+      "reason": "날짜와 계획을 말할 때 한 해를 나눈 일정한 기간을 가리키는 뜻을 천체와 구분한다."
+    },
+    {
+      "sourceId": 1032,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "보류",
+      "topic": "S1-T09",
+      "reason": "움직임과 집 모양을 관찰하기 좋은 대상이다. 느린 움직임을 나타내는 어휘와 견주어 학습 가치를 정한다."
+    },
+    {
+      "sourceId": 1033,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "제외",
+      "topic": "S1-T09",
+      "reason": "일상의 가축으로 이름이 익숙해 새의 공통 특징이나 성장 과정을 말하는 어휘를 우선한다."
+    },
+    {
+      "sourceId": 1040,
+      "senseIndex": 2,
+      "stage": 3,
+      "decision": "보류",
+      "topic": "S3-T04",
+      "reason": "가공품인 담배는 건강 안전 지문의 대상이나 명칭 자체보다 흡연과 건강의 관계를 이해하는 말이 필요한지 살핀다."
+    },
+    {
+      "sourceId": 1048,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "제외",
+      "topic": "S1-T07",
+      "reason": "익숙한 채소 이름만으로는 음식의 맛과 상태, 건강을 표현하는 범위가 크게 넓어지지 않아 생활 사례로 둔다."
+    }
+  ],
+  "lessons": [
+    {
+      "topic": "S1-T10",
+      "slot": 1,
+      "title": "갑자기 오는 비와 오래 이어지는 비",
+      "items": [
+        [
+          777,
+          0
+        ],
+        [
+          4169,
+          0
+        ],
+        [
+          2212,
+          0
+        ],
+        [
+          2503,
+          0
+        ],
+        [
+          5062,
+          0
+        ],
+        [
+          3726,
+          0
+        ]
+      ]
+    },
+    {
+      "topic": "S1-T10",
+      "slot": 2,
+      "title": "계절이 바뀌면 무엇이 달라질까",
+      "items": [
+        [
+          248,
+          0
+        ],
+        [
+          1008,
+          0
+        ],
+        [
+          2785,
+          0
+        ],
+        [
+          927,
+          0
+        ],
+        [
+          4615,
+          2
+        ],
+        [
+          4657,
+          10
+        ]
+      ]
+    }
+  ]
 }

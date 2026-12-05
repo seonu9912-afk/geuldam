@@ -322,5 +322,149 @@
     "decision": "보류",
     "topic": "S3-T14",
     "reason": "무엇을 처음 시작한 사람을 가리킨다. 돈이나 물품을 지원하는 원조와 구분해 인물 서술의 쓰임을 살핀다."
+  },
+  {
+    "batch": "weather-004",
+    "sourceId": 278,
+    "senseIndex": 4,
+    "stage": 3,
+    "decision": "보류",
+    "topic": "S3-T12",
+    "reason": "날씨를 사납다고 평가하는 서술로 쓸 수 있으나 냄새나 성격을 나타내는 용례와 비교해 대표 뜻을 정할 필요가 있다."
+  },
+  {
+    "batch": "weather-004",
+    "sourceId": 2181,
+    "senseIndex": 1,
+    "stage": 1,
+    "decision": "보류",
+    "topic": "S1-T10",
+    "reason": "비가 내리면서 바람이 부는 뜻은 눈보라와 다른 장면이다. 비와 바람이 결합되는 표현의 추가 필요성을 비교한다."
+  },
+  {
+    "batch": "weather-004",
+    "sourceId": 4053,
+    "senseIndex": 4,
+    "stage": 2,
+    "decision": "보류",
+    "topic": "S2-T01",
+    "reason": "방학 등을 보내는 뜻은 생활 계획과 연결되지만 일상의 보내다와 비교해 교육적 차이를 확인한다."
+  },
+  {
+    "batch": "weather-004",
+    "sourceId": 4188,
+    "senseIndex": 0,
+    "stage": 1,
+    "decision": "보류",
+    "topic": "S1-T14",
+    "reason": "대기의 온도와 물체의 온도를 함께 가리키는 말이다. 차갑다와 쓰임이 가까워 성질 회차의 대표어를 비교한다."
+  },
+  {
+    "batch": "weather-004",
+    "sourceId": 6928,
+    "senseIndex": 2,
+    "stage": 3,
+    "decision": "보류",
+    "topic": "S3-T12",
+    "reason": "날씨가 한계를 넘는 정도를 표현하는 말이다. 심함을 나타내는 다른 표현에 비해 적절한 맥락이 분명한지 재검토한다."
+  },
+  {
+    "batch": "weather-004",
+    "sourceId": 127,
+    "senseIndex": 0,
+    "stage": 2,
+    "decision": "보류",
+    "topic": "S2-T16",
+    "reason": "올챙이에서 자라는 변화를 설명하기 좋은 동물이나 이름 자체와 한살이의 과정어 중 무엇을 핵심으로 할지 비교한다."
+  },
+  {
+    "batch": "weather-004",
+    "sourceId": 129,
+    "senseIndex": 0,
+    "stage": 1,
+    "decision": "보류",
+    "topic": "S1-T09",
+    "reason": "봄에 볼 수 있는 꽃나무의 사례다. 피다·시들다 등 여러 식물에 적용되는 관찰 어휘를 먼저 배치한다."
+  },
+  {
+    "batch": "weather-004",
+    "sourceId": 132,
+    "senseIndex": 0,
+    "stage": 2,
+    "decision": "보류",
+    "topic": "S2-T16",
+    "reason": "곤충의 몸을 관찰하는 사례로 적합하지만 개미의 이름 자체를 새로 학습할 필요는 낮아 구체적 학습 목표를 확인한다."
+  },
+  {
+    "batch": "weather-004",
+    "sourceId": 255,
+    "senseIndex": 2,
+    "stage": 2,
+    "decision": "보류",
+    "topic": "S2-T11",
+    "reason": "동물의 살을 가리키는 익숙한 뜻 외에 물고기 전체를 이르는 쓰임이 있다. 실제 문장에서의 혼동 정도를 비교한다."
+  },
+  {
+    "batch": "weather-004",
+    "sourceId": 320,
+    "senseIndex": 0,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T32",
+    "reason": "화석과 지층에서 과거의 지구 환경을 읽는 회차에 중생대 동물의 사례로 쓸 수 있다. 이름 자체보다 화석 증거를 해석하는 용어를 우선할지 비교한다."
+  },
+  {
+    "batch": "weather-004",
+    "sourceId": 370,
+    "senseIndex": 1,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T18",
+    "reason": "사람을 비유하는 용법은 작품 속 인물 태도를 읽는 데 쓸 수 있다. 특정 동물의 부정적 인상을 일반화하지 않는 문맥이 필요하다."
+  },
+  {
+    "batch": "weather-004",
+    "sourceId": 542,
+    "senseIndex": 1,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T17",
+    "reason": "상상 속 동물을 가리키는 별도 뜻은 고전 서사에서 활용할 수 있다. 작품과 배경지식이 확보될 때 다시 검토한다."
+  },
+  {
+    "batch": "weather-004",
+    "sourceId": 750,
+    "senseIndex": 0,
+    "stage": 2,
+    "decision": "보류",
+    "topic": "S2-T16",
+    "reason": "생물의 성장 과정을 관찰하는 대표 사례지만 이름 자체의 우선순위는 애벌레·번데기 같은 과정 어휘와 비교한다."
+  },
+  {
+    "batch": "weather-004",
+    "sourceId": 764,
+    "senseIndex": 0,
+    "stage": 2,
+    "decision": "보류",
+    "topic": "S2-T16",
+    "reason": "건조한 환경에 사는 생물의 예다. 적응을 설명하는 목표와 개별 이름을 학습하는 목표의 차이를 고려한다."
+  },
+  {
+    "batch": "weather-004",
+    "sourceId": 1032,
+    "senseIndex": 0,
+    "stage": 1,
+    "decision": "보류",
+    "topic": "S1-T09",
+    "reason": "움직임과 집 모양을 관찰하기 좋은 대상이다. 느린 움직임을 나타내는 어휘와 견주어 학습 가치를 정한다."
+  },
+  {
+    "batch": "weather-004",
+    "sourceId": 1040,
+    "senseIndex": 2,
+    "stage": 3,
+    "decision": "보류",
+    "topic": "S3-T04",
+    "reason": "가공품인 담배는 건강 안전 지문의 대상이나 명칭 자체보다 흡연과 건강의 관계를 이해하는 말이 필요한지 살핀다."
   }
 ]
