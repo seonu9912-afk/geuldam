@@ -1,0 +1,894 @@
+{
+  "schemaVersion": 1,
+  "stage": 4,
+  "status": "draft-not-for-production",
+  "source": {
+    "description": "기존 40,000개 원본 어휘; 변경 없음",
+    "baseBranch": "v1-foundation",
+    "sourcePaths": "web/public/grades/grade-1~5.json"
+  },
+  "target": {
+    "areas": 6,
+    "topics": 35,
+    "lessons": 80,
+    "words": 1200,
+    "wordsPerLesson": 15
+  },
+  "selectionRubric": {
+    "educationalNeed": 25,
+    "thinkingAndExpression": 25,
+    "readingContribution": 20,
+    "subjectUse": 10,
+    "contemporaryUse": 10,
+    "stageFit": 5,
+    "topicFit": 5
+  },
+  "notes": [
+    "이번 채팅의 6회차만 저장하며 과거 80회차 초안 전체는 복구되지 않았음.",
+    "영역명과 회차 순서는 임시 편성. 기존 단계와 독립적인 학습용 후보이며 최종 단계·뜻 단위 확인 및 중복 검토가 필요함.",
+    "원본 미확인 복합어는 임시 후보로 보존하며 가짜 원본 ID를 할당하지 않음.",
+    "reviewDecisions는 앞선 표본 판정 기록이며 lessons와 별개이고 누적 편성 수에 포함하지 않음."
+  ],
+  "counts": {
+    "lessons": 6,
+    "words": 90,
+    "sourceMatched": 82,
+    "supplementReview": 8
+  },
+  "lessons": [
+    {
+      "id": "S4-D001",
+      "area": "생활과 사회",
+      "topic": "공적인 의사소통",
+      "status": "draft",
+      "items": [
+        {
+          "headword": "지참하다",
+          "sourceId": 36578,
+          "sourceGrade": 5,
+          "homonym": "2",
+          "origin": "持參하다",
+          "status": "source-matched"
+        },
+        {
+          "headword": "구비하다",
+          "sourceId": 24754,
+          "sourceGrade": 5,
+          "homonym": "0",
+          "origin": "具備하다",
+          "status": "source-matched"
+        },
+        {
+          "headword": "착수하다",
+          "sourceId": 36938,
+          "sourceGrade": 5,
+          "homonym": "2",
+          "origin": "着手하다",
+          "meaningHint": "어떤 일을 시작하다",
+          "status": "source-matched"
+        },
+        {
+          "headword": "유념하다",
+          "sourceId": 19538,
+          "sourceGrade": 4,
+          "homonym": "0",
+          "origin": "留念하다",
+          "status": "source-matched"
+        },
+        {
+          "headword": "대처하다",
+          "sourceId": 8747,
+          "sourceGrade": 3,
+          "homonym": "2",
+          "origin": "對處하다",
+          "status": "source-matched"
+        },
+        {
+          "headword": "준수하다",
+          "sourceId": 20774,
+          "sourceGrade": 4,
+          "homonym": "3",
+          "origin": "遵守하다",
+          "status": "source-matched"
+        },
+        {
+          "headword": "이행하다",
+          "sourceId": 19821,
+          "sourceGrade": 4,
+          "homonym": "4",
+          "origin": "履行하다",
+          "status": "source-matched"
+        },
+        {
+          "headword": "조치하다",
+          "sourceId": 36018,
+          "sourceGrade": 5,
+          "homonym": "1",
+          "origin": "措置하다",
+          "status": "source-matched"
+        },
+        {
+          "headword": "권고하다",
+          "sourceId": 8139,
+          "sourceGrade": 3,
+          "homonym": "2",
+          "origin": "勸告하다",
+          "status": "source-matched"
+        },
+        {
+          "headword": "협의하다",
+          "sourceId": 22664,
+          "sourceGrade": 4,
+          "homonym": "1",
+          "origin": "協議하다",
+          "status": "source-matched"
+        },
+        {
+          "headword": "승인하다",
+          "sourceId": 18206,
+          "sourceGrade": 4,
+          "homonym": "2",
+          "origin": "承認하다",
+          "meaningHint": "인정하고 받아들이다",
+          "status": "source-matched"
+        },
+        {
+          "headword": "심의하다",
+          "sourceId": 18415,
+          "sourceGrade": 4,
+          "homonym": "0",
+          "origin": "審議하다",
+          "status": "source-matched"
+        },
+        {
+          "headword": "명시하다",
+          "sourceId": 27933,
+          "sourceGrade": 5,
+          "homonym": "1",
+          "origin": "明示하다",
+          "status": "source-matched"
+        },
+        {
+          "headword": "보류하다",
+          "sourceId": 29316,
+          "sourceGrade": 5,
+          "homonym": "0",
+          "origin": "保留하다",
+          "status": "source-matched"
+        },
+        {
+          "headword": "시정하다",
+          "sourceId": 31837,
+          "sourceGrade": 5,
+          "homonym": "4",
+          "origin": "是正하다",
+          "status": "source-matched"
+        }
+      ]
+    },
+    {
+      "id": "S4-D002",
+      "area": "사고와 표현",
+      "topic": "판단과 추론",
+      "status": "draft",
+      "items": [
+        {
+          "headword": "간과하다",
+          "sourceId": 23180,
+          "sourceGrade": 5,
+          "homonym": "0",
+          "origin": "看過하다",
+          "status": "source-matched"
+        },
+        {
+          "headword": "간주하다",
+          "sourceId": 23222,
+          "sourceGrade": 5,
+          "homonym": "0",
+          "origin": "看做하다",
+          "status": "source-matched"
+        },
+        {
+          "headword": "경위",
+          "sourceId": 23928,
+          "sourceGrade": 5,
+          "homonym": "5",
+          "origin": "經緯",
+          "meaningHint": "일이 진행되어 온 과정",
+          "status": "source-matched"
+        },
+        {
+          "headword": "정황",
+          "sourceId": 35806,
+          "sourceGrade": 5,
+          "homonym": "2",
+          "origin": "情況",
+          "meaningHint": "일의 사정과 상황",
+          "status": "source-matched"
+        },
+        {
+          "headword": "양상",
+          "sourceId": 32642,
+          "sourceGrade": 5,
+          "homonym": "7",
+          "origin": "樣相",
+          "meaningHint": "사물이나 현상의 모양이나 상태",
+          "status": "source-matched"
+        },
+        {
+          "headword": "맥락",
+          "sourceId": 27760,
+          "sourceGrade": 5,
+          "homonym": "0",
+          "origin": "脈絡",
+          "meaningHint": "사물이나 내용이 이어지는 관계",
+          "status": "source-matched"
+        },
+        {
+          "headword": "견해",
+          "sourceId": 13441,
+          "sourceGrade": 4,
+          "homonym": "2",
+          "origin": "見解",
+          "status": "source-matched"
+        },
+        {
+          "headword": "관점",
+          "sourceId": 13831,
+          "sourceGrade": 4,
+          "homonym": "2",
+          "origin": "觀點",
+          "status": "source-matched"
+        },
+        {
+          "headword": "추정하다",
+          "sourceId": 21473,
+          "sourceGrade": 4,
+          "homonym": "1",
+          "origin": "推定하다",
+          "meaningHint": "미루어 생각하여 판정하다",
+          "status": "source-matched"
+        },
+        {
+          "headword": "추론",
+          "sourceId": 21448,
+          "sourceGrade": 4,
+          "homonym": "2",
+          "origin": "推論",
+          "status": "source-matched"
+        },
+        {
+          "headword": "검증하다",
+          "sourceId": 13396,
+          "sourceGrade": 4,
+          "homonym": "0",
+          "origin": "檢證하다",
+          "meaningHint": "검사하여 증명하다",
+          "status": "source-matched"
+        },
+        {
+          "headword": "반박하다",
+          "sourceId": 16304,
+          "sourceGrade": 4,
+          "homonym": "1",
+          "origin": "反駁하다",
+          "status": "source-matched"
+        },
+        {
+          "headword": "왜곡하다",
+          "sourceId": 19272,
+          "sourceGrade": 4,
+          "homonym": "1",
+          "origin": "歪曲하다",
+          "status": "source-matched"
+        },
+        {
+          "headword": "선입견",
+          "sourceId": 17626,
+          "sourceGrade": 4,
+          "homonym": "0",
+          "origin": "先入見",
+          "status": "source-matched"
+        },
+        {
+          "headword": "타당성",
+          "sourceId": 21757,
+          "sourceGrade": 4,
+          "homonym": "0",
+          "origin": "妥當性",
+          "status": "source-matched"
+        }
+      ]
+    },
+    {
+      "id": "S4-D003",
+      "area": "교과 개념",
+      "topic": "생명과 생태계",
+      "status": "draft",
+      "items": [
+        {
+          "headword": "광합성",
+          "sourceId": 13871,
+          "sourceGrade": 4,
+          "homonym": "0",
+          "origin": "光合成",
+          "meaningHint": "녹색식물이 빛 에너지를 이용하여 유기물을 합성하는 과정",
+          "status": "source-matched"
+        },
+        {
+          "headword": "엽록체",
+          "sourceId": 33178,
+          "sourceGrade": 5,
+          "homonym": "0",
+          "origin": "葉綠體",
+          "status": "source-matched"
+        },
+        {
+          "headword": "엽록소",
+          "sourceId": 19048,
+          "sourceGrade": 4,
+          "homonym": "0",
+          "origin": "葉綠素",
+          "status": "source-matched"
+        },
+        {
+          "headword": "기공",
+          "sourceId": 25241,
+          "sourceGrade": 5,
+          "homonym": "5",
+          "origin": "氣孔",
+          "meaningHint": "식물의 잎이나 줄기의 구멍",
+          "status": "source-matched"
+        },
+        {
+          "headword": "세포",
+          "sourceId": 6092,
+          "sourceGrade": 2,
+          "homonym": "2",
+          "origin": "細胞",
+          "meaningHint": "생물체의 기본 단위",
+          "status": "source-matched"
+        },
+        {
+          "headword": "조직",
+          "sourceId": 3928,
+          "sourceGrade": 1,
+          "homonym": "0",
+          "origin": "組織",
+          "meaningHint": "공통 기능을 수행하는 세포의 집합",
+          "status": "source-matched"
+        },
+        {
+          "headword": "기관",
+          "sourceId": 14224,
+          "sourceGrade": 4,
+          "homonym": "10",
+          "origin": "器官",
+          "meaningHint": "일정한 기능을 하는 생물체의 부분",
+          "status": "source-matched"
+        },
+        {
+          "headword": "개체",
+          "sourceId": 13261,
+          "sourceGrade": 4,
+          "homonym": "2",
+          "origin": "個體",
+          "meaningHint": "하나의 독립된 생물체",
+          "status": "source-matched"
+        },
+        {
+          "headword": "생태계",
+          "sourceId": 10182,
+          "sourceGrade": 3,
+          "homonym": "0",
+          "origin": "生態系",
+          "status": "source-matched"
+        },
+        {
+          "headword": "생산자",
+          "sourceId": 17488,
+          "sourceGrade": 4,
+          "homonym": "0",
+          "origin": "生産者",
+          "meaningHint": "생태계의 독립 영양 생물",
+          "status": "source-matched"
+        },
+        {
+          "headword": "소비자",
+          "sourceId": 10302,
+          "sourceGrade": 3,
+          "homonym": "0",
+          "origin": "消費者",
+          "meaningHint": "다른 생물을 통해 영양분을 얻는 생물",
+          "status": "source-matched"
+        },
+        {
+          "headword": "분해자",
+          "sourceId": 16932,
+          "sourceGrade": 4,
+          "homonym": "0",
+          "origin": "分解者",
+          "status": "source-matched"
+        },
+        {
+          "headword": "공생",
+          "sourceId": 24353,
+          "sourceGrade": 5,
+          "homonym": "2",
+          "origin": "共生",
+          "meaningHint": "서로 다른 종류의 생물이 함께 사는 관계",
+          "status": "source-matched"
+        },
+        {
+          "headword": "먹이 사슬",
+          "sourceId": null,
+          "status": "supplement-review"
+        },
+        {
+          "headword": "생물 다양성",
+          "sourceId": null,
+          "status": "supplement-review"
+        }
+      ]
+    },
+    {
+      "id": "S4-D004",
+      "area": "생활과 사회",
+      "topic": "정치와 민주주의",
+      "status": "draft",
+      "items": [
+        {
+          "headword": "민주주의",
+          "sourceId": 9435,
+          "sourceGrade": 3,
+          "homonym": "0",
+          "origin": "民主主義",
+          "status": "source-matched"
+        },
+        {
+          "headword": "주권",
+          "sourceId": 20702,
+          "sourceGrade": 4,
+          "homonym": "1",
+          "origin": "主權",
+          "meaningHint": "국가의 의사를 최종적으로 결정하는 권력",
+          "status": "source-matched"
+        },
+        {
+          "headword": "기본권",
+          "sourceId": 14257,
+          "sourceGrade": 4,
+          "homonym": "0",
+          "origin": "基本權",
+          "status": "source-matched"
+        },
+        {
+          "headword": "참정권",
+          "sourceId": 21151,
+          "sourceGrade": 4,
+          "homonym": "0",
+          "origin": "參政權",
+          "status": "source-matched"
+        },
+        {
+          "headword": "헌법",
+          "sourceId": 22604,
+          "sourceGrade": 4,
+          "homonym": "0",
+          "origin": "憲法",
+          "status": "source-matched"
+        },
+        {
+          "headword": "법치주의",
+          "sourceId": 29169,
+          "sourceGrade": 5,
+          "homonym": "0",
+          "origin": "法治主義",
+          "meaningHint": "현대 민주국가의 정치 원리",
+          "status": "source-matched"
+        },
+        {
+          "headword": "권력 분립",
+          "sourceId": null,
+          "status": "supplement-review"
+        },
+        {
+          "headword": "대의제",
+          "sourceId": null,
+          "status": "supplement-review"
+        },
+        {
+          "headword": "자치",
+          "sourceId": 20069,
+          "sourceGrade": 4,
+          "homonym": "4",
+          "origin": "自治",
+          "meaningHint": "자기 일을 스스로 다스림",
+          "status": "source-matched"
+        },
+        {
+          "headword": "공익",
+          "sourceId": 7972,
+          "sourceGrade": 3,
+          "homonym": "1",
+          "origin": "公益",
+          "status": "source-matched"
+        },
+        {
+          "headword": "공론",
+          "sourceId": 24320,
+          "sourceGrade": 5,
+          "homonym": "1",
+          "origin": "公論",
+          "status": "source-matched"
+        },
+        {
+          "headword": "여론",
+          "sourceId": 32921,
+          "sourceGrade": 5,
+          "homonym": "2",
+          "origin": "輿論",
+          "status": "source-matched"
+        },
+        {
+          "headword": "다수결",
+          "sourceId": 8614,
+          "sourceGrade": 3,
+          "homonym": "0",
+          "origin": "多數決",
+          "status": "source-matched"
+        },
+        {
+          "headword": "의결",
+          "sourceId": 19701,
+          "sourceGrade": 4,
+          "homonym": "2",
+          "origin": "議決",
+          "status": "source-matched"
+        },
+        {
+          "headword": "부결",
+          "sourceId": 16779,
+          "sourceGrade": 4,
+          "homonym": "1",
+          "origin": "否決",
+          "status": "source-matched"
+        }
+      ]
+    },
+    {
+      "id": "S4-D005",
+      "area": "교과 개념",
+      "topic": "역사와 사회 변화",
+      "status": "draft",
+      "items": [
+        {
+          "headword": "문명",
+          "sourceId": 5712,
+          "sourceGrade": 2,
+          "homonym": "3",
+          "origin": "文明",
+          "status": "source-matched"
+        },
+        {
+          "headword": "농경",
+          "sourceId": 14745,
+          "sourceGrade": 4,
+          "homonym": "0",
+          "origin": "農耕",
+          "status": "source-matched"
+        },
+        {
+          "headword": "수렵",
+          "sourceId": 31402,
+          "sourceGrade": 5,
+          "homonym": "0",
+          "origin": "狩獵",
+          "status": "source-matched"
+        },
+        {
+          "headword": "채집",
+          "sourceId": 21189,
+          "sourceGrade": 4,
+          "homonym": "2",
+          "origin": "採集",
+          "status": "source-matched"
+        },
+        {
+          "headword": "계급",
+          "sourceId": 5107,
+          "sourceGrade": 2,
+          "homonym": "2",
+          "origin": "階級",
+          "meaningHint": "사회적 지위에 따른 집단",
+          "status": "source-matched"
+        },
+        {
+          "headword": "신분",
+          "sourceId": 6226,
+          "sourceGrade": 2,
+          "homonym": "2",
+          "origin": "身分",
+          "meaningHint": "개인의 사회적인 위치",
+          "status": "source-matched"
+        },
+        {
+          "headword": "왕권",
+          "sourceId": 19259,
+          "sourceGrade": 4,
+          "homonym": "0",
+          "origin": "王權",
+          "status": "source-matched"
+        },
+        {
+          "headword": "통치",
+          "sourceId": 21917,
+          "sourceGrade": 4,
+          "homonym": "3",
+          "origin": "統治",
+          "status": "source-matched"
+        },
+        {
+          "headword": "중앙 집권",
+          "sourceId": null,
+          "status": "supplement-review"
+        },
+        {
+          "headword": "봉건제",
+          "sourceId": null,
+          "status": "supplement-review"
+        },
+        {
+          "headword": "조세",
+          "sourceId": 35968,
+          "sourceGrade": 5,
+          "homonym": "5",
+          "origin": "租稅",
+          "status": "source-matched"
+        },
+        {
+          "headword": "개혁",
+          "sourceId": 13273,
+          "sourceGrade": 4,
+          "homonym": "0",
+          "origin": "改革",
+          "status": "source-matched"
+        },
+        {
+          "headword": "혁명",
+          "sourceId": 22633,
+          "sourceGrade": 4,
+          "homonym": "0",
+          "origin": "革命",
+          "status": "source-matched"
+        },
+        {
+          "headword": "개항",
+          "sourceId": 13271,
+          "sourceGrade": 4,
+          "homonym": "0",
+          "origin": "開港",
+          "meaningHint": "외국과 통상하도록 항구를 개방함",
+          "status": "source-matched"
+        },
+        {
+          "headword": "근대화",
+          "sourceId": 14141,
+          "sourceGrade": 4,
+          "homonym": "0",
+          "origin": "近代化",
+          "status": "source-matched"
+        }
+      ]
+    },
+    {
+      "id": "S4-D006",
+      "area": "생활과 사회",
+      "topic": "경제생활과 시장",
+      "status": "draft",
+      "items": [
+        {
+          "headword": "희소성",
+          "sourceId": null,
+          "status": "supplement-review"
+        },
+        {
+          "headword": "기회비용",
+          "sourceId": null,
+          "status": "supplement-review"
+        },
+        {
+          "headword": "재화",
+          "sourceId": 35307,
+          "sourceGrade": 5,
+          "homonym": "3",
+          "origin": "財貨",
+          "meaningHint": "경제적 욕구를 충족하는 물건",
+          "status": "source-matched"
+        },
+        {
+          "headword": "용역",
+          "sourceId": 33695,
+          "sourceGrade": 5,
+          "homonym": "0",
+          "origin": "用役",
+          "status": "source-matched"
+        },
+        {
+          "headword": "수요",
+          "sourceId": 18049,
+          "sourceGrade": 4,
+          "homonym": "6",
+          "origin": "需要",
+          "status": "source-matched"
+        },
+        {
+          "headword": "공급",
+          "sourceId": 7952,
+          "sourceGrade": 3,
+          "homonym": "2",
+          "origin": "供給",
+          "meaningHint": "시장에서 재화나 용역을 제공함",
+          "status": "source-matched"
+        },
+        {
+          "headword": "분배",
+          "sourceId": 16898,
+          "sourceGrade": 4,
+          "homonym": "0",
+          "origin": "分配",
+          "meaningHint": "생산물을 사회 구성원에게 나눔",
+          "status": "source-matched"
+        },
+        {
+          "headword": "자본",
+          "sourceId": 20022,
+          "sourceGrade": 4,
+          "homonym": "2",
+          "origin": "資本",
+          "status": "source-matched"
+        },
+        {
+          "headword": "이윤",
+          "sourceId": 11363,
+          "sourceGrade": 3,
+          "homonym": "2",
+          "origin": "利潤",
+          "status": "source-matched"
+        },
+        {
+          "headword": "독점",
+          "sourceId": 15206,
+          "sourceGrade": 4,
+          "homonym": "2",
+          "origin": "獨占",
+          "meaningHint": "경쟁자를 배제하고 시장을 지배함",
+          "status": "source-matched"
+        },
+        {
+          "headword": "물가",
+          "sourceId": 16095,
+          "sourceGrade": 4,
+          "homonym": "2",
+          "origin": "物價",
+          "status": "source-matched"
+        },
+        {
+          "headword": "금리",
+          "sourceId": 25162,
+          "sourceGrade": 5,
+          "homonym": "1",
+          "origin": "金利",
+          "status": "source-matched"
+        },
+        {
+          "headword": "환율",
+          "sourceId": 22809,
+          "sourceGrade": 4,
+          "homonym": "0",
+          "origin": "換率",
+          "status": "source-matched"
+        },
+        {
+          "headword": "신용",
+          "sourceId": 18320,
+          "sourceGrade": 4,
+          "homonym": "1",
+          "origin": "信用",
+          "meaningHint": "경제적 지급 능력",
+          "status": "source-matched"
+        },
+        {
+          "headword": "채무",
+          "sourceId": 37060,
+          "sourceGrade": 5,
+          "homonym": "0",
+          "origin": "債務",
+          "status": "source-matched"
+        }
+      ]
+    }
+  ],
+  "reviewDecisions": [
+    {
+      "round": 2,
+      "selected": [
+        "대처하다",
+        "지참하다",
+        "착수하다",
+        "경과하다",
+        "유념하다",
+        "자의성",
+        "필연성",
+        "환원하다",
+        "광합성",
+        "형태소",
+        "불가항력"
+      ],
+      "hold": [
+        "개선하다",
+        "소지하다",
+        "천착하다",
+        "삼투압",
+        "항원",
+        "미증유",
+        "가렴주구"
+      ],
+      "excluded": [
+        "증가하다",
+        "감소하다",
+        "유지하다",
+        "예방하다",
+        "수취하다",
+        "자의적",
+        "자의",
+        "경상수지",
+        "중상주의",
+        "고답적",
+        "만시지탄",
+        "백가쟁명"
+      ]
+    },
+    {
+      "round": 3,
+      "selected": [
+        "간과하다",
+        "간주하다",
+        "각광",
+        "경위",
+        "고충",
+        "구비하다",
+        "가결",
+        "부여",
+        "고질병",
+        "된서리",
+        "다면체",
+        "탄성력",
+        "보조사",
+        "표기법",
+        "피고"
+      ],
+      "hold": [
+        "방위비",
+        "철자법",
+        "윤달",
+        "낙락장송"
+      ],
+      "excluded": [
+        "가감승제",
+        "민주국",
+        "참봉",
+        "급상승",
+        "총수량",
+        "이태리어"
+      ],
+      "notes": [
+        {
+          "headword": "부여",
+          "sourceId": 29593,
+          "meaningHint": "권리·가치·의의 따위를 지니도록 함; 29594는 다른 동형어이므로 사용하지 않음"
+        }
+      ]
+    }
+  ]
+}
