@@ -11,15 +11,15 @@
     7410,
     5531,
     10358,
-    13372,
-    3329
+    12736,
+    3965
   ],
   "linkedStages": [
     2273,
     1621,
     3025,
-    2988,
-    1635
+    2916,
+    1707
   ],
   "topicsCovered": 345,
   "teacherAgreement": 25,
@@ -251,7 +251,7 @@
   "highCuratedRows": 114,
   "matchedCuratedHeadwords": 1213,
   "curatedHeadwords": 2317,
-  "version": "1.5.0-upper-secondary-review",
+  "version": "1.5.1-reading-vocabulary-review",
   "topicStageRows": [
     2029,
     1476,
@@ -264,7 +264,7 @@
     "official-base": 22609,
     "curated-topic": 568,
     "manual-sense": 11,
-    "middle-default-review": 13121,
+    "middle-default-review": 12485,
     "concrete-familiar": 326,
     "reference": 1,
     "academic-semantic": 715,
@@ -282,13 +282,17 @@
     "upper-secondary-specialist": 581,
     "upper-secondary-context": 9,
     "upper-secondary-literary": 17,
-    "upper-secondary-idiom": 12
+    "upper-secondary-idiom": 12,
+    "upper-reading-literary": 155,
+    "upper-reading-formal": 221,
+    "upper-reading-idiom": 152,
+    "upper-reading-classical": 108
   },
   "grade5Stages": [
     0,
     3,
     393,
-    13305,
-    3299
+    12669,
+    3935
   ]
 }
