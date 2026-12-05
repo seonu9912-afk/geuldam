@@ -1,0 +1,607 @@
+[
+  {
+    "legacyLesson": "S4-D001",
+    "items": [
+      {
+        "word": "지참하다",
+        "sourceId": 36578,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "구비하다",
+        "sourceId": 24754,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "착수하다",
+        "sourceId": 36938,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "유념하다",
+        "sourceId": 19538,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "대처하다",
+        "sourceId": 8747,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "준수하다",
+        "sourceId": 20774,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "이행하다",
+        "sourceId": 19821,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "조치하다",
+        "sourceId": 36018,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "권고하다",
+        "sourceId": 8139,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "협의하다",
+        "sourceId": 22664,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "승인하다",
+        "sourceId": 18206,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "심의하다",
+        "sourceId": 18415,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "명시하다",
+        "sourceId": 27933,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "보류하다",
+        "sourceId": 29316,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "시정하다",
+        "sourceId": 31837,
+        "decisions": [],
+        "status": "미검토"
+      }
+    ]
+  },
+  {
+    "legacyLesson": "S4-D002",
+    "items": [
+      {
+        "word": "간과하다",
+        "sourceId": 23180,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "간주하다",
+        "sourceId": 23222,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "경위",
+        "sourceId": 23928,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "정황",
+        "sourceId": 35806,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "양상",
+        "sourceId": 32642,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "맥락",
+        "sourceId": 27760,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "견해",
+        "sourceId": 13441,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "관점",
+        "sourceId": 13831,
+        "decisions": [
+          {
+            "decision": "선정",
+            "stage": 3,
+            "topic": "S3-T08",
+            "senseIndex": 0
+          }
+        ],
+        "status": "판정 연결"
+      },
+      {
+        "word": "추정하다",
+        "sourceId": 21473,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "추론",
+        "sourceId": 21448,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "검증하다",
+        "sourceId": 13396,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "반박하다",
+        "sourceId": 16304,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "왜곡하다",
+        "sourceId": 19272,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "선입견",
+        "sourceId": 17626,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "타당성",
+        "sourceId": 21757,
+        "decisions": [],
+        "status": "미검토"
+      }
+    ]
+  },
+  {
+    "legacyLesson": "S4-D003",
+    "items": [
+      {
+        "word": "광합성",
+        "sourceId": 13871,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "엽록체",
+        "sourceId": 33178,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "엽록소",
+        "sourceId": 19048,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "기공",
+        "sourceId": 25241,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "세포",
+        "sourceId": 6092,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "조직",
+        "sourceId": 3928,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "기관",
+        "sourceId": 14224,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "개체",
+        "sourceId": 13261,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "생태계",
+        "sourceId": 10182,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "생산자",
+        "sourceId": 17488,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "소비자",
+        "sourceId": 10302,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "분해자",
+        "sourceId": 16932,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "공생",
+        "sourceId": 24353,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "먹이 사슬",
+        "sourceId": null,
+        "decisions": [],
+        "status": "원본 대조 대기"
+      },
+      {
+        "word": "생물 다양성",
+        "sourceId": null,
+        "decisions": [],
+        "status": "원본 대조 대기"
+      }
+    ]
+  },
+  {
+    "legacyLesson": "S4-D004",
+    "items": [
+      {
+        "word": "민주주의",
+        "sourceId": 9435,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "주권",
+        "sourceId": 20702,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "기본권",
+        "sourceId": 14257,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "참정권",
+        "sourceId": 21151,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "헌법",
+        "sourceId": 22604,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "법치주의",
+        "sourceId": 29169,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "권력 분립",
+        "sourceId": null,
+        "decisions": [],
+        "status": "원본 대조 대기"
+      },
+      {
+        "word": "대의제",
+        "sourceId": null,
+        "decisions": [],
+        "status": "원본 대조 대기"
+      },
+      {
+        "word": "자치",
+        "sourceId": 20069,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "공익",
+        "sourceId": 7972,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "공론",
+        "sourceId": 24320,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "여론",
+        "sourceId": 32921,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "다수결",
+        "sourceId": 8614,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "의결",
+        "sourceId": 19701,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "부결",
+        "sourceId": 16779,
+        "decisions": [],
+        "status": "미검토"
+      }
+    ]
+  },
+  {
+    "legacyLesson": "S4-D005",
+    "items": [
+      {
+        "word": "문명",
+        "sourceId": 5712,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "농경",
+        "sourceId": 14745,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "수렵",
+        "sourceId": 31402,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "채집",
+        "sourceId": 21189,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "계급",
+        "sourceId": 5107,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "신분",
+        "sourceId": 6226,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "왕권",
+        "sourceId": 19259,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "통치",
+        "sourceId": 21917,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "중앙 집권",
+        "sourceId": null,
+        "decisions": [],
+        "status": "원본 대조 대기"
+      },
+      {
+        "word": "봉건제",
+        "sourceId": null,
+        "decisions": [],
+        "status": "원본 대조 대기"
+      },
+      {
+        "word": "조세",
+        "sourceId": 35968,
+        "decisions": [
+          {
+            "decision": "선정",
+            "stage": 5,
+            "topic": "S5-T14",
+            "senseIndex": 0
+          }
+        ],
+        "status": "판정 연결"
+      },
+      {
+        "word": "개혁",
+        "sourceId": 13273,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "혁명",
+        "sourceId": 22633,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "개항",
+        "sourceId": 13271,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "근대화",
+        "sourceId": 14141,
+        "decisions": [],
+        "status": "미검토"
+      }
+    ]
+  },
+  {
+    "legacyLesson": "S4-D006",
+    "items": [
+      {
+        "word": "희소성",
+        "sourceId": null,
+        "decisions": [],
+        "status": "원본 대조 대기"
+      },
+      {
+        "word": "기회비용",
+        "sourceId": null,
+        "decisions": [],
+        "status": "원본 대조 대기"
+      },
+      {
+        "word": "재화",
+        "sourceId": 35307,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "용역",
+        "sourceId": 33695,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "수요",
+        "sourceId": 18049,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "공급",
+        "sourceId": 7952,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "분배",
+        "sourceId": 16898,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "자본",
+        "sourceId": 20022,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "이윤",
+        "sourceId": 11363,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "독점",
+        "sourceId": 15206,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "물가",
+        "sourceId": 16095,
+        "decisions": [
+          {
+            "decision": "선정",
+            "stage": 5,
+            "topic": "S5-T14",
+            "senseIndex": 0
+          }
+        ],
+        "status": "판정 연결"
+      },
+      {
+        "word": "금리",
+        "sourceId": 25162,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "환율",
+        "sourceId": 22809,
+        "decisions": [],
+        "status": "미검토"
+      },
+      {
+        "word": "신용",
+        "sourceId": 18320,
+        "decisions": [
+          {
+            "decision": "선정",
+            "stage": 5,
+            "topic": "S5-T14",
+            "senseIndex": 1
+          }
+        ],
+        "status": "판정 연결"
+      },
+      {
+        "word": "채무",
+        "sourceId": 37060,
+        "decisions": [
+          {
+            "decision": "선정",
+            "stage": 5,
+            "topic": "S5-T14",
+            "senseIndex": 0
+          }
+        ],
+        "status": "판정 연결"
+      }
+    ]
+  }
+]

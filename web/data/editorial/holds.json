@@ -1,0 +1,83 @@
+[
+  {
+    "batch": "foundation-001",
+    "sourceId": 13238,
+    "senseIndex": 0,
+    "stage": 3,
+    "decision": "보류",
+    "topic": "S3-T09",
+    "reason": "교사의 4단계 보류를 유지한다. 문제 해결 지문에서 고치다와 개선하다를 구별해 가르칠 3단계 후보로 재검토한다."
+  },
+  {
+    "batch": "foundation-001",
+    "sourceId": 31211,
+    "senseIndex": 0,
+    "stage": 3,
+    "decision": "보류",
+    "topic": "S3-T04",
+    "reason": "지참하다와 소지하다의 쓰임이 겹친다. 안전 안내문에서 휴대 상태와 지참 행동의 구별이 필요한지 살핀다."
+  },
+  {
+    "batch": "foundation-001",
+    "sourceId": 30517,
+    "senseIndex": 0,
+    "stage": 5,
+    "decision": "보류",
+    "topic": "S5-T19",
+    "reason": "삼투압은 4단계 교사 보류 사례다. 5단계에서 용액의 농도와 압력 관계를 다룰 때 물리화학적 배경을 점검한다."
+  },
+  {
+    "batch": "foundation-001",
+    "sourceId": 34965,
+    "senseIndex": 0,
+    "stage": 5,
+    "decision": "보류",
+    "topic": "S5-T03",
+    "reason": "교사 4단계 제외 사례다. 5단계에서 자료 선택의 자의성을 비판하는 용례와 형태 중복을 대조한다."
+  },
+  {
+    "batch": "foundation-001",
+    "sourceId": 25214,
+    "senseIndex": 0,
+    "stage": 3,
+    "decision": "보류",
+    "topic": "S3-T07",
+    "reason": "기온·가격이 오르는 첫째 뜻은 교사 4단계 제외 사례다. 변화의 속도를 설명하는 초등 고학년 지문의 후보로 비교한다."
+  },
+  {
+    "batch": "foundation-001",
+    "sourceId": 29377,
+    "senseIndex": 0,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T22",
+    "reason": "행복과 이익을 함께 가리키는 복리다. 금융의 복리와 분리하고 사회 보장 관련 어휘와 우선순위를 비교한다."
+  },
+  {
+    "batch": "foundation-001",
+    "sourceId": 27713,
+    "senseIndex": 0,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T04",
+    "reason": "심하게 꾸짖는 뜻이므로 금융 거래에 배치할 수 없다. 갈등을 드러내는 다른 발화 동사와 비교한다."
+  },
+  {
+    "batch": "foundation-001",
+    "sourceId": 19800,
+    "senseIndex": 0,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T24",
+    "reason": "경제 기초에서 이율과 정의가 같다. 한 표제어만 대표로 삼을 수 있도록 금융 관련 어휘를 함께 검토한다."
+  },
+  {
+    "batch": "foundation-001",
+    "sourceId": 30264,
+    "senseIndex": 0,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T25",
+    "reason": "사료로 확인한 역사적 사실을 일컫는 말이다. 논설문의 일반적인 사실과 구별하여 역사 자료 해석 회차에서 검토한다."
+  }
+]

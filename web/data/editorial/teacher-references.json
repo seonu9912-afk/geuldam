@@ -1,0 +1,1330 @@
+[
+  {
+    "word": "가공인물",
+    "records": [
+      {
+        "source": "단계 평정",
+        "word": "가공인물",
+        "stage": 5,
+        "round": 1,
+        "status": "provisional",
+        "priority": "reference",
+        "note": "교사 의견: 최근에는 잘 사용하지 않는 표현"
+      }
+    ],
+    "candidateIds": [
+      23012
+    ]
+  },
+  {
+    "word": "감복하다",
+    "records": [
+      {
+        "source": "단계 평정",
+        "word": "감복하다",
+        "stage": 5,
+        "round": 1,
+        "status": "provisional"
+      }
+    ],
+    "candidateIds": [
+      23282
+    ]
+  },
+  {
+    "word": "당리당략",
+    "records": [
+      {
+        "source": "단계 평정",
+        "word": "당리당략",
+        "stage": null,
+        "round": 1,
+        "status": "provisional"
+      }
+    ],
+    "candidateIds": [
+      26465
+    ]
+  },
+  {
+    "word": "감마선",
+    "records": [
+      {
+        "source": "단계 평정",
+        "word": "감마선",
+        "stage": null,
+        "round": 1,
+        "status": "provisional"
+      }
+    ],
+    "candidateIds": [
+      23280
+    ]
+  },
+  {
+    "word": "다뉴세문경",
+    "records": [
+      {
+        "source": "단계 평정",
+        "word": "다뉴세문경",
+        "stage": null,
+        "round": 1,
+        "status": "provisional"
+      }
+    ],
+    "candidateIds": [
+      26248
+    ]
+  },
+  {
+    "word": "가성비",
+    "records": [
+      {
+        "source": "단계 평정",
+        "word": "가성비",
+        "stage": 3,
+        "round": 1,
+        "status": "provisional"
+      }
+    ],
+    "candidateIds": [
+      23092
+    ]
+  },
+  {
+    "word": "간과하다",
+    "records": [
+      {
+        "source": "단계 평정",
+        "word": "간과하다",
+        "stage": 4,
+        "round": 1,
+        "status": "provisional"
+      },
+      {
+        "source": "4단계 핵심어 판정",
+        "round": 3,
+        "decision": "selected"
+      }
+    ],
+    "candidateIds": [
+      23180
+    ]
+  },
+  {
+    "word": "간주하다",
+    "records": [
+      {
+        "source": "단계 평정",
+        "word": "간주하다",
+        "stage": 4,
+        "round": 1,
+        "status": "provisional"
+      },
+      {
+        "source": "4단계 핵심어 판정",
+        "round": 3,
+        "decision": "selected"
+      }
+    ],
+    "candidateIds": [
+      23222
+    ]
+  },
+  {
+    "word": "가부장제",
+    "records": [
+      {
+        "source": "단계 평정",
+        "word": "가부장제",
+        "stage": 4,
+        "round": 1,
+        "status": "provisional"
+      }
+    ],
+    "candidateIds": [
+      23072
+    ]
+  },
+  {
+    "word": "각색",
+    "records": [
+      {
+        "source": "단계 평정",
+        "word": "각색",
+        "stage": 3,
+        "round": 1,
+        "status": "provisional"
+      }
+    ],
+    "candidateIds": [
+      23158,
+      23159
+    ]
+  },
+  {
+    "word": "갈구하다",
+    "records": [
+      {
+        "source": "단계 평정",
+        "word": "갈구하다",
+        "stage": 4,
+        "round": 1,
+        "status": "provisional"
+      }
+    ],
+    "candidateIds": [
+      23245
+    ]
+  },
+  {
+    "word": "간결체",
+    "records": [
+      {
+        "source": "단계 평정",
+        "word": "간결체",
+        "stage": 5,
+        "round": 1,
+        "status": "provisional"
+      }
+    ],
+    "candidateIds": [
+      23178
+    ]
+  },
+  {
+    "word": "가연성",
+    "records": [
+      {
+        "source": "단계 평정",
+        "word": "가연성",
+        "stage": 4,
+        "round": 1,
+        "status": "provisional"
+      }
+    ],
+    "candidateIds": [
+      23112
+    ]
+  },
+  {
+    "word": "다각도로",
+    "records": [
+      {
+        "source": "단계 평정",
+        "word": "다각도로",
+        "stage": 4,
+        "round": 1,
+        "status": "provisional"
+      }
+    ],
+    "candidateIds": [
+      26243
+    ]
+  },
+  {
+    "word": "단편적",
+    "records": [
+      {
+        "source": "단계 평정",
+        "word": "단편적",
+        "stage": 3,
+        "round": 1,
+        "status": "provisional"
+      }
+    ],
+    "candidateIds": [
+      26375
+    ]
+  },
+  {
+    "word": "답습",
+    "records": [
+      {
+        "source": "단계 평정",
+        "word": "답습",
+        "stage": 4,
+        "round": 1,
+        "status": "provisional"
+      }
+    ],
+    "candidateIds": [
+      26446
+    ]
+  },
+  {
+    "word": "선입관",
+    "records": [
+      {
+        "source": "단계 평정",
+        "word": "선입관",
+        "stage": 4,
+        "round": 1,
+        "status": "provisional"
+      }
+    ],
+    "candidateIds": [
+      30896
+    ]
+  },
+  {
+    "word": "인도주의",
+    "records": [
+      {
+        "source": "단계 평정",
+        "word": "인도주의",
+        "stage": 4,
+        "round": 1,
+        "status": "provisional"
+      }
+    ],
+    "candidateIds": [
+      34566
+    ]
+  },
+  {
+    "word": "입각하다",
+    "records": [
+      {
+        "source": "단계 평정",
+        "word": "입각하다",
+        "stage": 4,
+        "round": 1,
+        "status": "provisional"
+      }
+    ],
+    "candidateIds": [
+      34773
+    ]
+  },
+  {
+    "word": "일축하다",
+    "records": [
+      {
+        "source": "단계 평정",
+        "word": "일축하다",
+        "stage": 4,
+        "round": 1,
+        "status": "provisional"
+      }
+    ],
+    "candidateIds": [
+      34741
+    ]
+  },
+  {
+    "word": "여분",
+    "records": [
+      {
+        "source": "단계 평정",
+        "word": "여분",
+        "stage": 3,
+        "round": 2,
+        "status": "provisional"
+      }
+    ],
+    "candidateIds": [
+      18906
+    ]
+  },
+  {
+    "word": "유의하다",
+    "records": [
+      {
+        "source": "단계 평정",
+        "word": "유의하다",
+        "stage": 2,
+        "round": 2,
+        "status": "provisional"
+      }
+    ],
+    "candidateIds": [
+      11251,
+      19584
+    ]
+  },
+  {
+    "word": "구비하다",
+    "records": [
+      {
+        "source": "단계 평정",
+        "word": "구비하다",
+        "stage": 4,
+        "round": 2,
+        "status": "provisional"
+      },
+      {
+        "source": "4단계 핵심어 판정",
+        "round": 3,
+        "decision": "selected"
+      }
+    ],
+    "candidateIds": [
+      24754
+    ]
+  },
+  {
+    "word": "수령하다",
+    "records": [
+      {
+        "source": "단계 평정",
+        "word": "수령하다",
+        "stage": 3,
+        "round": 2,
+        "status": "provisional"
+      }
+    ],
+    "candidateIds": []
+  },
+  {
+    "word": "정황",
+    "records": [
+      {
+        "source": "단계 평정",
+        "word": "정황",
+        "stage": 4,
+        "round": 2,
+        "status": "provisional"
+      }
+    ],
+    "candidateIds": [
+      35806
+    ]
+  },
+  {
+    "word": "맥락",
+    "records": [
+      {
+        "source": "단계 평정",
+        "word": "맥락",
+        "stage": 3,
+        "round": 2,
+        "status": "provisional"
+      }
+    ],
+    "candidateIds": [
+      27760
+    ]
+  },
+  {
+    "word": "양상",
+    "records": [
+      {
+        "source": "단계 평정",
+        "word": "양상",
+        "stage": 4,
+        "round": 2,
+        "status": "provisional"
+      }
+    ],
+    "candidateIds": [
+      32642
+    ]
+  },
+  {
+    "word": "상충하다",
+    "records": [
+      {
+        "source": "단계 평정",
+        "word": "상충하다",
+        "stage": 3,
+        "round": 2,
+        "status": "provisional"
+      }
+    ],
+    "candidateIds": []
+  },
+  {
+    "word": "상쇄하다",
+    "records": [
+      {
+        "source": "단계 평정",
+        "word": "상쇄하다",
+        "stage": 3,
+        "round": 2,
+        "status": "provisional"
+      }
+    ],
+    "candidateIds": []
+  },
+  {
+    "word": "절충하다",
+    "records": [
+      {
+        "source": "단계 평정",
+        "word": "절충하다",
+        "stage": 3,
+        "round": 2,
+        "status": "provisional"
+      }
+    ],
+    "candidateIds": [
+      35626
+    ]
+  },
+  {
+    "word": "잠재력",
+    "records": [
+      {
+        "source": "단계 평정",
+        "word": "잠재력",
+        "stage": 2,
+        "round": 2,
+        "status": "provisional"
+      }
+    ],
+    "candidateIds": [
+      20113
+    ]
+  },
+  {
+    "word": "보편성",
+    "records": [
+      {
+        "source": "단계 평정",
+        "word": "보편성",
+        "stage": 3,
+        "round": 2,
+        "status": "provisional"
+      }
+    ],
+    "candidateIds": [
+      29364
+    ]
+  },
+  {
+    "word": "특수성",
+    "records": [
+      {
+        "source": "단계 평정",
+        "word": "특수성",
+        "stage": 2,
+        "round": 2,
+        "status": "provisional"
+      }
+    ],
+    "candidateIds": [
+      38349
+    ]
+  },
+  {
+    "word": "정당성",
+    "records": [
+      {
+        "source": "단계 평정",
+        "word": "정당성",
+        "stage": 3,
+        "round": 2,
+        "status": "provisional"
+      }
+    ],
+    "candidateIds": [
+      35690
+    ]
+  },
+  {
+    "word": "당위성",
+    "records": [
+      {
+        "source": "단계 평정",
+        "word": "당위성",
+        "stage": 4,
+        "round": 2,
+        "status": "provisional"
+      }
+    ],
+    "candidateIds": []
+  },
+  {
+    "word": "비례",
+    "records": [
+      {
+        "source": "단계 평정",
+        "word": "비례",
+        "stage": 4,
+        "round": 2,
+        "status": "provisional"
+      }
+    ],
+    "candidateIds": [
+      17032
+    ]
+  },
+  {
+    "word": "관성",
+    "records": [
+      {
+        "source": "단계 평정",
+        "word": "관성",
+        "stage": 4,
+        "round": 2,
+        "status": "provisional"
+      }
+    ],
+    "candidateIds": [
+      24504
+    ]
+  },
+  {
+    "word": "삼투",
+    "records": [
+      {
+        "source": "단계 평정",
+        "word": "삼투",
+        "stage": 4,
+        "round": 2,
+        "status": "provisional"
+      }
+    ],
+    "candidateIds": []
+  },
+  {
+    "word": "음소",
+    "records": [
+      {
+        "source": "단계 평정",
+        "word": "음소",
+        "stage": 4,
+        "round": 2,
+        "status": "provisional"
+      }
+    ],
+    "candidateIds": [
+      34258
+    ]
+  },
+  {
+    "word": "서술자",
+    "records": [
+      {
+        "source": "단계 평정",
+        "word": "서술자",
+        "stage": 4,
+        "round": 2,
+        "status": "provisional"
+      }
+    ],
+    "candidateIds": []
+  },
+  {
+    "word": "봉건제",
+    "records": [
+      {
+        "source": "단계 평정",
+        "word": "봉건제",
+        "stage": 4,
+        "round": 2,
+        "status": "provisional"
+      }
+    ],
+    "candidateIds": []
+  },
+  {
+    "word": "기회비용",
+    "records": [
+      {
+        "source": "단계 평정",
+        "word": "기회비용",
+        "stage": 4,
+        "round": 2,
+        "status": "provisional"
+      }
+    ],
+    "candidateIds": []
+  },
+  {
+    "word": "외부효과",
+    "records": [
+      {
+        "source": "단계 평정",
+        "word": "외부효과",
+        "stage": 5,
+        "round": 2,
+        "status": "provisional"
+      }
+    ],
+    "candidateIds": []
+  },
+  {
+    "word": "섭리",
+    "records": [
+      {
+        "source": "단계 평정",
+        "word": "섭리",
+        "stage": 3,
+        "round": 2,
+        "status": "provisional"
+      }
+    ],
+    "candidateIds": []
+  },
+  {
+    "word": "관조",
+    "records": [
+      {
+        "source": "단계 평정",
+        "word": "관조",
+        "stage": 4,
+        "round": 2,
+        "status": "provisional"
+      }
+    ],
+    "candidateIds": []
+  },
+  {
+    "word": "대처하다",
+    "records": [
+      {
+        "source": "4단계 핵심어 판정",
+        "round": 2,
+        "decision": "selected"
+      }
+    ],
+    "candidateIds": [
+      8747
+    ]
+  },
+  {
+    "word": "지참하다",
+    "records": [
+      {
+        "source": "4단계 핵심어 판정",
+        "round": 2,
+        "decision": "selected"
+      }
+    ],
+    "candidateIds": [
+      36578
+    ]
+  },
+  {
+    "word": "착수하다",
+    "records": [
+      {
+        "source": "4단계 핵심어 판정",
+        "round": 2,
+        "decision": "selected"
+      }
+    ],
+    "candidateIds": [
+      36938
+    ]
+  },
+  {
+    "word": "경과하다",
+    "records": [
+      {
+        "source": "4단계 핵심어 판정",
+        "round": 2,
+        "decision": "selected"
+      }
+    ],
+    "candidateIds": []
+  },
+  {
+    "word": "유념하다",
+    "records": [
+      {
+        "source": "4단계 핵심어 판정",
+        "round": 2,
+        "decision": "selected"
+      }
+    ],
+    "candidateIds": [
+      19538
+    ]
+  },
+  {
+    "word": "자의성",
+    "records": [
+      {
+        "source": "4단계 핵심어 판정",
+        "round": 2,
+        "decision": "selected"
+      }
+    ],
+    "candidateIds": []
+  },
+  {
+    "word": "필연성",
+    "records": [
+      {
+        "source": "4단계 핵심어 판정",
+        "round": 2,
+        "decision": "selected"
+      }
+    ],
+    "candidateIds": [
+      38918
+    ]
+  },
+  {
+    "word": "환원하다",
+    "records": [
+      {
+        "source": "4단계 핵심어 판정",
+        "round": 2,
+        "decision": "selected"
+      }
+    ],
+    "candidateIds": []
+  },
+  {
+    "word": "광합성",
+    "records": [
+      {
+        "source": "4단계 핵심어 판정",
+        "round": 2,
+        "decision": "selected"
+      }
+    ],
+    "candidateIds": [
+      13871
+    ]
+  },
+  {
+    "word": "형태소",
+    "records": [
+      {
+        "source": "4단계 핵심어 판정",
+        "round": 2,
+        "decision": "selected"
+      }
+    ],
+    "candidateIds": [
+      39476
+    ]
+  },
+  {
+    "word": "불가항력",
+    "records": [
+      {
+        "source": "4단계 핵심어 판정",
+        "round": 2,
+        "decision": "selected"
+      }
+    ],
+    "candidateIds": [
+      29759
+    ]
+  },
+  {
+    "word": "증가하다",
+    "records": [
+      {
+        "source": "4단계 핵심어 판정",
+        "round": 2,
+        "decision": "excluded"
+      }
+    ],
+    "candidateIds": [
+      11860
+    ]
+  },
+  {
+    "word": "감소하다",
+    "records": [
+      {
+        "source": "4단계 핵심어 판정",
+        "round": 2,
+        "decision": "excluded"
+      }
+    ],
+    "candidateIds": [
+      7621
+    ]
+  },
+  {
+    "word": "유지하다",
+    "records": [
+      {
+        "source": "4단계 핵심어 판정",
+        "round": 2,
+        "decision": "excluded"
+      }
+    ],
+    "candidateIds": [
+      6559,
+      19593
+    ]
+  },
+  {
+    "word": "예방하다",
+    "records": [
+      {
+        "source": "4단계 핵심어 판정",
+        "round": 2,
+        "decision": "excluded"
+      }
+    ],
+    "candidateIds": [
+      6443
+    ]
+  },
+  {
+    "word": "수취하다",
+    "records": [
+      {
+        "source": "4단계 핵심어 판정",
+        "round": 2,
+        "decision": "excluded"
+      }
+    ],
+    "candidateIds": []
+  },
+  {
+    "word": "자의적",
+    "records": [
+      {
+        "source": "4단계 핵심어 판정",
+        "round": 2,
+        "decision": "excluded"
+      }
+    ],
+    "candidateIds": [
+      34965
+    ]
+  },
+  {
+    "word": "자의",
+    "records": [
+      {
+        "source": "4단계 핵심어 판정",
+        "round": 2,
+        "decision": "excluded"
+      }
+    ],
+    "candidateIds": [
+      34963
+    ]
+  },
+  {
+    "word": "경상수지",
+    "records": [
+      {
+        "source": "4단계 핵심어 판정",
+        "round": 2,
+        "decision": "excluded"
+      }
+    ],
+    "candidateIds": []
+  },
+  {
+    "word": "중상주의",
+    "records": [
+      {
+        "source": "4단계 핵심어 판정",
+        "round": 2,
+        "decision": "excluded"
+      }
+    ],
+    "candidateIds": []
+  },
+  {
+    "word": "고답적",
+    "records": [
+      {
+        "source": "4단계 핵심어 판정",
+        "round": 2,
+        "decision": "excluded"
+      }
+    ],
+    "candidateIds": []
+  },
+  {
+    "word": "만시지탄",
+    "records": [
+      {
+        "source": "4단계 핵심어 판정",
+        "round": 2,
+        "decision": "excluded"
+      }
+    ],
+    "candidateIds": []
+  },
+  {
+    "word": "백가쟁명",
+    "records": [
+      {
+        "source": "4단계 핵심어 판정",
+        "round": 2,
+        "decision": "excluded"
+      }
+    ],
+    "candidateIds": []
+  },
+  {
+    "word": "개선하다",
+    "records": [
+      {
+        "source": "4단계 핵심어 판정",
+        "round": 2,
+        "decision": "hold"
+      }
+    ],
+    "candidateIds": [
+      13238,
+      23486
+    ]
+  },
+  {
+    "word": "소지하다",
+    "records": [
+      {
+        "source": "4단계 핵심어 판정",
+        "round": 2,
+        "decision": "hold"
+      }
+    ],
+    "candidateIds": [
+      31211
+    ]
+  },
+  {
+    "word": "천착하다",
+    "records": [
+      {
+        "source": "4단계 핵심어 판정",
+        "round": 2,
+        "decision": "hold"
+      }
+    ],
+    "candidateIds": []
+  },
+  {
+    "word": "삼투압",
+    "records": [
+      {
+        "source": "4단계 핵심어 판정",
+        "round": 2,
+        "decision": "hold"
+      }
+    ],
+    "candidateIds": [
+      30517
+    ]
+  },
+  {
+    "word": "항원",
+    "records": [
+      {
+        "source": "4단계 핵심어 판정",
+        "round": 2,
+        "decision": "hold"
+      }
+    ],
+    "candidateIds": []
+  },
+  {
+    "word": "미증유",
+    "records": [
+      {
+        "source": "4단계 핵심어 판정",
+        "round": 2,
+        "decision": "hold"
+      }
+    ],
+    "candidateIds": []
+  },
+  {
+    "word": "가렴주구",
+    "records": [
+      {
+        "source": "4단계 핵심어 판정",
+        "round": 2,
+        "decision": "hold"
+      }
+    ],
+    "candidateIds": []
+  },
+  {
+    "word": "각광",
+    "records": [
+      {
+        "source": "4단계 핵심어 판정",
+        "round": 3,
+        "decision": "selected"
+      }
+    ],
+    "candidateIds": [
+      23152
+    ]
+  },
+  {
+    "word": "경위",
+    "records": [
+      {
+        "source": "4단계 핵심어 판정",
+        "round": 3,
+        "decision": "selected"
+      }
+    ],
+    "candidateIds": [
+      23927,
+      23928
+    ]
+  },
+  {
+    "word": "고충",
+    "records": [
+      {
+        "source": "4단계 핵심어 판정",
+        "round": 3,
+        "decision": "selected"
+      }
+    ],
+    "candidateIds": [
+      24194
+    ]
+  },
+  {
+    "word": "가결",
+    "records": [
+      {
+        "source": "4단계 핵심어 판정",
+        "round": 3,
+        "decision": "selected"
+      }
+    ],
+    "candidateIds": [
+      23007
+    ]
+  },
+  {
+    "word": "부여",
+    "records": [
+      {
+        "source": "4단계 핵심어 판정",
+        "round": 3,
+        "decision": "selected"
+      }
+    ],
+    "candidateIds": [
+      29591,
+      29592,
+      29593,
+      29594
+    ]
+  },
+  {
+    "word": "고질병",
+    "records": [
+      {
+        "source": "4단계 핵심어 판정",
+        "round": 3,
+        "decision": "selected"
+      }
+    ],
+    "candidateIds": [
+      24181
+    ]
+  },
+  {
+    "word": "된서리",
+    "records": [
+      {
+        "source": "4단계 핵심어 판정",
+        "round": 3,
+        "decision": "selected"
+      }
+    ],
+    "candidateIds": [
+      27084
+    ]
+  },
+  {
+    "word": "다면체",
+    "records": [
+      {
+        "source": "4단계 핵심어 판정",
+        "round": 3,
+        "decision": "selected"
+      }
+    ],
+    "candidateIds": [
+      26264
+    ]
+  },
+  {
+    "word": "탄성력",
+    "records": [
+      {
+        "source": "4단계 핵심어 판정",
+        "round": 3,
+        "decision": "selected"
+      }
+    ],
+    "candidateIds": [
+      38030
+    ]
+  },
+  {
+    "word": "보조사",
+    "records": [
+      {
+        "source": "4단계 핵심어 판정",
+        "round": 3,
+        "decision": "selected"
+      }
+    ],
+    "candidateIds": [
+      29353
+    ]
+  },
+  {
+    "word": "표기법",
+    "records": [
+      {
+        "source": "4단계 핵심어 판정",
+        "round": 3,
+        "decision": "selected"
+      }
+    ],
+    "candidateIds": [
+      38726
+    ]
+  },
+  {
+    "word": "피고",
+    "records": [
+      {
+        "source": "4단계 핵심어 판정",
+        "round": 3,
+        "decision": "selected"
+      }
+    ],
+    "candidateIds": [
+      38849
+    ]
+  },
+  {
+    "word": "가감승제",
+    "records": [
+      {
+        "source": "4단계 핵심어 판정",
+        "round": 3,
+        "decision": "excluded"
+      }
+    ],
+    "candidateIds": [
+      23004
+    ]
+  },
+  {
+    "word": "민주국",
+    "records": [
+      {
+        "source": "4단계 핵심어 판정",
+        "round": 3,
+        "decision": "excluded"
+      }
+    ],
+    "candidateIds": [
+      28537
+    ]
+  },
+  {
+    "word": "참봉",
+    "records": [
+      {
+        "source": "4단계 핵심어 판정",
+        "round": 3,
+        "decision": "excluded"
+      }
+    ],
+    "candidateIds": [
+      36982
+    ]
+  },
+  {
+    "word": "급상승",
+    "records": [
+      {
+        "source": "4단계 핵심어 판정",
+        "round": 3,
+        "decision": "excluded"
+      }
+    ],
+    "candidateIds": [
+      25214
+    ]
+  },
+  {
+    "word": "총수량",
+    "records": [
+      {
+        "source": "4단계 핵심어 판정",
+        "round": 3,
+        "decision": "excluded"
+      }
+    ],
+    "candidateIds": [
+      37458
+    ]
+  },
+  {
+    "word": "이태리어",
+    "records": [
+      {
+        "source": "4단계 핵심어 판정",
+        "round": 3,
+        "decision": "excluded"
+      }
+    ],
+    "candidateIds": [
+      34518
+    ]
+  },
+  {
+    "word": "방위비",
+    "records": [
+      {
+        "source": "4단계 핵심어 판정",
+        "round": 3,
+        "decision": "hold"
+      }
+    ],
+    "candidateIds": [
+      28895
+    ]
+  },
+  {
+    "word": "철자법",
+    "records": [
+      {
+        "source": "4단계 핵심어 판정",
+        "round": 3,
+        "decision": "hold"
+      }
+    ],
+    "candidateIds": [
+      37241
+    ]
+  },
+  {
+    "word": "윤달",
+    "records": [
+      {
+        "source": "4단계 핵심어 판정",
+        "round": 3,
+        "decision": "hold"
+      }
+    ],
+    "candidateIds": [
+      34178
+    ]
+  },
+  {
+    "word": "낙락장송",
+    "records": [
+      {
+        "source": "4단계 핵심어 판정",
+        "round": 3,
+        "decision": "hold"
+      }
+    ],
+    "candidateIds": [
+      25650
+    ]
+  }
+]
