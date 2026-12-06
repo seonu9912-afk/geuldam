@@ -91,6 +91,7 @@ def convert(book, draft=False):
                 hanja=clean(row["한자"]), definition=clean(row["학습자용 뜻풀이"]),
                 examples=[clean(row[k]) for k in ("예문 1","예문 2")],
                 meaningNote=clean(row["의미 지정·편집 메모"]), status=clean(row["원고 작성 상태"]),
+                explanation=clean(row.get("어휘 해설 (추가 집필용)")),
                 source=dict(name=clean(row["사전 출처"]), ref=clean(row["사전 항목 ID·URL"])))
             for key, col in (("synonyms","유의어"),("antonyms","반의어"),("related","관련 어휘")):
                 entry[key] = list(dict.fromkeys(x.strip() for x in clean(row[col]).replace("，",",").split(",") if x.strip()))
