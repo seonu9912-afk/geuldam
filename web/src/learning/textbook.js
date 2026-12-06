@@ -20,9 +20,9 @@ export function validateTextbook(data){
 export function readTextbookProgress(storage){try{const p=JSON.parse((storage??globalThis.localStorage).getItem(KEY)||'null');if(p?.version===1&&p.entries&&typeof p.entries==='object'&&!Array.isArray(p.entries))return p;}catch{}return {version:1,entries:{}};}
 export function lessonComplete(l,p){return l.words.length>0&&l.words.every(w=>p.entries['w:'+w.id]?.checked===true);}
 export function setWordProgress(p,id,patch,storage){const key='w:'+id;p.entries[key]={...p.entries[key],...patch};try{(storage??globalThis.localStorage).setItem(KEY,JSON.stringify(p));return true;}catch{return false;}}
-export function exampleParts(sentence,word){
+export function exampleParts(sentence,word,pos=''){
  // Exact lexical stems only; never inject manuscript HTML.
- const stem=word.endsWith('다')&&word.length>2?word.slice(0,-1):word;
+ const stem=/(동사|형용사)/.test(pos)&&word.endsWith('다')&&word.length>2?word.slice(0,-1):word;
  if(!stem)return [{value:sentence,hit:false}];
  const out=[];let cursor=0,i;
  while((i=sentence.indexOf(stem,cursor))!==-1){
@@ -110,7 +110,7 @@ export async function renderTextbook(root,{games,legacy}={}){
    function paint(){const saved=!!progress.entries['w:'+w.id]?.saved;star.textContent=saved?'★':'☆';star.setAttribute('aria-pressed',String(saved));star.setAttribute('aria-label',w.word+' 복습 표시');}paint();
    line.append(make('p','',w.definition),star);right.append(line);
    const examples=make('div','tb-examples');
-   for(const e of w.examples){const p=make('p');for(const part of exampleParts(e,w.word))p.append(part.hit?make('strong','tb-highlight',part.value):document.createTextNode(part.value));examples.append(p);}right.append(examples);
+   for(const e of w.examples){const p=make('p');for(const part of exampleParts(e,w.word,w.pos))p.append(part.hit?make('strong','tb-highlight',part.value):document.createTextNode(part.value));examples.append(p);}right.append(examples);
    for(const [key,label] of [['synonyms','유의어'],['antonyms','반의어'],['related','관련 어휘']]){const values=Array.isArray(w[key])?w[key].filter(text):[];if(values.length)right.append(make('p','tb-related',label+' · '+values.join(', ')));}
    article.append(left,right);paper.append(article);
   }
