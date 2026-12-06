@@ -1,0 +1,22 @@
+import {test,expect} from '@playwright/test';
+test('thematic expression textbook and games use the complete manuscript',async({page,request})=>{
+ const response=await request.get('/expressions/manuscript.json');expect(response.ok()).toBe(true);const data=await response.json();
+ await page.goto('/');await expect(page.locator('.home-expression-link')).toHaveCount(2);
+ await page.locator('.home-expression-link').first().click();await expect(page.locator('.learn-kind-tab[aria-pressed=true]')).toHaveText('속담');
+ await expect(page.locator('.tb-card')).toHaveCount(10);await page.locator('.tb-card').first().click();await expect(page.locator('.tb-entry')).toHaveCount(20);
+ const first=data.proverb[0];await expect(page.locator('.tb-entry').first()).toContainText(first.literal);await expect(page.locator('.tb-entry').first()).toContainText(first.definition);
+ await page.getByRole('button',{name:first.word+' 복습 표시'}).click();await page.getByRole('button',{name:'확인 학습',exact:true}).click();
+ await page.getByRole('button',{name:'뜻 확인하기'}).click();await page.getByRole('button',{name:'알고 있어요'}).click();
+ await page.locator('.learn-kind-tab').filter({hasText:'사자성어'}).click();await expect(page.locator('.tb-card')).toHaveCount(10);await page.locator('.tb-card').first().click();
+ await expect(page.locator('.tb-entry').first()).toContainText('고진감래');await expect(page.locator('.expression-hanja').first().locator('strong')).toHaveText(['苦','盡','甘','來']);
+ await expect(page.locator('.expression-hanja').nth(10).locator('strong')).toHaveCount(6);
+ await page.getByRole('button',{name:'어휘 게임',exact:true}).last().click();await page.getByRole('button',{name:'노력과 성취 사자성어 게임'}).click();
+ await expect(page.locator('#completeTopic')).toHaveValue('노력과 성취');await expect(page.locator('#completeProgress')).toHaveText('1 / 10');
+ const topic= data.idiom.filter(w=>w.topic==='노력과 성취');const clue=await page.locator('#completeHint').textContent();expect(topic.some(w=>w.definition===clue)).toBe(true);
+ await page.locator('#completePass').click();await expect(page.locator('#completeExplain')).toBeVisible();
+ await page.locator('#dailyNav [data-nav="record"]').click();await page.locator('#recordKind').selectOption('proverb');await expect(page.locator('#recordCount')).toHaveText('200개 어휘');
+ await page.getByRole('button',{name:'복습할 어휘',exact:true}).click();await expect(page.locator('.glossary-entry')).toHaveCount(1);await expect(page.locator('.glossary-entry')).toContainText(first.word);
+ await page.locator('#dailyNav [data-nav="growth"]').click();await expect(page.locator('.expression-growth')).toHaveCount(2);await expect(page.locator('.expression-growth').first()).toContainText('1 / 200개 확인');
+ await page.locator('#dailyNav [data-nav="info"]').click();await expect(page.locator('#infoExpressionCounts')).toContainText('속담 200개 · 사자성어 200개');
+ expect(await page.locator('#contentScroll').evaluate(el=>el.scrollWidth<=el.clientWidth+1)).toBe(true);
+});
