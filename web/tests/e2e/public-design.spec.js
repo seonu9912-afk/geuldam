@@ -19,7 +19,7 @@ test('unified home, navigation, textbook glossary, growth and information',async
  await page.getByRole('button',{name:'학습한 어휘',exact:true}).click();await expect(page.locator('.glossary-entry')).toHaveCount(1);
  await page.getByRole('button',{name:'전체',exact:true}).click();await page.getByRole('searchbox',{name:'어휘 또는 뜻 검색'}).fill('정수리');
  await expect(page.locator('.glossary-entry').first()).toContainText('정수리');
- await page.locator('#dailyNav [data-nav="growth"]').click();await expect(page.locator('.growth-stage')).toHaveCount(5);
+ await page.locator('#dailyNav [data-nav="growth"]').click();await expect(page.locator('#growthRows .growth-stage')).toHaveCount(5);
  await expect(page.locator('#growthSummary>div').first()).toContainText('1개');
  await expect(page.locator('.growth-stage').first()).toContainText('1 / 230개 어휘 확인');
  await page.locator('#dailyNav [data-nav="info"]').click();await expect(page.locator('#infoCounts')).toHaveText('280회차 · 3,109개 어휘');
