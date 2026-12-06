@@ -145,3 +145,57 @@ input[type=text]::placeholder{color:#7b879a}select{padding:9px 12px}
 @media(max-width:780px){.tb-shell{gap:14px}.tb-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.tb-card{min-height:122px;padding:11px;border-radius:15px}.tb-cardtitle{font-size:16px}.tb-stage{font-size:13px}.tb-paper{padding:4px 14px;border-radius:16px}.tb-entry{gap:12px;grid-template-columns:minmax(100px,28%) minmax(0,1fr);padding:17px 0}.tb-term{gap:5px}.tb-wordmeta{padding-left:0}.tb-definition p{font-size:15px}.tb-examples{padding:9px 10px}.tb-examples p{font-size:13px}}
 @media(max-width:480px){.tb-entry{grid-template-columns:minmax(0,1fr);gap:9px}.tb-wordmeta{padding-left:30px}.tb-entryleft{gap:3px}.tb-summary{font-size:12px}.tb-modes .tb-stage{font-size:12px}}
 @media print{body[data-page=learn] .daily-header,body[data-page=learn] .daily-sidebar,body[data-page=learn] .tb-detailnav,body[data-page=learn] .tb-modes,body[data-page=learn] .tb-footer,body[data-page=learn] .tb-star{display:none!important}body[data-page=learn] .wrap{padding:0;max-width:none}body[data-page=learn] .tb-entry{break-inside:avoid;grid-template-columns:25% 1fr}body[data-page=learn] .tb-paper{padding:0}}
+
+/* Crossword: shared student-facing textbook palette. Keep all game states legible. */
+body[data-page=cross] #app{max-width:1100px;margin-inline:auto;--game-blue:#3973db;--game-ink:#263f69;--game-muted:#65758c}
+.cross-pagehead{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 16px}
+.cross-pagehead h2{color:var(--game-ink);font-size:clamp(23px,3vw,30px);margin:0;letter-spacing:-.7px}
+.cross-pagehead #newPuzzle{color:#2d62bc;border-color:#e0e8f5;border-radius:99px;background:white;font-size:14px;padding:9px 16px}
+.crosspanel{padding:0;background:transparent;border:0;margin:0}
+.crosspanel .cross-toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.crosspanel .cross-settings{gap:10px}
+.crosspanel .cross-settings label{display:flex;align-items:center;gap:7px;color:var(--game-muted);font-size:13px;font-weight:600}
+.crosspanel .cross-settings select{border:1px solid #e1e7f0;border-radius:12px;background:white;color:#334155;padding:8px 11px;font-size:14px}
+.crosspanel #progress{color:#2d62bc;font-size:15px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.crosspanel #crossLevelNote{font-size:12px;color:var(--game-muted);margin:8px 0}
+.crosspanel .meter{height:6px;border-radius:99px;background:#e1e8f3;margin:10px 0 18px}
+.crosspanel .meter>div{background:var(--game-blue);border-radius:99px}
+.crosspanel .crosslayout{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:16px;align-items:start}
+.crosspanel .crossmain,.crosspanel .cross-clues{background:white;border-radius:20px;padding:18px;min-width:0}
+.crosspanel .cross-cluehead{gap:8px;margin:0 0 12px}
+.crosspanel .cross-cluehead .clue{background:#edf3ff;border:0;border-radius:14px;min-height:84px;padding:13px 15px;color:#263f69;box-shadow:none}
+.crosspanel .clue .label{font-size:11px;color:#4168a5;font-weight:650;letter-spacing:0}
+.crosspanel .clue p{font-size:17px;font-weight:650;line-height:1.55;word-break:keep-all;overflow-wrap:anywhere}
+.crosspanel .cross-nav{gap:5px}
+.crosspanel .cross-nav button{width:36px;height:40px;padding:0;border:1px solid #e5ebf5;border-radius:12px;background:#f5f7fc;color:#3973db;font-size:24px}
+.crosspanel .cross-entry{gap:8px;align-items:stretch}
+.crosspanel .cross-entry input{min-width:0;font-size:18px;line-height:1.5;border:1px solid #dfe7f3;border-radius:12px;background:#fff;padding:11px 13px;color:#263f69}
+.crosspanel .cross-entry input:read-only{background:#ecf7f1;border-color:#d6ebdf;color:#17603a}
+.crosspanel #crossSubmit{background:var(--game-blue);border-radius:12px;font-size:14px;padding:10px 15px}
+.crosspanel .cross-entryhelp{font-size:12px;color:var(--game-muted);margin:8px 0 16px}
+.crosspanel .bigboard{width:min(100%,560px);margin:0 auto 12px;padding:5px;gap:3px;background:#f5f7fc;border-radius:12px}
+.crosspanel .bigboard .blank{background:transparent;border:0;border-radius:0}
+.crosspanel .bigboard .cell{background:#fff;border:1px solid #c6d3e6;border-radius:5px;color:#263f69;box-shadow:none}
+.crosspanel .bigboard .cell.sel{background:#e8f0ff;border-color:#8badeb}
+.crosspanel .bigboard .cell.filled{background:#e9f6ee;border-color:#b9dfca;color:#17603a}
+.crosspanel .bigboard .cell.sel.filled{box-shadow:inset 0 0 0 1px #78a1e9}
+.crosspanel .bigboard .cell.active{background:#e0ecff;outline:2px solid #3973db;outline-offset:-1px;z-index:3}
+.crosspanel .bigboard .cell b{color:#637b9b}
+.crosspanel .cross-feedback{display:flex;gap:8px;align-items:center;justify-content:space-between}
+.crosspanel .cross-feedback .message{flex:1;min-width:0;font-size:13px;line-height:1.6;margin:4px 0}
+.crosspanel #crossHint{border:0;border-radius:99px;background:#edf3ff;color:#2d62bc;font-size:13px;padding:9px 13px;white-space:nowrap}
+.crosspanel .cross-explanation{border:0;background:#f0f8f3;border-radius:14px;padding:14px;margin:10px 0;color:#255a43}
+.crosspanel .cross-explanation h3{margin:4px 0;font-size:20px}.crosspanel .cross-explanation p{margin:5px 0;font-size:14px}
+.crosspanel #crossEnd{border:0;border-radius:14px;background:#e8f5ed;color:#17603a;font-size:14px;padding:14px;line-height:1.65}
+.crosspanel .cross-clues h3{margin:0 0 8px;font-size:19px;color:#263f69}
+.crosspanel .largeclues{max-height:560px;overflow:auto;display:grid;align-content:start;gap:4px;scrollbar-width:thin}
+.crosspanel .cluelist .dir{font-size:13px;color:#2d62bc;font-weight:750;border:0;background:#f5f7fc;border-radius:9px;padding:7px 10px;margin:6px 0 3px}
+.crosspanel .cluelist button{width:100%;min-width:0;text-align:left;background:transparent;border:1px solid transparent;border-radius:10px;padding:9px 10px;font-size:14px;color:#334155;font-weight:500;line-height:1.55;overflow-wrap:anywhere}
+.crosspanel .cluelist button:hover{background:#f5f7fc}
+.crosspanel .cluelist button.current{background:#edf3ff;border:1px solid #b8cef5;color:#2d62bc;font-weight:650}
+.crosspanel .cluelist button.solved{color:#24704e}
+.crosspanel .cross-help{font-size:13px;color:var(--game-muted);margin:16px 4px 0}
+.crosspanel .cross-help summary{cursor:pointer;width:max-content;color:#526d99}
+.crosspanel .cross-help p{margin:6px 0;line-height:1.7}
+@media(min-width:781px) and (max-width:1000px){.crosspanel .crosslayout{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:10px}.crosspanel .crossmain,.crosspanel .cross-clues{padding:12px}.crosspanel .cross-nav{flex-direction:column}.crosspanel .cross-nav button{height:34px}}
+@media(max-width:780px){.cross-pagehead{margin-bottom:12px}.cross-pagehead #newPuzzle{font-size:12px;padding:8px 12px}.crosspanel .crosslayout{grid-template-columns:minmax(0,1fr);gap:12px}.crosspanel .crossmain,.crosspanel .cross-clues{padding:13px;border-radius:16px}.crosspanel .cross-nav{flex-direction:column;justify-content:center}.crosspanel .cross-nav button{height:34px;width:34px;font-size:20px}.crosspanel .clue p{font-size:15px}.crosspanel .cross-cluehead .clue{padding:12px;min-height:76px}.crosspanel .bigboard{gap:2px;padding:3px}.crosspanel .bigboard .cell{border-radius:3px}.crosspanel .cross-entry input{font-size:16px}.crosspanel .largeclues{max-height:none}.crosspanel .cross-settings{gap:8px}.crosspanel .cross-settings select{padding:7px 8px;font-size:13px}.crosspanel #progress{font-size:13px}}
