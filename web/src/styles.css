@@ -199,3 +199,8 @@ body[data-page=cross] #app{max-width:1100px;margin-inline:auto;--game-blue:#3973
 .crosspanel .cross-help p{margin:6px 0;line-height:1.7}
 @media(min-width:781px) and (max-width:1000px){.crosspanel .crosslayout{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:10px}.crosspanel .crossmain,.crosspanel .cross-clues{padding:12px}.crosspanel .cross-nav{flex-direction:column}.crosspanel .cross-nav button{height:34px}}
 @media(max-width:780px){.cross-pagehead{margin-bottom:12px}.cross-pagehead #newPuzzle{font-size:12px;padding:8px 12px}.crosspanel .crosslayout{grid-template-columns:minmax(0,1fr);gap:12px}.crosspanel .crossmain,.crosspanel .cross-clues{padding:13px;border-radius:16px}.crosspanel .cross-nav{flex-direction:column;justify-content:center}.crosspanel .cross-nav button{height:34px;width:34px;font-size:20px}.crosspanel .clue p{font-size:15px}.crosspanel .cross-cluehead .clue{padding:12px;min-height:76px}.crosspanel .bigboard{gap:2px;padding:3px}.crosspanel .bigboard .cell{border-radius:3px}.crosspanel .cross-entry input{font-size:16px}.crosspanel .largeclues{max-height:none}.crosspanel .cross-settings{gap:8px}.crosspanel .cross-settings select{padding:7px 8px;font-size:13px}.crosspanel #progress{font-size:13px}}
+
+/* Crop the display without changing crossword solver coordinates. */
+.crosspanel .bigboard{width:min(100%,560px,calc(var(--cols) * 48px + 10px));grid-template-rows:repeat(var(--rows,1),auto);background:transparent;padding:5px;align-items:start}
+.crosspanel .bigboard .cell{width:100%;aspect-ratio:1}
+@media(max-width:780px){.crosspanel .bigboard{width:min(100%,calc(var(--cols) * 42px + 6px));padding:3px}}
