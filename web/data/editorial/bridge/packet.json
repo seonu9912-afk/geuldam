@@ -1,0 +1,2398 @@
+[
+  {
+    "id": 17547,
+    "word": "서술",
+    "pos": "명사",
+    "origin": "敍述",
+    "homonym": "0",
+    "officialGrade": 4,
+    "provisionalStage": 4,
+    "alternateStage": 4,
+    "classificationReason": "curated-topic",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "사건이나 생각 따위를 차례대로 말하거나 적음.",
+        "links": [
+          "4/국어/인물과 이야기/서술과 시점"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 7617,
+    "word": "감상",
+    "pos": "명사",
+    "origin": "感想",
+    "homonym": "5",
+    "officialGrade": 3,
+    "provisionalStage": 2,
+    "alternateStage": 2,
+    "classificationReason": "official-base",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "주로 예술 작품을 이해하여 즐기고 평가함.",
+        "links": [
+          "2/미술/색과 형태/표현과 감상"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 29390,
+    "word": "복선",
+    "pos": "명사",
+    "origin": "複線",
+    "homonym": "4",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 4,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "「1」겹으로 된 줄.",
+        "links": []
+      },
+      {
+        "index": 1,
+        "meaning": "「2」오고 가는 차가 따로 다닐 수 있도록 선로를 두 가닥 이상으로 깔아 놓은 궤도.",
+        "links": []
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 29389,
+    "word": "복선",
+    "pos": "명사",
+    "origin": "伏線",
+    "homonym": "2",
+    "officialGrade": 5,
+    "provisionalStage": 5,
+    "alternateStage": 4,
+    "classificationReason": "semantic-literary-reading",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "「1」만일의 경우에 대비하여 남모르게 미리 꾸며 놓은 일.",
+        "links": []
+      },
+      {
+        "index": 1,
+        "meaning": "「2」소설이나 희곡 따위에서, 앞으로 일어날 사건을 미리 독자에게 암시하는 것.",
+        "links": [
+          "5/문학/서사와 인간/서술과 시점"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 3544,
+    "word": "이해",
+    "pos": "명사",
+    "origin": "理解",
+    "homonym": "5",
+    "officialGrade": 1,
+    "provisionalStage": 1,
+    "alternateStage": 1,
+    "classificationReason": "official-base",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "「1」사리를 분별하여 해석함.",
+        "links": []
+      },
+      {
+        "index": 1,
+        "meaning": "「2」깨달아 앎. 또는 잘 알아서 받아들임.",
+        "links": []
+      },
+      {
+        "index": 2,
+        "meaning": "「3」남의 사정을 잘 헤아려 너그러이 받아들임.",
+        "links": []
+      },
+      {
+        "index": 3,
+        "meaning": "「4」문화를 마음의 표현이라는 각도에서 그 뜻을 파악함. 딜타이의 용어이다.",
+        "links": []
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 5044,
+    "word": "감상",
+    "pos": "명사",
+    "origin": "鑑賞",
+    "homonym": "2",
+    "officialGrade": 2,
+    "provisionalStage": 1,
+    "alternateStage": 1,
+    "classificationReason": "official-base",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "마음속에서 일어나는 느낌이나 생각.",
+        "links": []
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 13168,
+    "word": "감상",
+    "pos": "명사",
+    "origin": "感傷",
+    "homonym": "1",
+    "officialGrade": 4,
+    "provisionalStage": 3,
+    "alternateStage": 3,
+    "classificationReason": "official-base",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "하찮은 일에도 쓸쓸하고 슬퍼져서 마음이 상함. 또는 그런 마음.",
+        "links": []
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 19818,
+    "word": "이해",
+    "pos": "명사",
+    "origin": "利害",
+    "homonym": "2",
+    "officialGrade": 4,
+    "provisionalStage": 3,
+    "alternateStage": 3,
+    "classificationReason": "official-base",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "이익과 손해를 아울러 이르는 말.",
+        "links": []
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 23292,
+    "word": "감상법",
+    "pos": "명사",
+    "origin": "鑑賞法",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 5,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "예술 작품의 아름다움을 이해하여 즐기고 평가하는 방법.",
+        "links": [
+          "4/미술/예술과 문화/작품 감상"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 9314,
+    "word": "묘사",
+    "pos": "명사",
+    "origin": "描寫",
+    "homonym": "2",
+    "officialGrade": 3,
+    "provisionalStage": 4,
+    "alternateStage": 4,
+    "classificationReason": "curated-topic",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "어떤 대상이나 사물, 현상 따위를 언어로 서술하거나 그림을 그려서 표현함.",
+        "links": [
+          "4/국어/인물과 이야기/서술과 시점"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 26212,
+    "word": "능동태",
+    "pos": "명사",
+    "origin": "能動態",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 5,
+    "classificationReason": "semantic-stage-correction",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "주어가 어떤 동작이나 작용을 스스로 하였을 때, 서술어가 취하는 형식.",
+        "links": [
+          "4/국어/우리말의 구조/문장과 표현"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 28520,
+    "word": "민속자료",
+    "pos": "명사",
+    "origin": "民俗資料",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 5,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "국민 생활의 변화 과정을 이해하는 데 필요한 자료. 주로 의식주, 생업, 신앙, 연중행사 따위에 관한 풍속이나 이에 사용하는 의복, 기구, 가옥 따위의 물건을 이른다.",
+        "links": []
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 30475,
+    "word": "삼국지연의",
+    "pos": "명사",
+    "origin": "三國志演義",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 5,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "중국 원나라의 작가 나관중이 지은 장편 역사 소설. 유비, 관우, 장비가 도원결의하는 것에서 시작하여 오나라의 손호가 항복하여 천하가 통일될 때까지의 사적을 소설체로 풀어 서술하였다. 중국의 사대 기서(四大奇書) 가운데 하나이다.",
+        "links": [
+          "4/국어/인물과 이야기/인물과 사건",
+          "4/국어/문학과 삶/문학의 특성"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 30555,
+    "word": "상대자",
+    "pos": "명사",
+    "origin": "相對者",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 5,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "「1」어떤 일에서 짝을 이루는 사람.",
+        "links": []
+      },
+      {
+        "index": 1,
+        "meaning": "「2」시합이나 이해관계가 있는 일에서 서로 맞서는 사람.",
+        "links": []
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 31389,
+    "word": "수동태",
+    "pos": "명사",
+    "origin": "受動態",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 5,
+    "classificationReason": "semantic-stage-correction",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "주어가 어떤 동작의 대상이 되어 그 작용을 받을 때에, 서술어가 취하는 형식.",
+        "links": [
+          "4/국어/우리말의 구조/문장과 표현"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 32732,
+    "word": "어부지리",
+    "pos": "명사",
+    "origin": "漁夫之利",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 5,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "두 사람이 이해관계로 서로 싸우는 사이에 엉뚱한 사람이 애쓰지 않고 가로챈 이익을 이르는 말. 도요새가 무명조개의 속살을 먹으려고 부리를 조가비 안에 넣는 순간 무명조개가 껍데기를 꼭 다물고 부리를 안 놔주자, 서로 다투는 틈을 타서 어부가 둘 다 잡아 이익을 얻었다는 데서 유래한다.",
+        "links": [
+          "4/공통/생활 속 표현/위치와 방향"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 33307,
+    "word": "예제",
+    "pos": "명사",
+    "origin": "例題",
+    "homonym": "3",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 5,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "「1」내용의 이해를 돕기 위하여 보기로 내는 연습 문제.",
+        "links": []
+      },
+      {
+        "index": 1,
+        "meaning": "「2」백성의 소장(訴狀)이나 원서(願書)에 적던, 관아의 판결문이나 지시문.",
+        "links": [
+          "4/역사/국가와 통치/정치 제도"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 33459,
+    "word": "올림말",
+    "pos": "명사",
+    "origin": "",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 5,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "사전 따위의 표제 항목에 넣어 알기 쉽게 풀이해 놓은 말.",
+        "links": []
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 35927,
+    "word": "조동사",
+    "pos": "명사",
+    "origin": "助動詞",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 5,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "본동사와 연결되어 그 풀이를 보조하는 동사. ‘감상을 적어 두다.’의 ‘두다’, ‘그는 학교에 가 보았다.’의 ‘보다’ 따위이다.",
+        "links": [
+          "4/국어/우리말의 구조/단어와 품사"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 36406,
+    "word": "중편",
+    "pos": "명사",
+    "origin": "中篇",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 5,
+    "classificationReason": "semantic-stage-correction",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "「1」상ㆍ중ㆍ하의 세 편으로 나누어진 책의 가운데 편.",
+        "links": [
+          "4/공통/생활 속 표현/위치와 방향"
+        ]
+      },
+      {
+        "index": 1,
+        "meaning": "「2」장편 소설과 단편 소설의 중간쯤 되는 분량의 소설. 다루는 내용 역시 대체로 그 구성의 복잡성이나 주제의 복합성에서 장편 소설과 단편 소설의 중간이 된다.",
+        "links": [
+          "4/국어/인물과 이야기/인물과 사건",
+          "4/국어/문학과 삶/문학의 특성"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 21457,
+    "word": "추상화",
+    "pos": "명사",
+    "origin": "抽象畫",
+    "homonym": "2",
+    "officialGrade": 4,
+    "provisionalStage": 4,
+    "alternateStage": 5,
+    "classificationReason": "semantic-stage-correction",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "사물의 사실적 재현이 아니고 순수한 점ㆍ선ㆍ면ㆍ색채에 의한 표현을 목표로 한 그림. 일반적으로는 대상의 형태를 해체한 입체파 등의 회화도 포함한다.",
+        "links": [
+          "4/미술/예술과 문화/작품 감상"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 23759,
+    "word": "격몽요결",
+    "pos": "명사",
+    "origin": "擊蒙要訣",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 4,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "조선 시대에, 율곡 이이가 한문으로 지은 어린이용 학습서. 입지(立志)ㆍ혁구습(革舊習)ㆍ지신(持身)ㆍ독서(讀書)ㆍ사친(事親)ㆍ상제(喪制)ㆍ제례(祭禮)ㆍ거가(居家)ㆍ접인(接人)ㆍ처세(處世)의 10장으로 나누어 서술하였다. 선조 10년(1577)에 간행되었다. 2권 1책의 인본(印本).",
+        "links": []
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 23937,
+    "word": "경인선",
+    "pos": "명사",
+    "origin": "京仁線",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 4,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "서울과 인천 사이를 잇는 철도. 우리나라 최초의 철도로 1899년 9월 18일에 제물포에서 노량진 사이가 개통되었으며, 1965년 9월 18일에 복선이 개통되었다. 길이는 27km.",
+        "links": [
+          "4/기술·가정/산업과 미래/수송 기술"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 25000,
+    "word": "귀먹다",
+    "pos": "동사",
+    "origin": "",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 4,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "「1」귀가 어두워져 소리가 잘 들리지 아니하게 되다.",
+        "links": []
+      },
+      {
+        "index": 1,
+        "meaning": "「2」남의 말을 이해하지 못하다.",
+        "links": []
+      },
+      {
+        "index": 2,
+        "meaning": "「3」그릇에 금이 가서 소리가 털털거리다.",
+        "links": []
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 25091,
+    "word": "극음악",
+    "pos": "명사",
+    "origin": "劇音樂",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 5,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "가극이나 소가극처럼 극 형식으로 연주되는 음악. 또는 연극을 위한 음악.",
+        "links": [
+          "4/미술/예술과 문화/작품 감상"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 26295,
+    "word": "다툼질",
+    "pos": "명사",
+    "origin": "",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 4,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "「1」의견이나 이해의 대립으로 서로 따지며 싸우는 짓.",
+        "links": []
+      },
+      {
+        "index": 1,
+        "meaning": "「2」서로 승부나 우열을 가리는 짓.",
+        "links": []
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 26459,
+    "word": "당년",
+    "pos": "명사",
+    "origin": "當年",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 4,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "「1」일이 있는 바로 그해.",
+        "links": []
+      },
+      {
+        "index": 1,
+        "meaning": "「2」지금 지나가고 있는 이해.",
+        "links": []
+      },
+      {
+        "index": 2,
+        "meaning": "「3」그 수에 해당하는 나이나 연대(年代)를 이르는 말.",
+        "links": []
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 26904,
+    "word": "독해",
+    "pos": "명사",
+    "origin": "讀解",
+    "homonym": "3",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 4,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "글을 읽어서 뜻을 이해함.",
+        "links": []
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 26979,
+    "word": "동몽선습",
+    "pos": "명사",
+    "origin": "童蒙先習",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 4,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "조선 중종 때에, 박세무(朴世茂)가 쓴 어린이 학습서. 오륜(五倫)의 요의(要義)를 간결하게 서술하고, 중국과 조선의 역대 세계(世系)와 개략적인 역사를 덧붙였다. ≪천자문≫을 익힌 어린이들이 ≪소학≫을 배우기 전에 공부하는 교과서로 널리 사용하였으며, 덕행의 함양에 많은 도움이 되었다. 1권 1책의 목판본.",
+        "links": []
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 27262,
+    "word": "디테일",
+    "pos": "명사",
+    "origin": "detail",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 5,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "미술품의 전체에 대하여 한 부분을 이르는 말.",
+        "links": [
+          "4/미술/재료와 표현/제작 기법",
+          "4/미술/예술과 문화/작품 감상"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 27515,
+    "word": "마인드맵",
+    "pos": "명사",
+    "origin": "mind map",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 4,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "마음속에 지도를 그리듯이 줄거리를 이해하며 정리하는 방법.",
+        "links": []
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 27831,
+    "word": "먹혀들다",
+    "pos": "동사",
+    "origin": "",
+    "homonym": "1",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 4,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "이해되거나 받아들여지다.",
+        "links": []
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 28215,
+    "word": "무용극",
+    "pos": "명사",
+    "origin": "舞踊劇",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 5,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "극적인 표현 수단으로 춤을 주로 이용하는 연극.",
+        "links": [
+          "4/미술/예술과 문화/작품 감상"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 28526,
+    "word": "민예품",
+    "pos": "명사",
+    "origin": "民藝品",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 5,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "민간에 전해 오는 민속 예술품.",
+        "links": [
+          "4/미술/예술과 문화/작품 감상"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 28619,
+    "word": "바라춤",
+    "pos": "명사",
+    "origin": "哱▽囉춤",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 5,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "마음을 깨끗이 하고, 도를 닦는 장소를 깨끗이 한다는 뜻으로 추는 불교 의식 무용. 양손에 바라를 쥐고 배꼽을 중심으로 하여 머리 위로 들어 올리거나 좌우로 돌리고, 빠른 동작으로 전진, 후퇴, 회전하며 추는 춤으로 천수바라, 명바라, 사다라니바라, 관욕게바라, 막바라, 내림게바라가 있다.",
+        "links": [
+          "4/미술/예술과 문화/작품 감상"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 29267,
+    "word": "별주부전",
+    "pos": "명사",
+    "origin": "鼈主簿傳",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 5,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "「1」조선 후기의 판소리계 소설. 토끼의 간을 먹어야 병이 낫는 용왕을 위하여 육지로 나간 별주부 곧 자라가 토끼를 용궁에 데려오는 데는 성공하지만, 토끼가 간을 빼놓고 다닌다는 말로 잔꾀를 부려 죽음의 위기에서 벗어나 도망친다는 내용이다.",
+        "links": [
+          "4/국어/인물과 이야기/인물과 사건",
+          "4/국어/인물과 이야기/서술과 시점"
+        ]
+      },
+      {
+        "index": 1,
+        "meaning": "「2」→ 수궁가.",
+        "links": []
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 29342,
+    "word": "보아주다",
+    "pos": "동사",
+    "origin": "",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 4,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "「1」남의 입장을 살펴 이해하거나 잘못을 덮어 주다.",
+        "links": []
+      },
+      {
+        "index": 1,
+        "meaning": "「2」일이 잘되도록 도와주거나 힘이 되어 주다.",
+        "links": []
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 31383,
+    "word": "수도",
+    "pos": "명사",
+    "origin": "修道",
+    "homonym": "10",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 4,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "「1」도를 닦음.",
+        "links": []
+      },
+      {
+        "index": 1,
+        "meaning": "「2」삼도(三道)의 둘째 단계. 감정이나 의지로부터 일어나는 온갖 번뇌의 속박을 벗어나려고 되풀이해서 수행하는 단계이다.",
+        "links": []
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 32313,
+    "word": "악단",
+    "pos": "명사",
+    "origin": "樂團",
+    "homonym": "3",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 5,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "「1」음악 연주를 목적으로 조직된 단체.",
+        "links": [
+          "4/음악/소리와 리듬/음악 요소",
+          "4/음악/음악과 표현/기악"
+        ]
+      },
+      {
+        "index": 1,
+        "meaning": "「2」악극을 공연할 목적으로 모인 연극 집단.",
+        "links": [
+          "4/미술/예술과 문화/작품 감상"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 32335,
+    "word": "악학궤범",
+    "pos": "명사",
+    "origin": "樂學軌範",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 4,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "조선 성종 24년(1493)에 성현(成俔) 등이 왕명에 따라 펴낸 음악책. 음악의 원리ㆍ악기 배열ㆍ무용 절차ㆍ악기에 관하여 서술되어 있으며, 궁중 의식에서 연주하던 음악이 그림으로 풀이되어 있고, 백제 가요 <정읍사>와 고려 가요 <동동> 따위가 실려 있다. 9권 3책의 목판본.",
+        "links": []
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 32441,
+    "word": "암전",
+    "pos": "명사",
+    "origin": "暗轉",
+    "homonym": "2",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 5,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "연극에서, 무대를 어둡게 한 상태에서 무대 장치나 장면을 바꾸는 일.",
+        "links": [
+          "4/미술/예술과 문화/작품 감상"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 33162,
+    "word": "염불",
+    "pos": "명사",
+    "origin": "念佛",
+    "homonym": "2",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 5,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "「1」부처의 모습과 공덕을 생각하면서 아미타불을 부르는 일.",
+        "links": []
+      },
+      {
+        "index": 1,
+        "meaning": "「2」불경을 외는 일.",
+        "links": []
+      },
+      {
+        "index": 2,
+        "meaning": "「3」민속 무용 반주곡의 하나.",
+        "links": [
+          "4/미술/예술과 문화/작품 감상"
+        ]
+      },
+      {
+        "index": 3,
+        "meaning": "「4」같은 내용의 말을 자꾸 되풀이함을 비유적으로 이르는 말.",
+        "links": []
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 33228,
+    "word": "영악스럽다",
+    "pos": "형용사",
+    "origin": "靈惡스럽다",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 4,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "이해가 밝으며 약은 데가 있다.",
+        "links": []
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 33298,
+    "word": "예술계",
+    "pos": "명사",
+    "origin": "藝術界",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 5,
+    "classificationReason": "semantic-stage-correction",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "예술 작품을 창작하거나 표현하는 일에 종사하는 사람들의 활동 분야.",
+        "links": [
+          "4/미술/예술과 문화/작품 감상"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 34026,
+    "word": "유네스코",
+    "pos": "명사",
+    "origin": "UNESCO",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 4,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "국제 연합 전문 기관의 하나. 교육, 과학, 문화의 보급과 국제 교류 증진을 통한 국제간의 이해와 세계 평화를 추구한다. 본부는 프랑스 파리에 있다.",
+        "links": []
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 34261,
+    "word": "음악극",
+    "pos": "명사",
+    "origin": "音樂劇",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 5,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "음악을 포함한 연극 형식을 통틀어 이르는 말. 악극(樂劇), 오페라, 오페레타로부터 버라이어티 쇼까지를 포함하는, 음악이 따르는 연극 전반을 이른다.",
+        "links": [
+          "4/미술/예술과 문화/작품 감상"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 34262,
+    "word": "음악당",
+    "pos": "명사",
+    "origin": "音樂堂",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 4,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "음악을 연주하고 청중이 그것을 감상할 수 있도록 특별히 지은 건물. 또는 공연을 하는 장소.",
+        "links": [
+          "4/음악/소리와 리듬/음악 요소"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 34938,
+    "word": "자연공원",
+    "pos": "명사",
+    "origin": "自然公園",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 4,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "인공적인 시설 따위를 될 수 있는 대로 만들지 아니하고 자연 그대로의 풍경을 감상할 수 있도록 꾸민 공원.",
+        "links": [
+          "4/공통/일상과 생활/공공생활"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 35574,
+    "word": "전해",
+    "pos": "명사",
+    "origin": "前해",
+    "homonym": "1",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 4,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "「1」이해의 바로 앞의 해.",
+        "links": []
+      },
+      {
+        "index": 1,
+        "meaning": "「2」어떤 해의 바로 앞의 해.",
+        "links": []
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 35869,
+    "word": "제작품",
+    "pos": "명사",
+    "origin": "製作品",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 5,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "제작된 물건이나 예술 작품.",
+        "links": [
+          "4/미술/예술과 문화/작품 감상"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 35969,
+    "word": "조소",
+    "pos": "명사",
+    "origin": "彫塑",
+    "homonym": "1",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 5,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "재료를 깎고 새기거나 빚어서 입체 형상을 만듦. 또는 그런 미술. 보통 조각과 소조를 아울러 이른다.",
+        "links": [
+          "4/미술/재료와 표현/제작 기법",
+          "4/미술/예술과 문화/작품 감상"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 36974,
+    "word": "참극",
+    "pos": "명사",
+    "origin": "慘劇",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 5,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "「1」슬프고 끔찍한 내용의 연극.",
+        "links": [
+          "4/미술/예술과 문화/작품 감상"
+        ]
+      },
+      {
+        "index": 1,
+        "meaning": "「2」슬프고 끔찍한 사건을 비유적으로 이르는 말.",
+        "links": []
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 37019,
+    "word": "창극",
+    "pos": "명사",
+    "origin": "唱劇",
+    "homonym": "1",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 5,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "전통적인 판소리나 그 형식을 빌려 만든 가극(歌劇). 여러 사람들이 배역을 맡아 창(唱)을 중심으로 극을 전개하는 것으로, 20세기 초 협률사에서 판소리를 무대화하고 판소리에 등장하는 각 인물에 전담 배역을 붙여 노래와 연기를 하게 한 것을 계기로 발달하였다.",
+        "links": [
+          "4/미술/예술과 문화/작품 감상"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 37038,
+    "word": "창작품",
+    "pos": "명사",
+    "origin": "創作品",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 5,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "창작한 예술 작품.",
+        "links": [
+          "4/미술/예술과 문화/작품 감상"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 37188,
+    "word": "천주실의",
+    "pos": "명사",
+    "origin": "天主實義",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 4,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "1603년에 이탈리아의 예수회(Jesus會) 사제인 마테오 리치가 중국에 들어가서 쓴 교리서. 단순한 교리 문답서가 아니라 중국의 학자를 대상으로 하고, 서양 교주와의 문답형으로 가톨릭교 신학을 서술하였다.",
+        "links": []
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 37803,
+    "word": "카운슬러",
+    "pos": "명사",
+    "origin": "counselor",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 4,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "개인의 생활이나 적응 문제 따위에 관하여 개별적으로 지도하고 조언하는 사람. 임상 심리학적 기술을 써서 상황을 분석하여 자기 이해를 돕고 자기 지도력을 높이는 것을 임무로 한다.",
+        "links": []
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 37861,
+    "word": "코란",
+    "pos": "명사",
+    "origin": "Koran",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 4,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "이슬람교의 경전. 교주 마호메트가 천사 가브리엘을 통하여 받은 알라의 계시 내용과 계율 따위를 기록한 것으로, 이슬람교도의 신앙뿐만 아니라 일상생활의 규범을 서술하고 있다. 7세기 중기에 제3대 칼리프 오스만에 의하여 최종적으로 완성된 것으로, 총 30편 114장 6,342구절로 되어 있다.",
+        "links": [
+          "4/사회/문화와 다양성/문화의 특성"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 37881,
+    "word": "콜라주",
+    "pos": "명사",
+    "origin": "collage",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 5,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "근대 미술에서, 화면에 종이ㆍ인쇄물ㆍ사진 따위를 오려 붙이고, 일부에 가필하여 작품을 만드는 일. 광고, 포스터 따위에 많이 쓴다.",
+        "links": [
+          "4/미술/재료와 표현/제작 기법",
+          "4/미술/예술과 문화/작품 감상"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 38172,
+    "word": "토끼전",
+    "pos": "명사",
+    "origin": "토끼傳",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 5,
+    "classificationReason": "semantic-stage-correction",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "조선 후기의 판소리계 소설. 토끼의 간을 먹어야 병이 낫는 용왕을 위하여 육지로 나간 별주부 곧 자라가 토끼를 용궁에 데려오는 데는 성공하지만, 토끼가 간을 빼놓고 다닌다는 말로 잔꾀를 부려 죽음의 위기에서 벗어나 도망친다는 내용이다.",
+        "links": [
+          "4/국어/인물과 이야기/인물과 사건",
+          "4/국어/인물과 이야기/서술과 시점"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 38728,
+    "word": "표류기",
+    "pos": "명사",
+    "origin": "漂流記",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 4,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "표류한 경험이나 감상 따위를 적은 기록.",
+        "links": []
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 38745,
+    "word": "표제어",
+    "pos": "명사",
+    "origin": "標題語",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 4,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "「1」표제가 되는 말.",
+        "links": []
+      },
+      {
+        "index": 1,
+        "meaning": "「2」사전 따위의 표제 항목에 넣어 알기 쉽게 풀이해 놓은 말.",
+        "links": [
+          "4/국어/우리말의 구조/어휘와 의미"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 38950,
+    "word": "하모니",
+    "pos": "명사",
+    "origin": "harmony",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 5,
+    "classificationReason": "semantic-stage-correction",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "「1」미적 대상의 부분들이 성질이나 수량성에서 서로 모순이 없는 통일 관계를 맺어 쾌감을 낳는 것.",
+        "links": [
+          "4/미술/예술과 문화/작품 감상"
+        ]
+      },
+      {
+        "index": 1,
+        "meaning": "「2」일정한 법칙에 따른 화음의 연결.",
+        "links": [
+          "4/음악/소리와 리듬/음악 요소"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 39964,
+    "word": "희극",
+    "pos": "명사",
+    "origin": "喜劇",
+    "homonym": "1",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 5,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "「1」웃음을 주조로 하여 인간과 사회의 문제점을 경쾌하고 흥미 있게 다룬 연극이나 극 형식. 인간 생활의 모순이나 사회의 불합리성을 골계적, 해학적, 풍자적으로 표현한다.",
+        "links": [
+          "4/미술/예술과 문화/작품 감상"
+        ]
+      },
+      {
+        "index": 1,
+        "meaning": "「2」남의 웃음거리가 될 만한 일이나 사건.",
+        "links": []
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 4341,
+    "word": "취미",
+    "pos": "명사",
+    "origin": "趣味",
+    "homonym": "4",
+    "officialGrade": 1,
+    "provisionalStage": 1,
+    "alternateStage": 1,
+    "classificationReason": "official-base",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "「1」전문적으로 하는 것이 아니라 즐기기 위하여 하는 일.",
+        "links": []
+      },
+      {
+        "index": 1,
+        "meaning": "「2」아름다운 대상을 감상하고 이해하는 힘.",
+        "links": []
+      },
+      {
+        "index": 2,
+        "meaning": "「3」감흥을 느끼어 마음이 당기는 멋.",
+        "links": []
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 17661,
+    "word": "설명문",
+    "pos": "명사",
+    "origin": "說明文",
+    "homonym": "0",
+    "officialGrade": 4,
+    "provisionalStage": 3,
+    "alternateStage": 3,
+    "classificationReason": "official-base",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "읽는 이들이 어떠한 사항에 대해 이해할 수 있도록 객관적이고 논리적으로 서술한 글. 문학 작품 이외의 실용적인 문장을 이른다.",
+        "links": [
+          "3/국어/인물과 이야기/이야기의 구성"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 18618,
+    "word": "압축적",
+    "pos": "명사/관형사",
+    "origin": "壓縮的",
+    "homonym": "0",
+    "officialGrade": 4,
+    "provisionalStage": 3,
+    "alternateStage": 3,
+    "classificationReason": "official-base",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "[Ⅰ]내용이나 절차 따위를 요약하거나 생략하여 줄인 것. ¶이 소설의 전반부는 주인공의 생애를 {압축적으로} 묘사했다./보고서의 내용이 너무 {압축적이어서} 잘 이해가 되지 않는다.",
+        "links": []
+      },
+      {
+        "index": 1,
+        "meaning": "[Ⅱ]내용이나 절차 따위를 요약하거나 생략하여 줄어들거나 짧아지게 하는.",
+        "links": []
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 13837,
+    "word": "관찰자",
+    "pos": "명사",
+    "origin": "觀察者",
+    "homonym": "0",
+    "officialGrade": 4,
+    "provisionalStage": 4,
+    "alternateStage": 4,
+    "classificationReason": "curated-topic",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "관찰하는 사람.",
+        "links": [
+          "4/국어/인물과 이야기/서술과 시점"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 18243,
+    "word": "시점",
+    "pos": "명사",
+    "origin": "時點",
+    "homonym": "2",
+    "officialGrade": 4,
+    "provisionalStage": 4,
+    "alternateStage": 4,
+    "classificationReason": "curated-topic",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "시간의 흐름 가운데 어느 한 순간.",
+        "links": [
+          "4/국어/인물과 이야기/서술과 시점"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 25499,
+    "word": "꼭두각시놀음",
+    "pos": "명사",
+    "origin": "",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 4,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "「1」우리나라의 민속 인형극. 홍동지, 박첨지 따위의 여러 가지 인형을 무대 위에 번갈아 내세우며 무대 뒤에서 조종하고 그 인형의 동작에 맞추어 조종자가 말을 한다.",
+        "links": [
+          "4/미술/예술과 문화/작품 감상"
+        ]
+      },
+      {
+        "index": 1,
+        "meaning": "「2」앞잡이를 내세우고 뒤에서 조종하는 일을 비유적으로 이르는 말.",
+        "links": [
+          "4/공통/생활 속 표현/위치와 방향"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 26320,
+    "word": "단막극",
+    "pos": "명사",
+    "origin": "短幕劇",
+    "homonym": "2",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 4,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "나누어진 단락이 적고 짧은 연극.",
+        "links": [
+          "4/미술/예술과 문화/작품 감상"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 27535,
+    "word": "막간",
+    "pos": "명사",
+    "origin": "幕間",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 4,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "「1」어떤 일의 한 단락이 끝나고 다음 단락이 시작될 동안.",
+        "links": []
+      },
+      {
+        "index": 1,
+        "meaning": "「2」연극에서, 한 막이 끝났을 때부터 다음 막이 시작될 때까지의 시간.",
+        "links": [
+          "4/미술/예술과 문화/작품 감상"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 28214,
+    "word": "무용곡",
+    "pos": "명사",
+    "origin": "舞踊曲",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 4,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "무용을 위하여 연주하는 악곡.",
+        "links": [
+          "4/미술/예술과 문화/작품 감상"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 28841,
+    "word": "밤무대",
+    "pos": "명사",
+    "origin": "밤舞臺",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 4,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "밤업소에서 연예인이 공연하는 무대.",
+        "links": [
+          "4/미술/예술과 문화/작품 감상"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 28964,
+    "word": "배따라기",
+    "pos": "명사",
+    "origin": "",
+    "homonym": "2",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 4,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "「1」서경(西京) 악부(樂府) 열두 가지 춤의 하나. 중국으로 가는 사신들이 배를 타고 떠나는 광경을 묘사한 것으로, 무대에 채선(彩船)을 갖추어 두고 기생과 동기(童妓)들이 나와 춤을 추고 노래하면서 그 채선을 타고 떠나는 흉내를 낸다.",
+        "links": [
+          "4/미술/예술과 문화/작품 감상"
+        ]
+      },
+      {
+        "index": 1,
+        "meaning": "「2」서도 민요(西道民謠)의 하나. 배따라기 춤을 출 때 나중에 부르는 것으로, 어부들의 신세타령을 노래한다.",
+        "links": [
+          "4/음악/소리와 리듬/음악 요소"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 29448,
+    "word": "볼레로",
+    "pos": "명사",
+    "origin": "bolero",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 4,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "「1」에스파냐풍으로 길이가 허리선보다 짧게 만들어진 윗옷.",
+        "links": [
+          "4/공통/생활 속 표현/모습과 성질"
+        ]
+      },
+      {
+        "index": 1,
+        "meaning": "「2」4분의3 박자로 된 에스파냐의 민속 무용. 또는 그 춤곡. 18세기에 생겼으며, 흔히 캐스터네츠로 리듬을 반주한다.",
+        "links": [
+          "4/미술/예술과 문화/작품 감상"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 30169,
+    "word": "사극",
+    "pos": "명사",
+    "origin": "史劇",
+    "homonym": "1",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 4,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "역사에 있었던 사실을 바탕으로 하여 만든 연극이나 희곡.",
+        "links": [
+          "4/미술/예술과 문화/작품 감상"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 31859,
+    "word": "시트콤",
+    "pos": "명사",
+    "origin": "sitcom",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 4,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "무대와 등장인물은 같지만 매회 이야기가 다른 방송 코미디.",
+        "links": [
+          "4/미술/예술과 문화/작품 감상"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 32210,
+    "word": "아동극",
+    "pos": "명사",
+    "origin": "兒童劇",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 4,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "「1」어린이들의 교육과 오락을 위하여 만든 연극.",
+        "links": [
+          "4/미술/예술과 문화/작품 감상"
+        ]
+      },
+      {
+        "index": 1,
+        "meaning": "「2」어린이들이 하는 연극.",
+        "links": [
+          "4/미술/예술과 문화/작품 감상"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 32565,
+    "word": "야외극",
+    "pos": "명사",
+    "origin": "野外劇",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 4,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "야외에 간이 무대를 가설하고 공연하는 연극. 그리스극은 모두 야외극이었으며, 중세의 종교극도 대부분 광장이나 길거리에서 공연하였다.",
+        "links": [
+          "4/미술/예술과 문화/작품 감상"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 32976,
+    "word": "역사극",
+    "pos": "명사",
+    "origin": "歷史劇",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 4,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "역사에 있었던 사실을 바탕으로 하여 만든 연극이나 희곡.",
+        "links": [
+          "4/미술/예술과 문화/작품 감상"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 35155,
+    "word": "장막극",
+    "pos": "명사",
+    "origin": "長幕劇",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 4,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "나누어진 단락이 많고 긴 연극.",
+        "links": [
+          "4/미술/예술과 문화/작품 감상"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 35473,
+    "word": "전막",
+    "pos": "명사",
+    "origin": "全幕",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 4,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "한 연극을 이루고 있는 모든 막.",
+        "links": [
+          "4/미술/예술과 문화/작품 감상"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 35985,
+    "word": "조역",
+    "pos": "명사",
+    "origin": "助役",
+    "homonym": "2",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 4,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "「1」일을 거들어 줌. 또는 그런 일.",
+        "links": []
+      },
+      {
+        "index": 1,
+        "meaning": "「2」일을 거들어 주는 역할. 또는 그런 역할을 하는 사람.",
+        "links": []
+      },
+      {
+        "index": 2,
+        "meaning": "「3」철도청에서, 역장을 보좌하고 역장이 없을 때는 그 직무를 대행하는 직위. 또는 그 직위에 있는 사람.",
+        "links": []
+      },
+      {
+        "index": 3,
+        "meaning": "「4」연극이나 영화에서, 조연하는 배역. 또는 그 배우.",
+        "links": [
+          "4/미술/예술과 문화/작품 감상"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 37427,
+    "word": "촌극",
+    "pos": "명사",
+    "origin": "寸劇",
+    "homonym": "2",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 4,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "「1」아주 짧은 단편적인 연극.",
+        "links": [
+          "4/미술/예술과 문화/작품 감상"
+        ]
+      },
+      {
+        "index": 1,
+        "meaning": "「2」사람들의 이목을 끄는 우발적이고 우스꽝스러운 일을 비유적으로 이르는 말.",
+        "links": []
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 38133,
+    "word": "탱고",
+    "pos": "명사",
+    "origin": "tango",
+    "homonym": "2",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 4,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "「1」서양 춤의 하나. 남녀 한 쌍이 짝이 되어 탱고곡에 맞추어 추는데, 매우 육감적이고도 낭만적이다. 에스파냐 탱고, 아르헨티나 탱고, 프렌치 탱고가 있으나 프렌치 탱고만 사교춤으로 일반화되고 나머지는 무대 전용이다.",
+        "links": [
+          "4/미술/예술과 문화/작품 감상"
+        ]
+      },
+      {
+        "index": 1,
+        "meaning": "「2」4분의2 박자 또는 8분의4 박자의 경쾌한 춤곡. 20세기 초 아르헨티나로부터 유럽을 거쳐 전 세계로 퍼졌다.",
+        "links": []
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 38468,
+    "word": "팔등신",
+    "pos": "명사",
+    "origin": "八等身",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 4,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "「1」키가 얼굴 길이의 여덟 배가 되는 몸. 또는 그런 사람. 균형이 잡힌 아름다운 몸의 표준으로 삼는다.",
+        "links": []
+      },
+      {
+        "index": 1,
+        "meaning": "「2」미술 해부학에서, 신장을 얼굴의 길이로 나눈 몫인 두신지수(頭身指數)가 8이 되는 몸. 또는 그런 사람.",
+        "links": [
+          "4/미술/재료와 표현/제작 기법",
+          "4/미술/예술과 문화/작품 감상"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 38523,
+    "word": "팬터마임",
+    "pos": "명사",
+    "origin": "pantomime",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 4,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "대사 없이 표정과 몸짓만으로 내용을 전달하는 연극.",
+        "links": [
+          "4/미술/예술과 문화/작품 감상"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 38854,
+    "word": "피날레",
+    "pos": "명사",
+    "origin": "finale",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 4,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "「1」연극의 마지막 막.",
+        "links": [
+          "4/미술/예술과 문화/작품 감상"
+        ]
+      },
+      {
+        "index": 1,
+        "meaning": "「2」한 악곡의 마지막에 붙는 악장.",
+        "links": [
+          "4/음악/소리와 리듬/음악 요소"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 39022,
+    "word": "학춤",
+    "pos": "명사",
+    "origin": "鶴춤",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 4,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "「1」조선 시대에, 궁중의 정재(呈才) 때나 구나의 뒤에 향악에 맞추어 추던 궁중 무용. 주악과 더불어 여기(女妓)가 창사(唱詞)하면 청학과 백학의 탈을 쓴 무동(舞童)이 지당판 앞에 뛰어나와서 북향하고 동서로 나누어 서서 춤을 춘다. 곧이어 연통(蓮筒) 속에서 동기(童妓)가 뛰어나와 연화대 춤이 계속된다.",
+        "links": [
+          "4/미술/예술과 문화/작품 감상"
+        ]
+      },
+      {
+        "index": 1,
+        "meaning": "「2」조선 시대에, 죄수의 옷을 벗기고 양팔을 등 뒤로 젖혀 묶은 뒤 공중에 매달아 놓고 몽둥이 따위로 때리던 형벌. 허공에 매달려 형벌을 받는 모습이 학이 춤추는 모습과 비슷하여 붙은 이름이다.",
+        "links": [
+          "4/역사/한국의 역사/조선"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 39522,
+    "word": "호수",
+    "pos": "명사",
+    "origin": "號數",
+    "homonym": "9",
+    "officialGrade": 5,
+    "provisionalStage": 4,
+    "alternateStage": 4,
+    "classificationReason": "middle-default-review",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "「1」차례로 매겨진 번호의 수효.",
+        "links": []
+      },
+      {
+        "index": 1,
+        "meaning": "「2」그림 작품의 크기를 나타낼 때 쓰는 번호.",
+        "links": [
+          "4/미술/재료와 표현/제작 기법",
+          "4/미술/예술과 문화/작품 감상"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 9315,
+    "word": "묘사하다",
+    "pos": "동사",
+    "origin": "描寫하다",
+    "homonym": "0",
+    "officialGrade": 3,
+    "provisionalStage": 2,
+    "alternateStage": 2,
+    "classificationReason": "official-base",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "어떤 대상이나 사물, 현상 따위를 언어로 서술하거나 그림을 그려서 표현하다.",
+        "links": [
+          "2/미술/색과 형태/표현과 감상"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 16173,
+    "word": "미술사",
+    "pos": "명사",
+    "origin": "美術史",
+    "homonym": "0",
+    "officialGrade": 4,
+    "provisionalStage": 3,
+    "alternateStage": 3,
+    "classificationReason": "official-base",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "미술의 변천ㆍ발달 과정을 서술한 역사. 또는 그것을 연구하는 학문.",
+        "links": [
+          "3/미술/조형과 표현/작품 감상"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 22542,
+    "word": "해프닝",
+    "pos": "명사",
+    "origin": "happening",
+    "homonym": "0",
+    "officialGrade": 4,
+    "provisionalStage": 3,
+    "alternateStage": 3,
+    "classificationReason": "official-base",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "「1」우연히 일어난 일. 또는 우발적인 사건.",
+        "links": []
+      },
+      {
+        "index": 1,
+        "meaning": "「2」미술, 음악, 연극 따위에서 예술의 창작자와 감상자 사이에 우발적이고 유희적인 행위를 연출하여 감상자를 예술 활동 속으로 끌어들이려는 표현 방식.",
+        "links": [
+          "3/미술/조형과 표현/작품 감상"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 23662,
+    "word": "건조체",
+    "pos": "명사",
+    "origin": "乾燥體",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 5,
+    "alternateStage": 5,
+    "classificationReason": "advanced-anchor",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "문장 서술에서, 비유나 수사가 없거나 적은 문체. 내용을 충실하게 전달하는 데 효과적이며, 기사문ㆍ설명문 따위에 많다.",
+        "links": [
+          "5/문학/시와 정서/비유와 상징",
+          "5/문학/서사와 인간/서술과 시점"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 25319,
+    "word": "기술",
+    "pos": "명사",
+    "origin": "記述",
+    "homonym": "3",
+    "officialGrade": 5,
+    "provisionalStage": 5,
+    "alternateStage": 4,
+    "classificationReason": "semantic-argument-reading",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "대상이나 과정의 내용과 특징을 있는 그대로 열거하거나 기록하여 서술함. 또는 그런 기록.",
+        "links": []
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 25322,
+    "word": "기술하다",
+    "pos": "동사",
+    "origin": "記述하다",
+    "homonym": "1",
+    "officialGrade": 5,
+    "provisionalStage": 5,
+    "alternateStage": 4,
+    "classificationReason": "semantic-argument-reading",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "대상이나 과정의 내용과 특징을 있는 그대로 열거하거나 기록하여 서술하다.",
+        "links": []
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 25578,
+    "word": "끝점",
+    "pos": "명사",
+    "origin": "끝點",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 3,
+    "alternateStage": 5,
+    "classificationReason": "semantic-stage-correction",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "문장 부호의 하나. ‘.’의 이름이다. 서술ㆍ명령ㆍ청유 따위를 나타내는 문장의 끝에 쓰거나, 아라비아 숫자로 특정한 의미가 있는 날을 표시할 때, 장, 절, 항 등을 표시하는 문자나 숫자 다음에 쓴다.",
+        "links": [
+          "3/국어/우리말의 구조/낱말의 의미",
+          "3/국어/우리말의 구조/문장 성분"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 26682,
+    "word": "대화체",
+    "pos": "명사",
+    "origin": "對話體",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 5,
+    "alternateStage": 5,
+    "classificationReason": "advanced-anchor",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "대화하는 형식으로 서술하는 문체.",
+        "links": [
+          "5/문학/서사와 인간/서술과 시점",
+          "5/문학/문학과 미학/문학 비평"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 29881,
+    "word": "붕당",
+    "pos": "명사",
+    "origin": "朋黨",
+    "homonym": "0",
+    "officialGrade": 5,
+    "provisionalStage": 5,
+    "alternateStage": 4,
+    "classificationReason": "semantic-subject-academic",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "「1」중국의 후한ㆍ당나라ㆍ송나라 때에 발생한 정치적 당파.",
+        "links": []
+      },
+      {
+        "index": 1,
+        "meaning": "「2」조선 시대에, 이념과 이해에 따라 이루어진 사림의 집단을 이르던 말.",
+        "links": [
+          "4/역사/한국의 역사/조선"
+        ]
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  },
+  {
+    "id": 31480,
+    "word": "수용",
+    "pos": "명사",
+    "origin": "受容",
+    "homonym": "6",
+    "officialGrade": 5,
+    "provisionalStage": 5,
+    "alternateStage": 4,
+    "classificationReason": "semantic-argument-reading",
+    "senses": [
+      {
+        "index": 0,
+        "meaning": "「1」어떠한 것을 받아들임.",
+        "links": []
+      },
+      {
+        "index": 1,
+        "meaning": "「2」감상(鑑賞)의 기초를 이루는 작용으로, 예술 작품 따위를 감성으로 받아들여 즐김.",
+        "links": []
+      }
+    ],
+    "priorStage4Draft": [],
+    "teacher": []
+  }
+]

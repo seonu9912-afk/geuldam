@@ -1,0 +1,18 @@
+{
+  "sourceCommit": "7e3bda30a7396a0600e215f5703446efdaf1939d",
+  "alternateCommit": "ffa284c0f0fca1d124b576bbc317d7b1a3487f74",
+  "legacyDraftCommit": "a9dfe4d516ce3db2230a17c3768408a0c8fa6f69",
+  "alternateStageDifferences": 4045,
+  "hashes": {
+    "public/curriculum/grade-1.json": "346fa2972a32bff3563c4ea21dac6fb000959defb2ba77a6de6454e5ac42444d",
+    "public/curriculum/grade-2.json": "77f27658d9740c519c71d0d49b506657f9fa79eac022aad96ddea59ff00ab518",
+    "public/curriculum/grade-3.json": "6157f262751ffd283482144cd85a81597a6df8eb3bb90ee2677550d82ed4e53b",
+    "public/curriculum/grade-4.json": "7abf1ebf6a92df2a289beb3460a1a8921386063bc8b76536ba21df6a2e251adf",
+    "public/curriculum/grade-5.json": "3a69e1fbafd511986885df544b758f0c999f71af5d3fa655e4ae83f13827d0ca",
+    "public/grades/grade-1.json": "a0106c6e8459049a67a0920b3a2437baca86f91a739a1104f8b41bff5ca75610",
+    "public/grades/grade-2.json": "f9ce0bacd119e6315b1cad4fd536970820f8ccf24fd9a6549c0fd389e6ee43cf",
+    "public/grades/grade-3.json": "38fa30890647d097b761dbe7f7f7e3036ac707dae06f996c00c4d84d05068503",
+    "public/grades/grade-4.json": "533cfdd19664479fbd2095587b56b57d15745de27421174a64572f20e5dde278",
+    "public/grades/grade-5.json": "88fdf9d140ecd7d8961b7b3446acb2c7cb05b3f538c070adfe8f7649c8ea533d"
+  }
+}

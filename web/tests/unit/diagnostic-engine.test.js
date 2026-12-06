@@ -1,0 +1,10 @@
+import {describe,it,expect} from 'vitest';
+import {startStage,validateBank,newSession,pickItem,recordAnswer,placement,shouldFinish} from '../../src/learning/diagnostic-engine.js';
+const bank={schemaVersion:1,mode:'release',version:'test',items:Array.from({length:200},(_,i)=>({id:'q'+i,wordId:'w'+i,stage:Math.floor(i/40)+1,area:'a'+i%4,type:'t'+i%3,prompt:'문항 '+i,options:['가','나','다','라'],answer:0}))};
+describe('student placement',()=>{
+ it('starts by grade and rejects adult or missing grades',()=>{expect([1,2,3,4,5,6].map(g=>startStage('elementary',g))).toEqual([1,1,2,2,3,3]);expect(startStage('middle',3)).toBe(3);expect(startStage('high',1)).toBe(4);expect(startStage('adult',1)).toBeNull();expect(startStage('middle',4)).toBeNull();expect(startStage('high',null)).toBeNull();});
+ it('requires a published bank with enough unique words',()=>{expect(validateBank(bank)).toBe(bank);expect(()=>validateBank({...bank,mode:'draft'})).toThrow();expect(()=>validateBank({...bank,items:bank.items.slice(1)})).toThrow();expect(()=>validateBank({...bank,items:[...bank.items,bank.items[0]]})).toThrow();});
+ it('moves up on three correct and down on two wrong',()=>{const s=newSession('middle',1);for(let i=0;i<3;i++)recordAnswer(s,pickItem(bank,s,()=>0),0);expect(s.stage).toBe(4);for(let i=0;i<2;i++)recordAnswer(s,pickItem(bank,s,()=>0),4);expect(s.stage).toBe(3);expect(s.history.at(-1).unknown).toBe(true);});
+ it('avoids repeated items and stays within the 25–40 item limits',()=>{for(const correct of [true,false]){const s=newSession('middle',2);while(!shouldFinish(s)){const q=pickItem(bank,s,()=>0);expect(q).not.toBeNull();recordAnswer(s,q,correct?0:4);expect(s.history.length).toBeLessThanOrEqual(40);}expect(s.history.length).toBeGreaterThanOrEqual(25);expect(new Set(s.history.map(x=>x.id)).size).toBe(s.history.length);expect(placement(s).stage).toBe(correct?5:1);}});
+ it('ends at forty even if no clear boundary is found',()=>{const s=newSession('middle',2);for(let i=0;i<40;i++){expect(i<25?shouldFinish(s):false).toBe(false);recordAnswer(s,pickItem(bank,s,()=>0),i%2===0?0:4);}expect(shouldFinish(s)).toBe(true);});
+});

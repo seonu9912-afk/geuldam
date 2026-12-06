@@ -1,0 +1,15 @@
+{
+  "title": "국어 기초 어휘 선정 및 어휘 등급화 목록 전체",
+  "publisher": "국립국어원",
+  "year": 2023,
+  "license": "공공누리 제1유형",
+  "source_url": "https://www.korean.go.kr/front/reportData/reportDataView.do?report_seq=1160",
+  "source_sha256": "6eec715bca39d1006702da020f5c61a7a1f3db81fdb6101619f68d0b0ff70b53",
+  "counts": {
+    "1": 5000,
+    "2": 2500,
+    "3": 5500,
+    "4": 10000,
+    "5": 17000
+  }
+}

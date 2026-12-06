@@ -1,0 +1,1915 @@
+{
+  "id": "foundation-001",
+  "owner": "codex-initial",
+  "state": "verified",
+  "sourceIds": [
+    332,
+    377,
+    546,
+    886,
+    1035,
+    1045,
+    1679,
+    1836,
+    1840,
+    2186,
+    2266,
+    2301,
+    2456,
+    2541,
+    2668,
+    2724,
+    3293,
+    3643,
+    4033,
+    4035,
+    4201,
+    4211,
+    4449,
+    5277,
+    5359,
+    5673,
+    6070,
+    6578,
+    6837,
+    6871,
+    6884,
+    6886,
+    7517,
+    8191,
+    8537,
+    8940,
+    9525,
+    9530,
+    10408,
+    10859,
+    10993,
+    11483,
+    12178,
+    12401,
+    12800,
+    13238,
+    13439,
+    13831,
+    14470,
+    14733,
+    14896,
+    15330,
+    16095,
+    16298,
+    16851,
+    17158,
+    18320,
+    19683,
+    19800,
+    19865,
+    20171,
+    20695,
+    20732,
+    20875,
+    21297,
+    21758,
+    22733,
+    23217,
+    23323,
+    23486,
+    23598,
+    23878,
+    24533,
+    24822,
+    24867,
+    25214,
+    25392,
+    26142,
+    26424,
+    26864,
+    27063,
+    27561,
+    27713,
+    27910,
+    28962,
+    28963,
+    29345,
+    29353,
+    29359,
+    29377,
+    29378,
+    29414,
+    29522,
+    29551,
+    29614,
+    29871,
+    30187,
+    30264,
+    30517,
+    31087,
+    31211,
+    31464,
+    31496,
+    32537,
+    32687,
+    32729,
+    32754,
+    32758,
+    33098,
+    33291,
+    33694,
+    34190,
+    34269,
+    34336,
+    34518,
+    34634,
+    34912,
+    34965,
+    35283,
+    35333,
+    35653,
+    35655,
+    35656,
+    35960,
+    35968,
+    36243,
+    36369,
+    36529,
+    36626,
+    36982,
+    37054,
+    37055,
+    37060,
+    37354,
+    37545,
+    37604,
+    38400,
+    38404,
+    38532,
+    38591,
+    38781,
+    38856,
+    39126,
+    39476,
+    39551
+  ],
+  "reviews": [
+    {
+      "sourceId": 546,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T02",
+      "reason": "바라던 일이 이루어졌을 때의 느낌을 말하는 기본말이다."
+    },
+    {
+      "sourceId": 4033,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T02",
+      "reason": "놀이하는 동안의 즐거움을 결과를 얻은 기쁨과 견주어 말한다."
+    },
+    {
+      "sourceId": 2724,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T02",
+      "reason": "흥미가 생겨 활동에 적극적으로 나서는 느낌을 표현한다."
+    },
+    {
+      "sourceId": 2456,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T02",
+      "reason": "소풍을 기다릴 때처럼 일이 일어나기 전의 기대를 나타낸다."
+    },
+    {
+      "sourceId": 1836,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T02",
+      "reason": "그리던 친구를 다시 만난 장면에서 생기는 기쁨을 표현한다."
+    },
+    {
+      "sourceId": 2266,
+      "senseIndex": 1,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T02",
+      "reason": "해낸 일을 돌아보며 마음이 차오르는 느낌을 가리킨다."
+    },
+    {
+      "sourceId": 2668,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T02",
+      "reason": "소중한 것을 잃었을 때처럼 마음 아픈 경험을 말로 옮긴다."
+    },
+    {
+      "sourceId": 2541,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T02",
+      "reason": "뜻대로 되지 않아 마음이 불편한 상황을 구체화한다."
+    },
+    {
+      "sourceId": 3293,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T02",
+      "reason": "함께하고 싶은 사람이 곁에 없을 때의 느낌을 표현한다."
+    },
+    {
+      "sourceId": 1679,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T02",
+      "reason": "겁이 난 자신의 느낌을 대상의 사나운 성질과 구별한다."
+    },
+    {
+      "sourceId": 886,
+      "senseIndex": 0,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T02",
+      "reason": "갑작스러운 소식에 몸과 마음이 반응한 일을 설명한다."
+    },
+    {
+      "sourceId": 1045,
+      "senseIndex": 1,
+      "stage": 1,
+      "decision": "선정",
+      "topic": "S1-T02",
+      "reason": "일이 풀리지 않아 애가 타는 마음을 호흡 감각과 구별한다."
+    },
+    {
+      "sourceId": 5277,
+      "senseIndex": 0,
+      "stage": 2,
+      "decision": "선정",
+      "topic": "S2-T06",
+      "reason": "비교하기 전에 어떤 성질을 살필지 정하는 말이다."
+    },
+    {
+      "sourceId": 13439,
+      "senseIndex": 0,
+      "stage": 2,
+      "decision": "선정",
+      "topic": "S2-T06",
+      "reason": "두 물건의 양이나 성질을 대어 살피는 행동을 낱말로 표현한다."
+    },
+    {
+      "sourceId": 1035,
+      "senseIndex": 0,
+      "stage": 2,
+      "decision": "선정",
+      "topic": "S2-T06",
+      "reason": "닮은 대상을 관찰하고 무엇이 비슷한지 설명하는 출발점이다."
+    },
+    {
+      "sourceId": 2186,
+      "senseIndex": 0,
+      "stage": 2,
+      "decision": "선정",
+      "topic": "S2-T06",
+      "reason": "일부만 같아도 비슷하다고 표현할 수 있음을 사례로 구별한다."
+    },
+    {
+      "sourceId": 332,
+      "senseIndex": 0,
+      "stage": 2,
+      "decision": "선정",
+      "topic": "S2-T06",
+      "reason": "여러 대상에 함께 적용되는 특징을 찾아 설명한다."
+    },
+    {
+      "sourceId": 4201,
+      "senseIndex": 0,
+      "stage": 2,
+      "decision": "선정",
+      "topic": "S2-T06",
+      "reason": "함께 관찰한 결과에서 서로 다른 부분을 지칭한다."
+    },
+    {
+      "sourceId": 7517,
+      "senseIndex": 0,
+      "stage": 2,
+      "decision": "선정",
+      "topic": "S2-T06",
+      "reason": "여러 사례 중 주어진 조건에 맞는 것만 골라내는 행동을 설명한다."
+    },
+    {
+      "sourceId": 377,
+      "senseIndex": 0,
+      "stage": 2,
+      "decision": "선정",
+      "topic": "S2-T06",
+      "reason": "모양이 비슷한 대상도 성질을 살펴 가를 수 있음을 표현한다."
+    },
+    {
+      "sourceId": 6886,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "선정",
+      "topic": "S3-T08",
+      "reason": "글에서 필자가 독자에게 받아들이도록 내세우는 바를 찾아낸다."
+    },
+    {
+      "sourceId": 13831,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "선정",
+      "topic": "S3-T08",
+      "reason": "같은 일을 달리 볼 수 있는 까닭을 생각의 방향으로 설명한다."
+    },
+    {
+      "sourceId": 6837,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "선정",
+      "topic": "S3-T08",
+      "reason": "어떤 일을 하자는 의견을 사실을 알리는 진술과 구별한다."
+    },
+    {
+      "sourceId": 5359,
+      "senseIndex": 3,
+      "stage": 3,
+      "decision": "선정",
+      "topic": "S3-T08",
+      "reason": "대표를 앞세운다는 뜻에서 벗어나 글쓴이가 주장하는 바를 설명한다."
+    },
+    {
+      "sourceId": 4211,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "선정",
+      "topic": "S3-T08",
+      "reason": "제시된 의견을 수긍하는 태도를 단순히 일을 돕는 행동과 구별한다."
+    },
+    {
+      "sourceId": 1840,
+      "senseIndex": 1,
+      "stage": 3,
+      "decision": "선정",
+      "topic": "S3-T08",
+      "reason": "두 대상의 위치가 아닌 의견 사이의 반대 관계를 파악한다."
+    },
+    {
+      "sourceId": 9525,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "선정",
+      "topic": "S3-T08",
+      "reason": "토의에서 실제로 한 말과 발언자의 의견을 연결한다."
+    },
+    {
+      "sourceId": 8537,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "선정",
+      "topic": "S3-T08",
+      "reason": "하나의 쟁점을 놓고 여러 주장이 맞서는 상황을 설명한다."
+    },
+    {
+      "sourceId": 16298,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "선정",
+      "topic": "S3-T08",
+      "reason": "반대 의견에 답하는 글에서 처음 주장과 반론을 구별한다."
+    },
+    {
+      "sourceId": 14733,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "선정",
+      "topic": "S3-T08",
+      "reason": "생각을 체계적으로 밝히는 글의 목적과 구성을 함께 이해한다."
+    },
+    {
+      "sourceId": 8191,
+      "senseIndex": 1,
+      "stage": 3,
+      "decision": "선정",
+      "topic": "S3-T08",
+      "reason": "주장을 세울 때 바탕이 된 사실이나 까닭을 찾는다."
+    },
+    {
+      "sourceId": 2301,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "선정",
+      "topic": "S3-T08",
+      "reason": "글에서 확인할 수 있는 사실과 필자의 평가를 가른다."
+    },
+    {
+      "sourceId": 17158,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "선정",
+      "topic": "S3-T08",
+      "reason": "실제로 있었던 일을 주장의 예로 쓸 수 있는지 판단한다."
+    },
+    {
+      "sourceId": 10993,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "선정",
+      "topic": "S3-T08",
+      "reason": "사례 자체와 예를 들어 설명하는 행위를 구별한다."
+    },
+    {
+      "sourceId": 3643,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "선정",
+      "topic": "S3-T08",
+      "reason": "조사한 내용이 주장을 뒷받침하는 자료로 쓰이는 과정을 이해한다."
+    },
+    {
+      "sourceId": 12178,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "선정",
+      "topic": "S3-T08",
+      "reason": "인용한 수치와 말이 어디서 나왔는지 확인하는 데 쓰인다."
+    },
+    {
+      "sourceId": 19865,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "선정",
+      "topic": "S3-T08",
+      "reason": "다른 글에서 근거를 가져오는 행위와 자기 의견 진술을 구분한다."
+    },
+    {
+      "sourceId": 4035,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "선정",
+      "topic": "S3-T08",
+      "reason": "주장에 맞는 자료 중에서도 사실을 입증하는 것에 초점을 둔다."
+    },
+    {
+      "sourceId": 8940,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "선정",
+      "topic": "S3-T08",
+      "reason": "자료가 의견을 지지하는 관계를 서술하는 데 활용한다."
+    },
+    {
+      "sourceId": 21758,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "선정",
+      "topic": "S3-T08",
+      "reason": "제시된 근거를 받아들일 만한지 판단하고 이유를 설명한다."
+    },
+    {
+      "sourceId": 6578,
+      "senseIndex": 1,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T20",
+      "reason": "사람마다 실제로 낸 소리와 뜻을 가르는 추상적 단위를 대비한다."
+    },
+    {
+      "sourceId": 34269,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T20",
+      "reason": "최소대립쌍에서 뜻의 차이를 만드는 단위를 설명한다."
+    },
+    {
+      "sourceId": 19683,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T20",
+      "reason": "뜻을 구별하는 단위와 한 덩어리로 발음하는 단위를 구별한다."
+    },
+    {
+      "sourceId": 5673,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T20",
+      "reason": "글자의 모양을 넘어 발음할 때 공기의 흐름으로 모음을 구별한다."
+    },
+    {
+      "sourceId": 11483,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T20",
+      "reason": "발음 기관에서 기류의 장애가 일어나는지를 기준으로 자음을 설명한다."
+    },
+    {
+      "sourceId": 15330,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T20",
+      "reason": "자음의 긴장 정도로 달라지는 발음의 대립을 익힌다."
+    },
+    {
+      "sourceId": 23598,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T20",
+      "reason": "공기가 거세게 방출되는 소리를 된소리와 구별한다."
+    },
+    {
+      "sourceId": 33291,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T20",
+      "reason": "같은 조음 위치의 자음을 발음 세기에 따라 비교할 기준을 마련한다."
+    },
+    {
+      "sourceId": 20171,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T20",
+      "reason": "낱말에서 소리 길이가 차이를 만들 수 있음을 예에서 찾는다."
+    },
+    {
+      "sourceId": 10859,
+      "senseIndex": 1,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T20",
+      "reason": "낱말의 소리 길이와 발화의 높낮이 변화를 구분한다."
+    },
+    {
+      "sourceId": 21297,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T20",
+      "reason": "음절 속 자음이 놓인 자리를 기준으로 소리 변화를 설명한다."
+    },
+    {
+      "sourceId": 14470,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T20",
+      "reason": "음절의 마지막 자음에서 일어나는 발음 제약을 설명한다."
+    },
+    {
+      "sourceId": 37545,
+      "senseIndex": 1,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T20",
+      "reason": "두 소리가 만나 하나로 줄어드는 현상을 일반적인 요약과 구별한다."
+    },
+    {
+      "sourceId": 4449,
+      "senseIndex": 1,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T20",
+      "reason": "이어지는 과정에서 소리가 없어지는 현상을 축약과 비교한다."
+    },
+    {
+      "sourceId": 27063,
+      "senseIndex": 8,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T20",
+      "reason": "이웃한 소리가 닮는 현상을 생명 활동이나 사회 적응과 구별한다."
+    },
+    {
+      "sourceId": 39476,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T20",
+      "reason": "의미를 가진 최소 단위로 단어를 나누어 본다. 교사 4단계 선정 사례다."
+    },
+    {
+      "sourceId": 32687,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T20",
+      "reason": "단어의 중심 의미를 담당하는 부분을 찾아 파생과 합성을 비교한다."
+    },
+    {
+      "sourceId": 35656,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T20",
+      "reason": "혼자 쓰이지 않고 새 단어를 만드는 요소를 어근과 구분한다."
+    },
+    {
+      "sourceId": 35653,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T20",
+      "reason": "접사가 어근 앞에 붙은 예에서 의미 변화를 설명한다."
+    },
+    {
+      "sourceId": 35655,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T20",
+      "reason": "뒤에 붙는 요소가 새 단어의 뜻이나 품사에 미치는 영향을 읽는다."
+    },
+    {
+      "sourceId": 14896,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T20",
+      "reason": "하나의 실질 형태소로 된 단어를 복합어와 대조한다."
+    },
+    {
+      "sourceId": 29414,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T20",
+      "reason": "파생어와 합성어를 포괄하는 상위 개념으로 사용한다."
+    },
+    {
+      "sourceId": 39126,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T20",
+      "reason": "어근끼리 결합한 단어를 파생어와 구별한다."
+    },
+    {
+      "sourceId": 38404,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T20",
+      "reason": "접사가 더해진 단어를 찾아 어휘 확장에 활용한다."
+    },
+    {
+      "sourceId": 38781,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T20",
+      "reason": "단어의 기능·형태·의미에 따라 갈래를 정하는 기준을 세운다."
+    },
+    {
+      "sourceId": 37354,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T20",
+      "reason": "명사류를 묶어 주어 등의 기능을 하는 부류로 설명한다."
+    },
+    {
+      "sourceId": 33694,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T20",
+      "reason": "동사와 형용사를 활용하는 부류로 묶어 체언과 비교한다."
+    },
+    {
+      "sourceId": 35960,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T20",
+      "reason": "문법 관계를 표시하는 말의 뜻을 조사 활동과 분리해 익힌다."
+    },
+    {
+      "sourceId": 29353,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T20",
+      "reason": "조사 중에서 은·도·만 등이 더하는 뜻을 문장 속에서 비교한다."
+    },
+    {
+      "sourceId": 32729,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T20",
+      "reason": "활용할 때 바뀌는 부분을 짚어 접미사와 구별한다."
+    },
+    {
+      "sourceId": 32758,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T20",
+      "reason": "띄어쓰기 단위와 성분의 관계를 문장 분석에 적용한다."
+    },
+    {
+      "sourceId": 6070,
+      "senseIndex": 3,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T20",
+      "reason": "혼합물의 재료가 아닌 문장을 이루는 문법 요소를 분리한다."
+    },
+    {
+      "sourceId": 20732,
+      "senseIndex": 1,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T20",
+      "reason": "문장의 뼈대를 이루는 필수적인 부분을 찾아낸다."
+    },
+    {
+      "sourceId": 29345,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T20",
+      "reason": "되다·아니다 앞에서 부족한 뜻을 채우는 성분을 설명한다."
+    },
+    {
+      "sourceId": 24533,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T20",
+      "reason": "체언을 꾸며 주는 성분을 관형사라는 품사와 구별한다."
+    },
+    {
+      "sourceId": 29551,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T20",
+      "reason": "용언의 뜻을 한정하는 표현을 문장 기능으로 분석한다."
+    },
+    {
+      "sourceId": 26864,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T20",
+      "reason": "다른 성분과 직접 연결되지 않는 부분의 기능을 설명한다."
+    },
+    {
+      "sourceId": 31464,
+      "senseIndex": 2,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T20",
+      "reason": "문학적 꾸밈과 구별해 문장에서 다른 말의 뜻을 한정하는 기능을 설명한다."
+    },
+    {
+      "sourceId": 12800,
+      "senseIndex": 2,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T20",
+      "reason": "앞말과 뒤 표현의 대응을 이용해 문법에 맞게 문장을 고친다."
+    },
+    {
+      "sourceId": 38856,
+      "senseIndex": 1,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T20",
+      "reason": "주체가 다른 힘에 의해 움직이는 뜻을 문장 구조와 연결한다."
+    },
+    {
+      "sourceId": 38591,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T20",
+      "reason": "정보를 진술하는 말하기 목적과 종결 방식을 연결한다."
+    },
+    {
+      "sourceId": 34336,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T20",
+      "reason": "답을 요구하는 발화의 목적과 형식을 연결한다."
+    },
+    {
+      "sourceId": 27910,
+      "senseIndex": 1,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T20",
+      "reason": "명령 내용을 적은 문서와 상대에게 행동을 요구하는 문장을 구별한다."
+    },
+    {
+      "sourceId": 23323,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T20",
+      "reason": "느낌을 드러내는 발화의 종결 방식과 효과를 살핀다."
+    },
+    {
+      "sourceId": 29614,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T20",
+      "reason": "부정의 뜻을 나타내는 문장 형식을 구별해 표현을 바꾼다."
+    },
+    {
+      "sourceId": 37055,
+      "senseIndex": 0,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "돈을 빌려준 쪽의 청구권을 증권을 뜻하는 동음어와 구분한다.",
+      "repeatReason": "債券은 발행한 증권, 債權은 이행을 청구하는 권리다. 투자와 대출에서 다른 대상을 가리키는 두 표제어를 비교한다."
+    },
+    {
+      "sourceId": 37060,
+      "senseIndex": 0,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "채권과 짝이 되는 의무를 같은 계약의 두 당사자 관점에서 해석한다."
+    },
+    {
+      "sourceId": 16851,
+      "senseIndex": 1,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "회계상 제삼자에게 지는 금전 의무와 일상어 빚의 범위를 비교한다."
+    },
+    {
+      "sourceId": 18320,
+      "senseIndex": 1,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "장래에 지급할 능력이 금융 거래를 성립시키는 조건임을 설명한다."
+    },
+    {
+      "sourceId": 34190,
+      "senseIndex": 0,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "자금을 마련하는 거래를 필요 자금과 상환 조건에 연결한다."
+    },
+    {
+      "sourceId": 29378,
+      "senseIndex": 0,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "원금에 이자를 더해 다음 이자가 계산되는 구조를 단순 이율과 구별한다."
+    },
+    {
+      "sourceId": 26424,
+      "senseIndex": 1,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "채무 불이행 때 변제를 확보하는 법률상 수단을 일상적인 보증과 구별한다."
+    },
+    {
+      "sourceId": 35333,
+      "senseIndex": 2,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "재산을 담보로 한 대출 관계를 대인 보증과 구분한다."
+    },
+    {
+      "sourceId": 29359,
+      "senseIndex": 1,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "채무자가 아닌 사람이 보증 채무를 지는 사례를 해석한다."
+    },
+    {
+      "sourceId": 32754,
+      "senseIndex": 0,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "지급이 미래에 이루어질 것을 전제로 한 결제 수단을 이해한다."
+    },
+    {
+      "sourceId": 27561,
+      "senseIndex": 1,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "어음에 쓰인 지급 날짜라는 의미를 결제 과정에 연결한다."
+    },
+    {
+      "sourceId": 20875,
+      "senseIndex": 1,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "금전을 주는 행위가 채무를 이행하는 맥락에서 쓰이는 뜻을 구별한다."
+    },
+    {
+      "sourceId": 33098,
+      "senseIndex": 1,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "채무 이행 시기를 넘긴 상태가 계약에 미치는 영향을 읽는다."
+    },
+    {
+      "sourceId": 29522,
+      "senseIndex": 0,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "어음·수표가 기일에 지급되지 않는 상태를 장부상 손실과 구별한다."
+    },
+    {
+      "sourceId": 38400,
+      "senseIndex": 1,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "개인적 실패와 채권자에게 재산을 배분하는 법률 절차를 구별한다."
+    },
+    {
+      "sourceId": 37604,
+      "senseIndex": 0,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "회사의 구성원이 자본을 내는 행위를 대여와 구별한다."
+    },
+    {
+      "sourceId": 34912,
+      "senseIndex": 0,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "기업에 투자한 돈을 매출이나 이익과 구분해 재무 설명을 읽는다."
+    },
+    {
+      "sourceId": 36529,
+      "senseIndex": 0,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "소유자의 몫을 비율로 표현하는 말을 지배 구조 설명에 적용한다."
+    },
+    {
+      "sourceId": 6884,
+      "senseIndex": 0,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "주식을 회사 자본의 단위라는 뜻으로 해석해 지분율과 연결한다."
+    },
+    {
+      "sourceId": 36243,
+      "senseIndex": 0,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "주식을 보유한 사람의 권리를 단순한 채권자의 권리와 비교한다."
+    },
+    {
+      "sourceId": 9530,
+      "senseIndex": 1,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "증권을 새로 만들어 시장에 내는 행위와 기존 증권의 매매를 구별한다."
+    },
+    {
+      "sourceId": 37054,
+      "senseIndex": 1,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "빌린 자금을 표시하는 증권을 주식 및 청구권을 가리키는 채권과 구별한다.",
+      "repeatReason": "債券은 발행한 증권, 債權은 이행을 청구하는 권리다. 투자와 대출에서 다른 대상을 가리키는 두 표제어를 비교한다."
+    },
+    {
+      "sourceId": 32537,
+      "senseIndex": 0,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "증권에 표시된 가격과 시장 거래 가격의 차이를 설명한다."
+    },
+    {
+      "sourceId": 20695,
+      "senseIndex": 0,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "주식 시장에서 정해지는 가격을 액면가와 대조한다."
+    },
+    {
+      "sourceId": 28962,
+      "senseIndex": 1,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "기업 이익의 일부가 주주에게 분배되는 과정을 파악한다."
+    },
+    {
+      "sourceId": 6871,
+      "senseIndex": 1,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "상품의 종류라는 뜻과 구별해 내용과 형식에 따라 거래 대상 증권을 구분하는 방식을 읽는다."
+    },
+    {
+      "sourceId": 12401,
+      "senseIndex": 1,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "증권의 구입에 자금을 투입하는 뜻을 생산 설비 투자와 구별한다."
+    },
+    {
+      "sourceId": 38532,
+      "senseIndex": 0,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "자금을 모아 운용하는 간접 투자 상품에 관한 지문을 읽는다."
+    },
+    {
+      "sourceId": 10408,
+      "senseIndex": 1,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "기업 활동의 대가로 얻은 경제 가치를 일반적인 이득과 구별한다."
+    },
+    {
+      "sourceId": 31496,
+      "senseIndex": 0,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "절대 수익 대신 투입 자본 대비 비율을 써서 투자 결과를 비교한다."
+    },
+    {
+      "sourceId": 23878,
+      "senseIndex": 0,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "개별 기업의 실적과 경제 전반의 거래 상태를 구별한다."
+    },
+    {
+      "sourceId": 39551,
+      "senseIndex": 1,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "경제 활동이 평소보다 활발한 국면을 투자·고용 자료와 연결한다."
+    },
+    {
+      "sourceId": 29871,
+      "senseIndex": 0,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "경제 활동이 전반적으로 위축된 국면을 호황과 비교한다."
+    },
+    {
+      "sourceId": 16095,
+      "senseIndex": 0,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "종합적인 가격 수준의 변동을 인플레이션과 실질 구매력 변화에 연결해 경기 지표를 해석한다."
+    },
+    {
+      "sourceId": 34634,
+      "senseIndex": 0,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "지속적인 물가 상승과 화폐 가치 변동의 관계를 읽는다."
+    },
+    {
+      "sourceId": 36369,
+      "senseIndex": 0,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "통화 정책을 담당하는 기관과 정부의 재정 주체를 구분한다."
+    },
+    {
+      "sourceId": 35283,
+      "senseIndex": 1,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "공공 정책을 위한 자금 조달과 지출을 통화 정책과 대조한다."
+    },
+    {
+      "sourceId": 35968,
+      "senseIndex": 0,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "공공 지출을 마련하기 위한 강제적 부담의 근거를 파악한다."
+    },
+    {
+      "sourceId": 36626,
+      "senseIndex": 0,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "세금을 내는 주체와 실제 부담자가 일치하는 경우를 구별한다."
+    },
+    {
+      "sourceId": 23217,
+      "senseIndex": 0,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "세금 부담이 가격을 통해 이전되는 구조를 직접세와 대조한다."
+    },
+    {
+      "sourceId": 26142,
+      "senseIndex": 0,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "과세 대상이 증가하면서 적용 세율이 달라지는 방식을 설명한다."
+    },
+    {
+      "sourceId": 31087,
+      "senseIndex": 0,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "국가와 지방 자치 단체가 한 회계연도에 지출한 돈을 세금 수입과 구별한다."
+    },
+    {
+      "sourceId": 24867,
+      "senseIndex": 1,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "조세 수입과 달리 국가가 신용으로 자금을 조달하는 방식을 설명한다."
+    },
+    {
+      "sourceId": 24822,
+      "senseIndex": 0,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "국가 수입·지출이 관리되는 계정을 일반적인 나라 재산과 구별한다."
+    },
+    {
+      "sourceId": 25392,
+      "senseIndex": 1,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T14",
+      "reason": "정부 지출을 줄이는 조치를 경기와 재정 정책 지문에서 해석한다."
+    },
+    {
+      "sourceId": 13238,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "보류",
+      "topic": "S3-T09",
+      "reason": "교사의 4단계 보류를 유지한다. 문제 해결 지문에서 고치다와 개선하다를 구별해 가르칠 3단계 후보로 재검토한다."
+    },
+    {
+      "sourceId": 31211,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "보류",
+      "topic": "S3-T04",
+      "reason": "지참하다와 소지하다의 쓰임이 겹친다. 안전 안내문에서 휴대 상태와 지참 행동의 구별이 필요한지 살핀다."
+    },
+    {
+      "sourceId": 30517,
+      "senseIndex": 0,
+      "stage": 5,
+      "decision": "보류",
+      "topic": "S5-T19",
+      "reason": "삼투압은 4단계 교사 보류 사례다. 5단계에서 용액의 농도와 압력 관계를 다룰 때 물리화학적 배경을 점검한다."
+    },
+    {
+      "sourceId": 34965,
+      "senseIndex": 0,
+      "stage": 5,
+      "decision": "보류",
+      "topic": "S5-T03",
+      "reason": "교사 4단계 제외 사례다. 5단계에서 자료 선택의 자의성을 비판하는 용례와 형태 중복을 대조한다."
+    },
+    {
+      "sourceId": 34518,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "제외",
+      "topic": "S4-T25",
+      "reason": "특정 언어의 종래 명칭이다. 고등 역사 자료에서의 쓰임까지 고려해도 교재의 대표 학습어로 삼을 범위가 좁다."
+    },
+    {
+      "sourceId": 36982,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "제외",
+      "topic": "S4-T25",
+      "reason": "조선 관직의 구체적 이름이다. 중·고등 공통 독해에는 관직 체계와 역할을 나타내는 말의 전이 범위가 넓다."
+    },
+    {
+      "sourceId": 25214,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "보류",
+      "topic": "S3-T07",
+      "reason": "기온·가격이 오르는 첫째 뜻은 교사 4단계 제외 사례다. 변화의 속도를 설명하는 초등 고학년 지문의 후보로 비교한다."
+    },
+    {
+      "sourceId": 23486,
+      "senseIndex": 0,
+      "stage": 5,
+      "decision": "제외",
+      "topic": "S5-T16",
+      "reason": "전쟁에서 이기고 돌아온다는 동형어다. 개선의 뜻과 분리했고 역사·문학에서의 활용 폭도 제한적이다."
+    },
+    {
+      "sourceId": 29377,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "보류",
+      "topic": "S4-T22",
+      "reason": "행복과 이익을 함께 가리키는 복리다. 금융의 복리와 분리하고 사회 보장 관련 어휘와 우선순위를 비교한다."
+    },
+    {
+      "sourceId": 27713,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "보류",
+      "topic": "S4-T04",
+      "reason": "심하게 꾸짖는 뜻이므로 금융 거래에 배치할 수 없다. 갈등을 드러내는 다른 발화 동사와 비교한다."
+    },
+    {
+      "sourceId": 30187,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "제외",
+      "topic": "S4-T25",
+      "reason": "사동법과 무관한 잔심부름하는 아이의 옛 명칭이다. 역사·문학의 참고 어휘로 남긴다."
+    },
+    {
+      "sourceId": 22733,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "제외",
+      "topic": "S3-T13",
+      "reason": "모음의 동의어다. 저학년에서 한글을 배울 때도 쓸 수 있으나 표준 교재의 별도 핵심 항목으로 반복할 필요가 낮다."
+    },
+    {
+      "sourceId": 19800,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "보류",
+      "topic": "S4-T24",
+      "reason": "경제 기초에서 이율과 정의가 같다. 한 표제어만 대표로 삼을 수 있도록 금융 관련 어휘를 함께 검토한다."
+    },
+    {
+      "sourceId": 28963,
+      "senseIndex": 1,
+      "stage": 5,
+      "decision": "제외",
+      "topic": "S5-T14",
+      "reason": "배당의 결과인 돈을 가리킨다. 이번 교재에서는 기업이 이익을 분배하는 개념을 배당에서 익힌다."
+    },
+    {
+      "sourceId": 30264,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "보류",
+      "topic": "S4-T25",
+      "reason": "사료로 확인한 역사적 사실을 일컫는 말이다. 논설문의 일반적인 사실과 구별하여 역사 자료 해석 회차에서 검토한다."
+    }
+  ],
+  "lessons": [
+    {
+      "topic": "S1-T02",
+      "slot": 1,
+      "title": "기쁜 마음은 어떻게 다를까",
+      "items": [
+        [
+          546,
+          0
+        ],
+        [
+          4033,
+          0
+        ],
+        [
+          2724,
+          0
+        ],
+        [
+          2456,
+          0
+        ],
+        [
+          1836,
+          0
+        ],
+        [
+          2266,
+          1
+        ]
+      ]
+    },
+    {
+      "topic": "S1-T02",
+      "slot": 2,
+      "title": "마음이 불편할 때 쓰는 말",
+      "items": [
+        [
+          2668,
+          0
+        ],
+        [
+          2541,
+          0
+        ],
+        [
+          3293,
+          0
+        ],
+        [
+          1679,
+          0
+        ],
+        [
+          886,
+          0
+        ],
+        [
+          1045,
+          1
+        ]
+      ]
+    },
+    {
+      "topic": "S2-T06",
+      "slot": 1,
+      "title": "두 대상을 같은 기준으로 견주기",
+      "items": [
+        [
+          5277,
+          0
+        ],
+        [
+          13439,
+          0
+        ],
+        [
+          1035,
+          0
+        ],
+        [
+          2186,
+          0
+        ],
+        [
+          332,
+          0
+        ],
+        [
+          4201,
+          0
+        ],
+        [
+          7517,
+          0
+        ],
+        [
+          377,
+          0
+        ]
+      ]
+    },
+    {
+      "topic": "S3-T08",
+      "slot": 1,
+      "title": "의견을 주장으로 발전시키기",
+      "items": [
+        [
+          6886,
+          0
+        ],
+        [
+          13831,
+          0
+        ],
+        [
+          6837,
+          0
+        ],
+        [
+          5359,
+          3
+        ],
+        [
+          4211,
+          0
+        ],
+        [
+          1840,
+          1
+        ],
+        [
+          9525,
+          0
+        ],
+        [
+          8537,
+          0
+        ],
+        [
+          16298,
+          0
+        ],
+        [
+          14733,
+          0
+        ]
+      ]
+    },
+    {
+      "topic": "S3-T08",
+      "slot": 2,
+      "title": "근거가 주장을 뒷받침하는 방법",
+      "items": [
+        [
+          8191,
+          1
+        ],
+        [
+          2301,
+          0
+        ],
+        [
+          17158,
+          0
+        ],
+        [
+          10993,
+          0
+        ],
+        [
+          3643,
+          0
+        ],
+        [
+          12178,
+          0
+        ],
+        [
+          19865,
+          0
+        ],
+        [
+          4035,
+          0
+        ],
+        [
+          8940,
+          0
+        ],
+        [
+          21758,
+          0
+        ]
+      ]
+    },
+    {
+      "topic": "S4-T20",
+      "slot": 1,
+      "title": "말소리의 단위와 소리 변화",
+      "items": [
+        [
+          6578,
+          1
+        ],
+        [
+          34269,
+          0
+        ],
+        [
+          19683,
+          0
+        ],
+        [
+          5673,
+          0
+        ],
+        [
+          11483,
+          0
+        ],
+        [
+          15330,
+          0
+        ],
+        [
+          23598,
+          0
+        ],
+        [
+          33291,
+          0
+        ],
+        [
+          20171,
+          0
+        ],
+        [
+          10859,
+          1
+        ],
+        [
+          21297,
+          0
+        ],
+        [
+          14470,
+          0
+        ],
+        [
+          37545,
+          1
+        ],
+        [
+          4449,
+          1
+        ],
+        [
+          27063,
+          8
+        ]
+      ]
+    },
+    {
+      "topic": "S4-T20",
+      "slot": 2,
+      "title": "단어가 만들어지고 쓰이는 방식",
+      "items": [
+        [
+          39476,
+          0
+        ],
+        [
+          32687,
+          0
+        ],
+        [
+          35656,
+          0
+        ],
+        [
+          35653,
+          0
+        ],
+        [
+          35655,
+          0
+        ],
+        [
+          14896,
+          0
+        ],
+        [
+          29414,
+          0
+        ],
+        [
+          39126,
+          0
+        ],
+        [
+          38404,
+          0
+        ],
+        [
+          38781,
+          0
+        ],
+        [
+          37354,
+          0
+        ],
+        [
+          33694,
+          0
+        ],
+        [
+          35960,
+          0
+        ],
+        [
+          29353,
+          0
+        ],
+        [
+          32729,
+          0
+        ]
+      ]
+    },
+    {
+      "topic": "S4-T20",
+      "slot": 3,
+      "title": "문장 성분과 문장의 쓰임",
+      "items": [
+        [
+          32758,
+          0
+        ],
+        [
+          6070,
+          3
+        ],
+        [
+          20732,
+          1
+        ],
+        [
+          29345,
+          0
+        ],
+        [
+          24533,
+          0
+        ],
+        [
+          29551,
+          0
+        ],
+        [
+          26864,
+          0
+        ],
+        [
+          31464,
+          2
+        ],
+        [
+          12800,
+          2
+        ],
+        [
+          38856,
+          1
+        ],
+        [
+          38591,
+          0
+        ],
+        [
+          34336,
+          0
+        ],
+        [
+          27910,
+          1
+        ],
+        [
+          23323,
+          0
+        ],
+        [
+          29614,
+          0
+        ]
+      ]
+    },
+    {
+      "topic": "S5-T14",
+      "slot": 1,
+      "title": "빌려준 돈을 돌려받을 권리와 책임",
+      "items": [
+        [
+          37055,
+          0
+        ],
+        [
+          37060,
+          0
+        ],
+        [
+          16851,
+          1
+        ],
+        [
+          18320,
+          1
+        ],
+        [
+          34190,
+          0
+        ],
+        [
+          29378,
+          0
+        ],
+        [
+          26424,
+          1
+        ],
+        [
+          35333,
+          2
+        ],
+        [
+          29359,
+          1
+        ],
+        [
+          32754,
+          0
+        ],
+        [
+          27561,
+          1
+        ],
+        [
+          20875,
+          1
+        ],
+        [
+          33098,
+          1
+        ],
+        [
+          29522,
+          0
+        ],
+        [
+          38400,
+          1
+        ]
+      ]
+    },
+    {
+      "topic": "S5-T14",
+      "slot": 2,
+      "title": "투자자의 권리와 기업의 자금 조달",
+      "items": [
+        [
+          37604,
+          0
+        ],
+        [
+          34912,
+          0
+        ],
+        [
+          36529,
+          0
+        ],
+        [
+          6884,
+          0
+        ],
+        [
+          36243,
+          0
+        ],
+        [
+          9530,
+          1
+        ],
+        [
+          37054,
+          1
+        ],
+        [
+          32537,
+          0
+        ],
+        [
+          20695,
+          0
+        ],
+        [
+          28962,
+          1
+        ],
+        [
+          6871,
+          1
+        ],
+        [
+          12401,
+          1
+        ],
+        [
+          38532,
+          0
+        ],
+        [
+          10408,
+          1
+        ],
+        [
+          31496,
+          0
+        ]
+      ]
+    },
+    {
+      "topic": "S5-T14",
+      "slot": 3,
+      "title": "경기 변동과 국가 재정",
+      "items": [
+        [
+          23878,
+          0
+        ],
+        [
+          39551,
+          1
+        ],
+        [
+          29871,
+          0
+        ],
+        [
+          16095,
+          0
+        ],
+        [
+          34634,
+          0
+        ],
+        [
+          36369,
+          0
+        ],
+        [
+          35283,
+          1
+        ],
+        [
+          35968,
+          0
+        ],
+        [
+          36626,
+          0
+        ],
+        [
+          23217,
+          0
+        ],
+        [
+          26142,
+          0
+        ],
+        [
+          31087,
+          0
+        ],
+        [
+          24867,
+          1
+        ],
+        [
+          24822,
+          0
+        ],
+        [
+          25392,
+          1
+        ]
+      ]
+    }
+  ]
+}

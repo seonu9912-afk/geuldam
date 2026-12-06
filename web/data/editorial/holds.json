@@ -1,0 +1,803 @@
+[
+  {
+    "batch": "archive-002",
+    "sourceId": 25650,
+    "senseIndex": 0,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T18",
+    "reason": "소나무의 생김새와 고전 시가에서의 상징을 구별해야 한다. 수록 작품과 함께 확인한다."
+  },
+  {
+    "batch": "archive-002",
+    "sourceId": 28895,
+    "senseIndex": 0,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T23",
+    "reason": "국방 관련 지출의 범위가 좁아 중학교 핵심어인지, 고등 재정 지문의 배경어인지 재검토한다."
+  },
+  {
+    "batch": "archive-002",
+    "sourceId": 34178,
+    "senseIndex": 0,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T32",
+    "reason": "달력과 계절을 맞추는 배경지식이 필요해 지구의 운동 회차의 개념 우선순위와 비교한다."
+  },
+  {
+    "batch": "archive-002",
+    "sourceId": 37241,
+    "senseIndex": 0,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T20",
+    "reason": "표기법과 정의가 겹친다. 단어별 표기 관습을 별도로 다룰 사례가 있는지 확인한다."
+  },
+  {
+    "batch": "archive-002",
+    "sourceId": 19584,
+    "senseIndex": 1,
+    "stage": 5,
+    "decision": "보류",
+    "topic": "S5-T06",
+    "reason": "의미가 있다는 有意의 뜻이다. 통계적 유의성을 담은 별도 뜻이 없으므로 용례 검토 전 보류한다."
+  },
+  {
+    "batch": "archive-002",
+    "sourceId": 23280,
+    "senseIndex": 0,
+    "stage": 5,
+    "decision": "보류",
+    "topic": "S5-T18",
+    "reason": "전자기파의 범위에서 비교할 수 있으나 교사 평정이 유보다. 방사선 종류를 얼마나 세분할지 보류한다."
+  },
+  {
+    "batch": "archive-002",
+    "sourceId": 23282,
+    "senseIndex": 0,
+    "stage": 5,
+    "decision": "보류",
+    "topic": "S5-T08",
+    "reason": "감동과 탄복이 함께 드는 어감은 문어 독해에 유용하지만 미학적 형식보다 인물 심리를 읽는 예가 더 적절한지 살핀다."
+  },
+  {
+    "batch": "archive-002",
+    "sourceId": 26465,
+    "senseIndex": 0,
+    "stage": 5,
+    "decision": "보류",
+    "topic": "S5-T13",
+    "reason": "정당의 이해와 전략을 함께 가리킨다. 시사적 용례에서 정치적 평가와 제도적 설명을 가를 필요가 있다."
+  },
+  {
+    "batch": "archive-002",
+    "sourceId": 29591,
+    "senseIndex": 0,
+    "stage": 3,
+    "decision": "보류",
+    "topic": "S3-T14",
+    "reason": "고대 국가 부여는 같은 글자의 교사 선정과 다르다. 역사 고유 명칭의 우선순위를 다른 국가명과 비교한다."
+  },
+  {
+    "batch": "archive-002",
+    "sourceId": 30896,
+    "senseIndex": 0,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T09",
+    "reason": "같은 뜻을 가진 선입견과 겹친다. 두 개를 별도 선정하지 않고 교사 4단계 평정과 실제 표기 빈도를 함께 검토한다."
+  },
+  {
+    "batch": "archive-002",
+    "sourceId": 34258,
+    "senseIndex": 0,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T20",
+    "reason": "음운의 분절 단위인 음소는 현 회차에서 최소대립쌍으로 가르치는 음운과 예가 겹친다. 비분절 단위까지 함께 다룰지 검토한다."
+  },
+  {
+    "batch": "archive-002",
+    "sourceId": 20022,
+    "senseIndex": 1,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T24",
+    "reason": "이 사전 뜻은 노동력까지 포함한다. 노동과 자본을 구별하는 기초 경제 설명과 혼동할 수 있어 교과 지문의 용례와 다른 뜻을 비교한다."
+  },
+  {
+    "batch": "archive-002",
+    "sourceId": 21189,
+    "senseIndex": 0,
+    "stage": 3,
+    "decision": "보류",
+    "topic": "S3-T18",
+    "reason": "생물 표본을 모으는 활동으로 쓰이지만 원본 뜻이 일반적인 수집을 포괄한다. 역사 시대의 채집 활동과 대표 주제를 비교한다."
+  },
+  {
+    "batch": "foundation-001",
+    "sourceId": 13238,
+    "senseIndex": 0,
+    "stage": 3,
+    "decision": "보류",
+    "topic": "S3-T09",
+    "reason": "교사의 4단계 보류를 유지한다. 문제 해결 지문에서 고치다와 개선하다를 구별해 가르칠 3단계 후보로 재검토한다."
+  },
+  {
+    "batch": "foundation-001",
+    "sourceId": 31211,
+    "senseIndex": 0,
+    "stage": 3,
+    "decision": "보류",
+    "topic": "S3-T04",
+    "reason": "지참하다와 소지하다의 쓰임이 겹친다. 안전 안내문에서 휴대 상태와 지참 행동의 구별이 필요한지 살핀다."
+  },
+  {
+    "batch": "foundation-001",
+    "sourceId": 30517,
+    "senseIndex": 0,
+    "stage": 5,
+    "decision": "보류",
+    "topic": "S5-T19",
+    "reason": "삼투압은 4단계 교사 보류 사례다. 5단계에서 용액의 농도와 압력 관계를 다룰 때 물리화학적 배경을 점검한다."
+  },
+  {
+    "batch": "foundation-001",
+    "sourceId": 34965,
+    "senseIndex": 0,
+    "stage": 5,
+    "decision": "보류",
+    "topic": "S5-T03",
+    "reason": "교사 4단계 제외 사례다. 5단계에서 자료 선택의 자의성을 비판하는 용례와 형태 중복을 대조한다."
+  },
+  {
+    "batch": "foundation-001",
+    "sourceId": 25214,
+    "senseIndex": 0,
+    "stage": 3,
+    "decision": "보류",
+    "topic": "S3-T07",
+    "reason": "기온·가격이 오르는 첫째 뜻은 교사 4단계 제외 사례다. 변화의 속도를 설명하는 초등 고학년 지문의 후보로 비교한다."
+  },
+  {
+    "batch": "foundation-001",
+    "sourceId": 29377,
+    "senseIndex": 0,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T22",
+    "reason": "행복과 이익을 함께 가리키는 복리다. 금융의 복리와 분리하고 사회 보장 관련 어휘와 우선순위를 비교한다."
+  },
+  {
+    "batch": "foundation-001",
+    "sourceId": 27713,
+    "senseIndex": 0,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T04",
+    "reason": "심하게 꾸짖는 뜻이므로 금융 거래에 배치할 수 없다. 갈등을 드러내는 다른 발화 동사와 비교한다."
+  },
+  {
+    "batch": "foundation-001",
+    "sourceId": 19800,
+    "senseIndex": 0,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T24",
+    "reason": "경제 기초에서 이율과 정의가 같다. 한 표제어만 대표로 삼을 수 있도록 금융 관련 어휘를 함께 검토한다."
+  },
+  {
+    "batch": "foundation-001",
+    "sourceId": 30264,
+    "senseIndex": 0,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T25",
+    "reason": "사료로 확인한 역사적 사실을 일컫는 말이다. 논설문의 일반적인 사실과 구별하여 역사 자료 해석 회차에서 검토한다."
+  },
+  {
+    "batch": "science-006",
+    "sourceId": 31934,
+    "senseIndex": 0,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T05",
+    "reason": "생후 28일의 발달 구분은 보건에서 유용하지만 일반 중학교 어휘보다 육아 전문 용례에 치우친다."
+  },
+  {
+    "batch": "science-006",
+    "sourceId": 26038,
+    "senseIndex": 0,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T31",
+    "reason": "원본은 녹색 조류 자체를 뜻하며 수질 문제에서 말하는 녹조 현상과 구별해야 한다. 학습 뜻의 범위를 추가 대조한다."
+  },
+  {
+    "batch": "science-006",
+    "sourceId": 26296,
+    "senseIndex": 0,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T03",
+    "reason": "기질을 묘사하는 표현이지만 고정된 유형으로 사람을 단정할 위험이 있어 현대 성격 표현과 비교한다."
+  },
+  {
+    "batch": "science-006",
+    "sourceId": 34869,
+    "senseIndex": 0,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T31",
+    "reason": "신경을 자극하는 성질과 생물의 반응 가능성이라는 두 뜻을 구분할 필요가 있어 자극 기본어와 대조한다."
+  },
+  {
+    "batch": "science-006",
+    "sourceId": 37563,
+    "senseIndex": 0,
+    "stage": 3,
+    "decision": "보류",
+    "topic": "S3-T04",
+    "reason": "봄철 피로를 가리키는 일상 건강 표현이나 계절 변화만으로 증상의 원인을 단정하지 않도록 한다."
+  },
+  {
+    "batch": "science-006",
+    "sourceId": 38852,
+    "senseIndex": 0,
+    "stage": 5,
+    "decision": "보류",
+    "topic": "S5-T22",
+    "reason": "신화 속 고유명사이며 교육 심리의 피그말리온 효과와는 원본 뜻이 다르므로 그대로 연결하지 않는다."
+  },
+  {
+    "batch": "science-006",
+    "sourceId": 27897,
+    "senseIndex": 0,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T24",
+    "reason": "섬유 생산과 산업사에서 가치가 있지만 목화와 동일 대상을 가리키므로 기존 후보와 대표 명칭을 비교한다."
+  },
+  {
+    "batch": "science-006",
+    "sourceId": 28146,
+    "senseIndex": 0,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T29",
+    "reason": "원본은 생명이 없는 물질이라는 뜻이어서 탄소 화합물 분류에서 유기물과 대비하는 현대 화학 개념에 바로 연결하기 어렵다."
+  },
+  {
+    "batch": "science-006",
+    "sourceId": 30335,
+    "senseIndex": 0,
+    "stage": 5,
+    "decision": "보류",
+    "topic": "S5-T19",
+    "reason": "배당체의 구체 유형은 전문성이 높고 원본의 인체 독성 단정은 그대로 학습 자료에 쓰기 어렵다."
+  },
+  {
+    "batch": "science-006",
+    "sourceId": 32149,
+    "senseIndex": 0,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T31",
+    "reason": "떡잎 수에 따른 식물 비교는 유용하지만 원본의 전통 분류와 현대 계통 분류를 대조하고 외떡잎식물 후보도 확인한다."
+  },
+  {
+    "batch": "science-006",
+    "sourceId": 33219,
+    "senseIndex": 0,
+    "stage": 5,
+    "decision": "보류",
+    "topic": "S5-T12",
+    "reason": "영원한 삶이라는 철학·종교적 개념은 독해에 쓰이나 불멸과 종교 맥락을 대조해 선정 여부를 결정한다."
+  },
+  {
+    "batch": "science-006",
+    "sourceId": 34245,
+    "senseIndex": 0,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T31",
+    "reason": "생식기관의 해부학적 명칭으로 정확한 성교육에는 의미가 있으나 전체 생식 관련 후보와 함께 배치 필요성을 판단한다."
+  },
+  {
+    "batch": "science-006",
+    "sourceId": 34461,
+    "senseIndex": 0,
+    "stage": 3,
+    "decision": "보류",
+    "topic": "S3-T18",
+    "reason": "발효에 쓰이는 균류의 생활 사례이지만 효모와 동의 관계이므로 대표 표제어를 대조한다."
+  },
+  {
+    "batch": "science-006",
+    "sourceId": 37954,
+    "senseIndex": 1,
+    "stage": 3,
+    "decision": "보류",
+    "topic": "S3-T10",
+    "reason": "서사의 갈등이 최고조에 이르는 뜻은 유용하나 절정이라는 대표 문학 용어와 중복되어 비교 후 선정한다."
+  },
+  {
+    "batch": "science-006",
+    "sourceId": 38833,
+    "senseIndex": 0,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T31",
+    "reason": "현미경 관찰에서 필요한 표본 명칭이지만 현미경·표본·슬라이드 등 일반 용어와 사용 빈도를 대조한다."
+  },
+  {
+    "batch": "science-006",
+    "sourceId": 5239,
+    "senseIndex": 0,
+    "stage": 3,
+    "decision": "보류",
+    "topic": "S3-T18",
+    "reason": "일상에서 균은 폭넓게 쓰이지만 원본의 세균과 균류 설명이 현대 분류와 어긋나는 부분을 대조한다."
+  },
+  {
+    "batch": "science-006",
+    "sourceId": 16281,
+    "senseIndex": 0,
+    "stage": 3,
+    "decision": "보류",
+    "topic": "S3-T18",
+    "reason": "발효와 부패를 설명하는 데 유용하나 세균과 동의 관계이며 원본의 하등 생물 서술은 현대 분류에 맞게 보완해야 한다."
+  },
+  {
+    "batch": "science-006",
+    "sourceId": 25037,
+    "senseIndex": 0,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T31",
+    "reason": "원본이 세균까지 포함한 하등 식물 분류를 제시해 현대의 균류 개념과 맞지 않는 부분을 먼저 정리한다."
+  },
+  {
+    "batch": "science-006",
+    "sourceId": 23102,
+    "senseIndex": 0,
+    "stage": 3,
+    "decision": "보류",
+    "topic": "S3-T18",
+    "reason": "물고기 움직임을 기관의 기능으로 설명할 수 있으나 지느러미의 기본어와 함께 대표 어휘를 결정한다."
+  },
+  {
+    "batch": "spiral-005",
+    "sourceId": 770,
+    "senseIndex": 1,
+    "stage": 1,
+    "decision": "보류",
+    "topic": "S1-T12",
+    "reason": "환한 동안이라는 뜻은 하루 전체와 구분할 수 있다. 하루·낮과 예문이 얼마나 겹치는지 보고 결정한다."
+  },
+  {
+    "batch": "spiral-005",
+    "sourceId": 7325,
+    "senseIndex": 2,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T18",
+    "reason": "짧게 지속되는 정권이나 생활을 빗대는 표현이다. 작품이나 기사 속에서 비유를 따로 설명할 가치가 있는지 살핀다."
+  },
+  {
+    "batch": "spiral-005",
+    "sourceId": 8095,
+    "senseIndex": 1,
+    "stage": 2,
+    "decision": "보류",
+    "topic": "S2-T11",
+    "reason": "개지 않고 비·눈이 이어지는 날씨를 주관적으로 표현한다. 날씨 관측 기록에는 평가 어감이 있다는 점을 고려한다."
+  },
+  {
+    "batch": "spiral-005",
+    "sourceId": 29926,
+    "senseIndex": 0,
+    "stage": 2,
+    "decision": "보류",
+    "topic": "S2-T19",
+    "reason": "구름의 작은 무늬를 관찰하는 말이다. 뭉게구름·새털구름을 먼저 익힌 뒤 이름을 추가할 필요를 비교한다."
+  },
+  {
+    "batch": "spiral-005",
+    "sourceId": 33449,
+    "senseIndex": 0,
+    "stage": 5,
+    "decision": "보류",
+    "topic": "S5-T24",
+    "reason": "온실 효과와 기후 변화의 관계는 중요하다. 사전 첫 구절이 자연적인 온실 효과까지 대기 오염과 동일시하는 것처럼 읽힐 수 있어 과학 설명을 대조한다."
+  },
+  {
+    "batch": "spiral-005",
+    "sourceId": 9287,
+    "senseIndex": 0,
+    "stage": 3,
+    "decision": "보류",
+    "topic": "S3-T20",
+    "reason": "태양계 행성의 크기를 비교하는 좋은 사례다. 개별 이름과 행성·위성이라는 관계 개념의 우선순위를 비교한다."
+  },
+  {
+    "batch": "spiral-005",
+    "sourceId": 35456,
+    "senseIndex": 0,
+    "stage": 3,
+    "decision": "보류",
+    "topic": "S3-T17",
+    "reason": "전체를 그린 그림이나 지도를 뜻한다. 역사 지도 제목에서 이 말이 핵심 정보를 전달하는 사례를 확인한 뒤 고학년 선정 여부를 재검토한다."
+  },
+  {
+    "batch": "spiral-005",
+    "sourceId": 37825,
+    "senseIndex": 0,
+    "stage": 3,
+    "decision": "보류",
+    "topic": "S3-T19",
+    "reason": "당류를 가열해 변한 재료라는 뜻이 있으나 제품의 이름과 물질 변화 자체의 개념을 비교해 선정한다."
+  },
+  {
+    "batch": "spiral-005",
+    "sourceId": 31134,
+    "senseIndex": 0,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T29",
+    "reason": "이산화탄소가 물에 녹은 용액의 사례다. 물질 자체의 이름과 용해 현상 중심의 대표어를 비교한다."
+  },
+  {
+    "batch": "spiral-005",
+    "sourceId": 11615,
+    "senseIndex": 1,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T22",
+    "reason": "종교의 가르침을 널리 전하는 뜻은 문화 전파에서 쓸 수 있다. 종교 활동의 세부 명칭을 핵심으로 삼을지 검토한다."
+  },
+  {
+    "batch": "spiral-005",
+    "sourceId": 25703,
+    "senseIndex": 0,
+    "stage": 5,
+    "decision": "보류",
+    "topic": "S5-T16",
+    "reason": "어지러운 정치라는 압축된 한자어다. 고전이나 역사 서술에서 실제로 필요한지 일반적인 표현과 비교한다."
+  },
+  {
+    "batch": "spiral-005",
+    "sourceId": 27631,
+    "senseIndex": 0,
+    "stage": 5,
+    "decision": "보류",
+    "topic": "S5-T16",
+    "reason": "정치나 풍속의 쇠퇴를 바라보는 평가적 표현이다. 종교별 종말관과 다른 첫 뜻을 사료에서 확인할 필요가 있다."
+  },
+  {
+    "batch": "spiral-005",
+    "sourceId": 30238,
+    "senseIndex": 1,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T25",
+    "reason": "조선의 네 정치 집단을 가리키는 뜻과 생각에 잠긴다는 뜻을 분리했다. 붕당 개념에 비해 별도로 가르칠 가치가 있는지 보류한다."
+  },
+  {
+    "batch": "spiral-005",
+    "sourceId": 33174,
+    "senseIndex": 0,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T17",
+    "reason": "남의 사정을 몰래 살피는 행동은 서사에서 동기 해석에 쓸 수 있다. 작품 속 사건 전개에 필요한지 비교한다."
+  },
+  {
+    "batch": "spiral-005",
+    "sourceId": 33238,
+    "senseIndex": 1,
+    "stage": 5,
+    "decision": "보류",
+    "topic": "S5-T12",
+    "reason": "보편적 진리의 의미가 시간에 따라 바뀌지 않는다는 철학적 뜻이다. 진리·보편성에 비해 별도 선정 가치가 있는지 보류한다."
+  },
+  {
+    "batch": "spiral-005",
+    "sourceId": 38919,
+    "senseIndex": 1,
+    "stage": 5,
+    "decision": "보류",
+    "topic": "S5-T02",
+    "reason": "다른 가능성이 없다는 성질은 필연성에서 이미 선정했다. 논리적 양상을 구분하는 선명한 심화 활동이 있으면 재검토한다."
+  },
+  {
+    "batch": "spiral-005",
+    "sourceId": 39116,
+    "senseIndex": 1,
+    "stage": 5,
+    "decision": "보류",
+    "topic": "S5-T05",
+    "reason": "논리 법칙에 잘 맞는 성질을 가리키지만 타당성과 별도 개념으로 가르칠 구체적 대조가 충분한지 확인한다."
+  },
+  {
+    "batch": "topics-003",
+    "sourceId": 2816,
+    "senseIndex": 0,
+    "stage": 1,
+    "decision": "보류",
+    "topic": "S1-T01",
+    "reason": "쓰리고 아린 느낌의 차이가 1단계 문장만으로 충분히 드러나는지 비교한다. 속쓰림과 마음의 고통도 다른 뜻이다."
+  },
+  {
+    "batch": "topics-003",
+    "sourceId": 18498,
+    "senseIndex": 1,
+    "stage": 2,
+    "decision": "보류",
+    "topic": "S2-T05",
+    "reason": "찌르는 듯한 통증을 뜻하는 따갑다와 가깝다. 상처의 느낌을 구별할 용례가 필요한지 비교한다."
+  },
+  {
+    "batch": "topics-003",
+    "sourceId": 39972,
+    "senseIndex": 0,
+    "stage": 5,
+    "decision": "보류",
+    "topic": "S5-T08",
+    "reason": "햇빛이 흐릿하다는 별도 동형어다. 문학 작품에서 일반적인 희미하다와 구별해 가르칠 근거를 확인한다."
+  },
+  {
+    "batch": "topics-003",
+    "sourceId": 25012,
+    "senseIndex": 0,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T05",
+    "reason": "밖에 소리를 내는 물체가 없는데 잡음이 들리는 상태다. 건강 지문에 필요한지, 일반적 감각 표현으로 충분한지 비교한다."
+  },
+  {
+    "batch": "topics-003",
+    "sourceId": 3379,
+    "senseIndex": 2,
+    "stage": 2,
+    "decision": "보류",
+    "topic": "S2-T11",
+    "reason": "누가 종을 울리는 상황과 종이 울리는 상황의 표현을 비교할 수 있다. 두 동형어를 따로 학습할 필요를 검토한다."
+  },
+  {
+    "batch": "topics-003",
+    "sourceId": 1293,
+    "senseIndex": 1,
+    "stage": 3,
+    "decision": "보류",
+    "topic": "S3-T13",
+    "reason": "다른 사람이 듣도록 하는 뜻의 사동사다. 일상에서 더 일반적인 들려주다와 비교해 문법 회차 배치를 판단한다."
+  },
+  {
+    "batch": "topics-003",
+    "sourceId": 15417,
+    "senseIndex": 0,
+    "stage": 2,
+    "decision": "보류",
+    "topic": "S2-T01",
+    "reason": "병에 걸린다는 뜻의 별도 동사다. 생활 건강 표현 병에 걸리다와 별도 선정이 필요한지 살핀다."
+  },
+  {
+    "batch": "topics-003",
+    "sourceId": 380,
+    "senseIndex": 0,
+    "stage": 2,
+    "decision": "보류",
+    "topic": "S2-T06",
+    "reason": "기준으로 나눈다는 뜻에서 분류하다와 겹친다. 전체를 부분으로 나누는 별도 장면이 필요한지 비교한다."
+  },
+  {
+    "batch": "topics-003",
+    "sourceId": 22416,
+    "senseIndex": 0,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T19",
+    "reason": "앞 내용에 다른 내용을 덧붙이는 접속 표현이다. 현대 글에서 그런데와 구별해 학습할 필요를 점검한다."
+  },
+  {
+    "batch": "topics-003",
+    "sourceId": 39039,
+    "senseIndex": 0,
+    "stage": 3,
+    "decision": "보류",
+    "topic": "S3-T10",
+    "reason": "집 밖의 트인 곳을 뜻하는 동형어는 이야기의 생활 장면에서 나타난다. 대표 어휘로 삼을 활용도를 더 살핀다."
+  },
+  {
+    "batch": "topics-003",
+    "sourceId": 31514,
+    "senseIndex": 1,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T29",
+    "reason": "천연수지와 합성수지의 총칭이다. 물질 분류 회차에서 원료별 차이를 다룰지 보류한다."
+  },
+  {
+    "batch": "topics-003",
+    "sourceId": 18083,
+    "senseIndex": 0,
+    "stage": 3,
+    "decision": "보류",
+    "topic": "S3-T17",
+    "reason": "국가별 교류 자료에서 관점에 따라 수출국이 달라진다. 이미 익힌 수출에 비해 별도 핵심어로 교육 가치가 있는지 검토한다."
+  },
+  {
+    "batch": "topics-003",
+    "sourceId": 21094,
+    "senseIndex": 0,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T23",
+    "reason": "장관을 보좌하는 공직 명칭이며 돈을 빌리는 차관과 무관하다. 국가 기관을 다루는 회차에서 학습 범위를 검토한다."
+  },
+  {
+    "batch": "topics-003",
+    "sourceId": 11193,
+    "senseIndex": 1,
+    "stage": 3,
+    "decision": "보류",
+    "topic": "S3-T14",
+    "reason": "무엇을 처음 시작한 사람을 가리킨다. 돈이나 물품을 지원하는 원조와 구분해 인물 서술의 쓰임을 살핀다."
+  },
+  {
+    "batch": "weather-004",
+    "sourceId": 278,
+    "senseIndex": 4,
+    "stage": 3,
+    "decision": "보류",
+    "topic": "S3-T12",
+    "reason": "날씨를 사납다고 평가하는 서술로 쓸 수 있으나 냄새나 성격을 나타내는 용례와 비교해 대표 뜻을 정할 필요가 있다."
+  },
+  {
+    "batch": "weather-004",
+    "sourceId": 1808,
+    "senseIndex": 1,
+    "stage": 2,
+    "decision": "보류",
+    "topic": "S2-T19",
+    "reason": "관측 기구 뜻은 풍향계(22286)의 뜻과 같다. 장난감과 혼동되는 바람개비는 참고 후보로 두고, 관측 단원에서는 풍향계를 우선 비교한다."
+  },
+  {
+    "batch": "weather-004",
+    "sourceId": 2181,
+    "senseIndex": 1,
+    "stage": 1,
+    "decision": "보류",
+    "topic": "S1-T10",
+    "reason": "비가 내리면서 바람이 부는 뜻은 눈보라와 다른 장면이다. 비와 바람이 결합되는 표현의 추가 필요성을 비교한다."
+  },
+  {
+    "batch": "weather-004",
+    "sourceId": 4053,
+    "senseIndex": 4,
+    "stage": 2,
+    "decision": "보류",
+    "topic": "S2-T01",
+    "reason": "방학 등을 보내는 뜻은 생활 계획과 연결되지만 일상의 보내다와 비교해 교육적 차이를 확인한다."
+  },
+  {
+    "batch": "weather-004",
+    "sourceId": 4188,
+    "senseIndex": 0,
+    "stage": 1,
+    "decision": "보류",
+    "topic": "S1-T14",
+    "reason": "대기의 온도와 물체의 온도를 함께 가리키는 말이다. 차갑다와 쓰임이 가까워 성질 회차의 대표어를 비교한다."
+  },
+  {
+    "batch": "weather-004",
+    "sourceId": 6928,
+    "senseIndex": 2,
+    "stage": 3,
+    "decision": "보류",
+    "topic": "S3-T12",
+    "reason": "날씨가 한계를 넘는 정도를 표현하는 말이다. 심함을 나타내는 다른 표현에 비해 적절한 맥락이 분명한지 재검토한다."
+  },
+  {
+    "batch": "weather-004",
+    "sourceId": 127,
+    "senseIndex": 0,
+    "stage": 2,
+    "decision": "보류",
+    "topic": "S2-T16",
+    "reason": "올챙이에서 자라는 변화를 설명하기 좋은 동물이나 이름 자체와 한살이의 과정어 중 무엇을 핵심으로 할지 비교한다."
+  },
+  {
+    "batch": "weather-004",
+    "sourceId": 129,
+    "senseIndex": 0,
+    "stage": 1,
+    "decision": "보류",
+    "topic": "S1-T09",
+    "reason": "봄에 볼 수 있는 꽃나무의 사례다. 피다·시들다 등 여러 식물에 적용되는 관찰 어휘를 먼저 배치한다."
+  },
+  {
+    "batch": "weather-004",
+    "sourceId": 132,
+    "senseIndex": 0,
+    "stage": 2,
+    "decision": "보류",
+    "topic": "S2-T16",
+    "reason": "곤충의 몸을 관찰하는 사례로 적합하지만 개미의 이름 자체를 새로 학습할 필요는 낮아 구체적 학습 목표를 확인한다."
+  },
+  {
+    "batch": "weather-004",
+    "sourceId": 255,
+    "senseIndex": 2,
+    "stage": 2,
+    "decision": "보류",
+    "topic": "S2-T11",
+    "reason": "동물의 살을 가리키는 익숙한 뜻 외에 물고기 전체를 이르는 쓰임이 있다. 실제 문장에서의 혼동 정도를 비교한다."
+  },
+  {
+    "batch": "weather-004",
+    "sourceId": 320,
+    "senseIndex": 0,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T32",
+    "reason": "화석과 지층에서 과거의 지구 환경을 읽는 회차에 중생대 동물의 사례로 쓸 수 있다. 이름 자체보다 화석 증거를 해석하는 용어를 우선할지 비교한다."
+  },
+  {
+    "batch": "weather-004",
+    "sourceId": 370,
+    "senseIndex": 1,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T18",
+    "reason": "사람을 비유하는 용법은 작품 속 인물 태도를 읽는 데 쓸 수 있다. 특정 동물의 부정적 인상을 일반화하지 않는 문맥이 필요하다."
+  },
+  {
+    "batch": "weather-004",
+    "sourceId": 542,
+    "senseIndex": 1,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T17",
+    "reason": "상상 속 동물을 가리키는 별도 뜻은 고전 서사에서 활용할 수 있다. 작품과 배경지식이 확보될 때 다시 검토한다."
+  },
+  {
+    "batch": "weather-004",
+    "sourceId": 750,
+    "senseIndex": 0,
+    "stage": 2,
+    "decision": "보류",
+    "topic": "S2-T16",
+    "reason": "생물의 성장 과정을 관찰하는 대표 사례지만 이름 자체의 우선순위는 애벌레·번데기 같은 과정 어휘와 비교한다."
+  },
+  {
+    "batch": "weather-004",
+    "sourceId": 764,
+    "senseIndex": 0,
+    "stage": 2,
+    "decision": "보류",
+    "topic": "S2-T16",
+    "reason": "건조한 환경에 사는 생물의 예다. 적응을 설명하는 목표와 개별 이름을 학습하는 목표의 차이를 고려한다."
+  },
+  {
+    "batch": "weather-004",
+    "sourceId": 1032,
+    "senseIndex": 0,
+    "stage": 1,
+    "decision": "보류",
+    "topic": "S1-T09",
+    "reason": "움직임과 집 모양을 관찰하기 좋은 대상이다. 느린 움직임을 나타내는 어휘와 견주어 학습 가치를 정한다."
+  },
+  {
+    "batch": "weather-004",
+    "sourceId": 1040,
+    "senseIndex": 2,
+    "stage": 3,
+    "decision": "보류",
+    "topic": "S3-T04",
+    "reason": "가공품인 담배는 건강 안전 지문의 대상이나 명칭 자체보다 흡연과 건강의 관계를 이해하는 말이 필요한지 살핀다."
+  }
+]
