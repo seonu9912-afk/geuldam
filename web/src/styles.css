@@ -204,3 +204,20 @@ body[data-page=cross] #app{max-width:1100px;margin-inline:auto;--game-blue:#3973
 .crosspanel .bigboard{width:min(100%,560px,calc(var(--cols) * 48px + 10px));grid-template-rows:repeat(var(--rows,1),auto);background:transparent;padding:5px;align-items:start}
 .crosspanel .bigboard .cell{width:100%;aspect-ratio:1}
 @media(max-width:780px){.crosspanel .bigboard{width:min(100%,calc(var(--cols) * 42px + 6px));padding:3px}}
+
+/* Expression games share the textbook's light visual language. */
+body[data-page=complete] #app{max-width:780px;margin-inline:auto}
+.expression-pagehead{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}
+.expression-pagehead h2{color:#263f69;margin:0;font-size:clamp(23px,3vw,30px)}
+.expression-pagehead button{border-radius:99px;color:#2d62bc;font-size:14px;padding:9px 16px}
+.complete-panel{border:0;border-radius:20px;margin-top:0;padding:24px}
+.complete-panel .complete-stage{background:#edf3ff;border:0;border-radius:16px;padding:28px 16px;color:#263f69}
+.complete-panel .complete-back{color:#3973db}.complete-panel .complete-back.revealed{color:#17603a}
+.complete-panel #completeHint{color:#526783;line-height:1.6;font-size:15px;word-break:keep-all}
+.complete-panel .complete-settings select{border-radius:12px;font-size:14px;padding:8px 12px}
+.complete-panel .complete-stats{color:#2d62bc;font-size:15px}
+.complete-panel .meter{height:6px;background:#e1e8f3}.complete-panel .meter>div{background:#3973db}
+.complete-panel .primary{background:#3973db}.complete-panel .complete-explain{border:0;background:#f5f7fc;border-radius:12px}
+.complete-panel .complete-explain strong{font-size:19px;color:#263f69}
+.complete-panel .note{font-size:12px;color:#65758c}
+@media(max-width:780px){.complete-panel{padding:14px;border-radius:16px}.complete-panel .complete-stage{padding:20px 12px}.complete-panel #completeHint{font-size:14px}}
