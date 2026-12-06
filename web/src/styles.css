@@ -436,3 +436,8 @@ body[data-page=context] #app{max-width:880px;margin-inline:auto}
  html,body{height:auto;overflow:visible}
  .daily-content{display:contents;overflow:visible;height:auto}
 }
+
+/* Optional crossword initial hints do not occupy additional layout space. */
+.crosspanel .cross-settings .cross-initial-option{white-space:nowrap;cursor:pointer;min-height:36px;color:#526783;gap:6px}
+.cross-initial-option input{width:17px;height:17px;accent-color:#3973db;margin:0;flex-shrink:0;cursor:pointer}
+.crosspanel .bigboard .cross-letter.cross-initial{color:#8b9bb3;font-weight:450}
