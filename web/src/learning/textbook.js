@@ -1,4 +1,5 @@
 // Textbook UI: release data is independent of the legacy dictionary.
+import {editorConfig,publishedEdits,mergePublished} from './editor-api.js';
 const KEY='dailyvocab.textbook.v1';
 const make=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n;};
 const btn=(cls,text,fn)=>{const n=make('button',cls,text);n.type='button';n.onclick=fn;return n;};
@@ -18,11 +19,12 @@ export function validateTextbook(data){
  return data;
 }
 // The distribution manifest authorizes rendering; source editorial status remains unchanged.
-export async function loadTextbook(fetcher=globalThis.fetch){
+export async function loadTextbook(fetcher=globalThis.fetch,{includeEdits=fetcher===globalThis.fetch}={}){
+ const publish=async book=>{if(!includeEdits||book.mode!=='release')return book;const config=await editorConfig(fetcher);return config?validateTextbook(mergePublished(book,await publishedEdits(config,fetcher))):book;};
  const response=await fetcher('/textbook/textbook.json');
  if(!response.ok)throw Error('not available');
  const data=await response.json();
- if(!Array.isArray(data.stageFiles))return validateTextbook(data);
+ if(!Array.isArray(data.stageFiles))return publish(validateTextbook(data));
  if(data.schemaVersion!==1||data.mode!=='release'||data.stageFiles.length!==5)throw Error('invalid manifest');
  const files=data.stageFiles;
  if(!files.every((file,i)=>file.path==='stage-'+(i+1)+'.json'&&Number.isInteger(file.lessons)&&Number.isInteger(file.words)))throw Error('invalid stage manifest');
@@ -33,7 +35,7 @@ export async function loadTextbook(fetcher=globalThis.fetch){
   if(stage.lessons.some(l=>l.stage!==i+1)||stage.lessons.length!==file.lessons||stage.lessons.reduce((n,l)=>n+l.words.length,0)!==file.words)throw Error('stage mismatch');
   return stage.lessons;
  }));
- return validateTextbook({...data,lessons:stages.flat()});
+ return publish(validateTextbook({...data,lessons:stages.flat()}));
 }
 export function readTextbookProgress(storage){try{const p=JSON.parse((storage??globalThis.localStorage).getItem(KEY)||'null');if(p?.version===1&&p.entries&&typeof p.entries==='object'&&!Array.isArray(p.entries))return p;}catch{}return {version:1,entries:{}};}
 export function lessonComplete(l,p){return l.words.length>0&&l.words.every(w=>p.entries['w:'+w.id]?.checked===true);}
@@ -51,7 +53,7 @@ export function exampleParts(sentence,word,pos=''){
  return out;
 }
 let stage=1;
-export async function renderTextbook(root,{games,legacy,initialStage}={}){
+export async function renderTextbook(root,{games,legacy,initialStage,initialLesson,edit}={}){
  if(Number.isInteger(initialStage)&&initialStage>=1&&initialStage<=5)stage=initialStage;
  const shell=make('section','tb-shell');
  root.replaceChildren(shell);
@@ -125,7 +127,7 @@ export async function renderTextbook(root,{games,legacy,initialStage}={}){
    const right=make('div','tb-entryright'),line=make('div','tb-definition');
    const star=btn('tb-star','',()=>{save(w.id,{saved:!progress.entries['w:'+w.id]?.saved});paint();if(warning&&!shell.querySelector('.tb-storagewarning'))shell.append(make('p','tb-notice tb-storagewarning','학습 기록을 저장하지 못했어요.'));});
    function paint(){const saved=!!progress.entries['w:'+w.id]?.saved;star.textContent=saved?'★':'☆';star.setAttribute('aria-pressed',String(saved));star.setAttribute('aria-label',w.word+' 복습 표시');}paint();
-   line.append(make('p','',w.definition),star);right.append(line);
+   line.append(make('p','',w.definition),star);if(edit){const pencil=btn('tb-icon tb-edit','✎',()=>edit(w.id,l.stage,l.id));pencil.setAttribute('aria-label',w.word+' 원고 편집');line.append(pencil);}right.append(line);
    const examples=make('div','tb-examples');
    for(const e of w.examples){const p=make('p');for(const part of exampleParts(e,w.word,w.pos))p.append(part.hit?make('strong','tb-highlight',part.value):document.createTextNode(part.value));examples.append(p);}right.append(examples);
    if(text(w.explanation)){const explanation=make('div','tb-explanation');explanation.append(make('strong','','추가 설명'),make('p','',w.explanation));right.append(explanation);}
@@ -137,5 +139,5 @@ export async function renderTextbook(root,{games,legacy,initialStage}={}){
   footer.append(btn('tb-action','확인 학습 시작하기 →',()=>{detail(l,'check');top();}));
   shell.append(paper,footer);warn();
  }
- catalog();
+ const selected=initialLesson&&lessons.find(l=>l.id===initialLesson);if(selected){stage=selected.stage;detail(selected);}else catalog();
 }
