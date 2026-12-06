@@ -1,0 +1,7 @@
+{
+  "requestId": "bootstrap",
+  "action": "prepare",
+  "batchId": "science-006",
+  "count": 100,
+  "status": "ready"
+}
