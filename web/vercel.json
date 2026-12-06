@@ -4,11 +4,5 @@
   "outputDirectory": "dist",
   "git": {
     "deploymentEnabled": false
-  },
-  "rewrites": [
-    {
-      "source": "/api/:path*",
-      "destination": "https://geuldam.rhy7228.workers.dev/api/:path*"
-    }
-  ]
+  }
 }
