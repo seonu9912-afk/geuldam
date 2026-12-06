@@ -1,0 +1,19 @@
+name: Textbook import verification
+on:
+  push:
+    branches: ['feat/textbook-import']
+    paths:
+      - 'web/scripts/import-textbook.py'
+      - 'web/scripts/textbook-requirements.txt'
+      - 'web/tests/python/**'
+      - '.github/workflows/textbook-import-verify.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - run: python3 -m pip install -r web/scripts/textbook-requirements.txt
+      - run: python3 -m unittest discover -s web/tests/python -p 'test_*.py'
