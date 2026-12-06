@@ -1,6 +1,7 @@
 {
-  "requestId": "science-006-finalize-01",
-  "action": "finalize",
-  "batchId": "science-006",
-  "status": "verified"
+  "requestId": "literature-007-prepare-01",
+  "action": "prepare",
+  "batchId": "scheduled-47602090016",
+  "count": 100,
+  "status": "ready"
 }
