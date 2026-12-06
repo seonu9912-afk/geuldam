@@ -108,7 +108,7 @@ export async function renderTextbook(root,{games,legacy,initialStage}={}){
   shell.append(nav,heading,tabs);
   const rows=[...l.words].sort((a,b)=>a.order-b.order);
   if(mode==='game'){
-   const panel=make('div','tb-paper');panel.append(make('p','tb-notice','회차별 게임은 준비 중이에요.'));if(games)panel.append(btn('tb-action','기존 어휘 게임',games));shell.append(panel);return;
+   const panel=make('div','tb-paper');if(games)panel.append(btn('tb-action',l.stage+'단계 어휘 게임',()=>games(l.stage)));shell.append(panel);return;
   }
   if(mode==='check'){
    const panel=make('div','tb-paper tb-recall');
