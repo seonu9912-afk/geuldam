@@ -1,8 +1,8 @@
 name: Textbook UI verification
 on:
   push:
-    branches: ['feat/textbook-import']
-    paths: ['web/src/**', 'web/public/textbook/**', 'web/tests/**', 'web/package*.json', 'web/vite.config.js', 'web/vercel.json', '.github/workflows/textbook-ui-verify.yml']
+    branches: ['feat/textbook-import', 'fix/restore-home']
+    paths: ['web/src/**', 'web/public/home-student.png', 'web/public/textbook/**', 'web/tests/**', 'web/package*.json', 'web/vite.config.js', 'web/vercel.json', '.github/workflows/textbook-ui-verify.yml']
 permissions:
   contents: read
 jobs:
