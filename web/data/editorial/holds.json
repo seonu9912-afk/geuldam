@@ -198,6 +198,177 @@
     "reason": "사료로 확인한 역사적 사실을 일컫는 말이다. 논설문의 일반적인 사실과 구별하여 역사 자료 해석 회차에서 검토한다."
   },
   {
+    "batch": "science-006",
+    "sourceId": 31934,
+    "senseIndex": 0,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T05",
+    "reason": "생후 28일의 발달 구분은 보건에서 유용하지만 일반 중학교 어휘보다 육아 전문 용례에 치우친다."
+  },
+  {
+    "batch": "science-006",
+    "sourceId": 26038,
+    "senseIndex": 0,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T31",
+    "reason": "원본은 녹색 조류 자체를 뜻하며 수질 문제에서 말하는 녹조 현상과 구별해야 한다. 학습 뜻의 범위를 추가 대조한다."
+  },
+  {
+    "batch": "science-006",
+    "sourceId": 26296,
+    "senseIndex": 0,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T03",
+    "reason": "기질을 묘사하는 표현이지만 고정된 유형으로 사람을 단정할 위험이 있어 현대 성격 표현과 비교한다."
+  },
+  {
+    "batch": "science-006",
+    "sourceId": 34869,
+    "senseIndex": 0,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T31",
+    "reason": "신경을 자극하는 성질과 생물의 반응 가능성이라는 두 뜻을 구분할 필요가 있어 자극 기본어와 대조한다."
+  },
+  {
+    "batch": "science-006",
+    "sourceId": 37563,
+    "senseIndex": 0,
+    "stage": 3,
+    "decision": "보류",
+    "topic": "S3-T04",
+    "reason": "봄철 피로를 가리키는 일상 건강 표현이나 계절 변화만으로 증상의 원인을 단정하지 않도록 한다."
+  },
+  {
+    "batch": "science-006",
+    "sourceId": 38852,
+    "senseIndex": 0,
+    "stage": 5,
+    "decision": "보류",
+    "topic": "S5-T22",
+    "reason": "신화 속 고유명사이며 교육 심리의 피그말리온 효과와는 원본 뜻이 다르므로 그대로 연결하지 않는다."
+  },
+  {
+    "batch": "science-006",
+    "sourceId": 27897,
+    "senseIndex": 0,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T24",
+    "reason": "섬유 생산과 산업사에서 가치가 있지만 목화와 동일 대상을 가리키므로 기존 후보와 대표 명칭을 비교한다."
+  },
+  {
+    "batch": "science-006",
+    "sourceId": 28146,
+    "senseIndex": 0,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T29",
+    "reason": "원본은 생명이 없는 물질이라는 뜻이어서 탄소 화합물 분류에서 유기물과 대비하는 현대 화학 개념에 바로 연결하기 어렵다."
+  },
+  {
+    "batch": "science-006",
+    "sourceId": 30335,
+    "senseIndex": 0,
+    "stage": 5,
+    "decision": "보류",
+    "topic": "S5-T19",
+    "reason": "배당체의 구체 유형은 전문성이 높고 원본의 인체 독성 단정은 그대로 학습 자료에 쓰기 어렵다."
+  },
+  {
+    "batch": "science-006",
+    "sourceId": 32149,
+    "senseIndex": 0,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T31",
+    "reason": "떡잎 수에 따른 식물 비교는 유용하지만 원본의 전통 분류와 현대 계통 분류를 대조하고 외떡잎식물 후보도 확인한다."
+  },
+  {
+    "batch": "science-006",
+    "sourceId": 33219,
+    "senseIndex": 0,
+    "stage": 5,
+    "decision": "보류",
+    "topic": "S5-T12",
+    "reason": "영원한 삶이라는 철학·종교적 개념은 독해에 쓰이나 불멸과 종교 맥락을 대조해 선정 여부를 결정한다."
+  },
+  {
+    "batch": "science-006",
+    "sourceId": 34245,
+    "senseIndex": 0,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T31",
+    "reason": "생식기관의 해부학적 명칭으로 정확한 성교육에는 의미가 있으나 전체 생식 관련 후보와 함께 배치 필요성을 판단한다."
+  },
+  {
+    "batch": "science-006",
+    "sourceId": 34461,
+    "senseIndex": 0,
+    "stage": 3,
+    "decision": "보류",
+    "topic": "S3-T18",
+    "reason": "발효에 쓰이는 균류의 생활 사례이지만 효모와 동의 관계이므로 대표 표제어를 대조한다."
+  },
+  {
+    "batch": "science-006",
+    "sourceId": 37954,
+    "senseIndex": 1,
+    "stage": 3,
+    "decision": "보류",
+    "topic": "S3-T10",
+    "reason": "서사의 갈등이 최고조에 이르는 뜻은 유용하나 절정이라는 대표 문학 용어와 중복되어 비교 후 선정한다."
+  },
+  {
+    "batch": "science-006",
+    "sourceId": 38833,
+    "senseIndex": 0,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T31",
+    "reason": "현미경 관찰에서 필요한 표본 명칭이지만 현미경·표본·슬라이드 등 일반 용어와 사용 빈도를 대조한다."
+  },
+  {
+    "batch": "science-006",
+    "sourceId": 5239,
+    "senseIndex": 0,
+    "stage": 3,
+    "decision": "보류",
+    "topic": "S3-T18",
+    "reason": "일상에서 균은 폭넓게 쓰이지만 원본의 세균과 균류 설명이 현대 분류와 어긋나는 부분을 대조한다."
+  },
+  {
+    "batch": "science-006",
+    "sourceId": 16281,
+    "senseIndex": 0,
+    "stage": 3,
+    "decision": "보류",
+    "topic": "S3-T18",
+    "reason": "발효와 부패를 설명하는 데 유용하나 세균과 동의 관계이며 원본의 하등 생물 서술은 현대 분류에 맞게 보완해야 한다."
+  },
+  {
+    "batch": "science-006",
+    "sourceId": 25037,
+    "senseIndex": 0,
+    "stage": 4,
+    "decision": "보류",
+    "topic": "S4-T31",
+    "reason": "원본이 세균까지 포함한 하등 식물 분류를 제시해 현대의 균류 개념과 맞지 않는 부분을 먼저 정리한다."
+  },
+  {
+    "batch": "science-006",
+    "sourceId": 23102,
+    "senseIndex": 0,
+    "stage": 3,
+    "decision": "보류",
+    "topic": "S3-T18",
+    "reason": "물고기 움직임을 기관의 기능으로 설명할 수 있으나 지느러미의 기본어와 함께 대표 어휘를 결정한다."
+  },
+  {
     "batch": "spiral-005",
     "sourceId": 770,
     "senseIndex": 1,

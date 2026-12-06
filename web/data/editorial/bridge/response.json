@@ -1,7 +1,6 @@
 {
-  "requestId": "bootstrap",
-  "action": "prepare",
+  "requestId": "science-006-finalize-01",
+  "action": "finalize",
   "batchId": "science-006",
-  "count": 100,
-  "status": "ready"
+  "status": "verified"
 }

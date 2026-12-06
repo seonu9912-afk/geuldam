@@ -1,7 +1,7 @@
 {
   "id": "science-006",
   "owner": "scheduled-editor",
-  "state": "in-review",
+  "state": "verified",
   "sourceIds": [
     2409,
     7437,
@@ -104,6 +104,875 @@
     23171,
     23243
   ],
-  "reviews": [],
-  "lessons": []
+  "reviews": [
+    {
+      "sourceId": 2409,
+      "senseIndex": 2,
+      "stage": 2,
+      "decision": "선정",
+      "topic": "S2-T16",
+      "reason": "살아 있는 동식물이 공유하는 특징을 생명의 개념으로 묶어 관찰하게 한다."
+    },
+    {
+      "sourceId": 7437,
+      "senseIndex": 0,
+      "stage": 2,
+      "decision": "선정",
+      "topic": "S2-T16",
+      "reason": "빛과 물 등 생물이 살아가는 조건을 생물 자체와 구별해 설명하는 기초어다."
+    },
+    {
+      "sourceId": 26033,
+      "senseIndex": 0,
+      "stage": 2,
+      "decision": "제외",
+      "topic": null,
+      "reason": "식재료 이름이며 녹말의 과학 개념과 가루 형태를 별도 핵심어로 가르칠 필요가 낮다."
+    },
+    {
+      "sourceId": 31934,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "보류",
+      "topic": "S4-T05",
+      "reason": "생후 28일의 발달 구분은 보건에서 유용하지만 일반 중학교 어휘보다 육아 전문 용례에 치우친다."
+    },
+    {
+      "sourceId": 35491,
+      "senseIndex": 1,
+      "stage": 3,
+      "decision": "제외",
+      "topic": null,
+      "reason": "녹말과 원본 정의가 동일하다. 전분은 식품 표기에서 만나는 동의어로 설명하고 별도 회차 어휘는 배제한다."
+    },
+    {
+      "sourceId": 30283,
+      "senseIndex": 0,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T21",
+      "reason": "생물 기관과 기계 장치의 기능적 결합을 기술의 인간 적용 및 한계와 연결할 수 있다."
+    },
+    {
+      "sourceId": 14714,
+      "senseIndex": 1,
+      "stage": 3,
+      "decision": "선정",
+      "topic": "S3-T18",
+      "reason": "식물이 만드는 저장 탄수화물을 잎의 활동과 음식의 영양에 연결하는 기본 개념이다."
+    },
+    {
+      "sourceId": 23146,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "선정",
+      "topic": "S3-T03",
+      "reason": "피해와 대비하여 타인에게 해를 끼치는 행위를 갈등 사례에서 특정하는 데 필요하다."
+    },
+    {
+      "sourceId": 23188,
+      "senseIndex": 0,
+      "stage": 5,
+      "decision": "제외",
+      "topic": null,
+      "reason": "특정 기생충 종의 이름으로 기생과 숙주 개념의 일반 학습보다 우선하기 어렵다."
+    },
+    {
+      "sourceId": 25060,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T26",
+      "reason": "도시 확산을 제한하는 공간 정책을 지도와 토지 이용 사례에 연결한다."
+    },
+    {
+      "sourceId": 26038,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "보류",
+      "topic": "S4-T31",
+      "reason": "원본은 녹색 조류 자체를 뜻하며 수질 문제에서 말하는 녹조 현상과 구별해야 한다. 학습 뜻의 범위를 추가 대조한다."
+    },
+    {
+      "sourceId": 26296,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "보류",
+      "topic": "S4-T03",
+      "reason": "기질을 묘사하는 표현이지만 고정된 유형으로 사람을 단정할 위험이 있어 현대 성격 표현과 비교한다."
+    },
+    {
+      "sourceId": 27432,
+      "senseIndex": 0,
+      "stage": 2,
+      "decision": "선정",
+      "topic": "S2-T01",
+      "reason": "일상 디지털 환경에 들어가기 위해 사용자 신원을 확인하는 행동을 설명한다."
+    },
+    {
+      "sourceId": 30741,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "선정",
+      "topic": "S3-T02",
+      "reason": "생활을 유지하는 경제적·실천적 능력을 인물의 가치관과 행동으로 파악할 수 있다."
+    },
+    {
+      "sourceId": 30966,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "제외",
+      "topic": null,
+      "reason": "성격에 관한이라는 파생형으로 성격의 기본 의미에서 추론하기 쉬워 독립 학습 가치가 낮다."
+    },
+    {
+      "sourceId": 31614,
+      "senseIndex": 0,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T20",
+      "reason": "유전적으로 다른 계통과 섞이지 않은 품종 개념을 교배 실험의 전제와 연결한다."
+    },
+    {
+      "sourceId": 31975,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T31",
+      "reason": "생체 물질의 분해와 합성 및 배출을 생명 유지라는 과정으로 연결하는 개념이다."
+    },
+    {
+      "sourceId": 34146,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T02",
+      "reason": "직접 감각으로 확인하기 어려운 상황을 직감하는 심리를 묘사하는 문학·일상 표현이다."
+    },
+    {
+      "sourceId": 34603,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T31",
+      "reason": "이자에서 분비되어 혈당 조절에 관여하는 호르몬의 대표 사례로 몸의 조절 기능을 설명한다."
+    },
+    {
+      "sourceId": 34852,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "선정",
+      "topic": "S3-T18",
+      "reason": "잎에 보이는 맥이 물과 양분의 이동 통로임을 관찰과 기능 설명으로 연결한다."
+    },
+    {
+      "sourceId": 34868,
+      "senseIndex": 1,
+      "stage": 4,
+      "decision": "제외",
+      "topic": null,
+      "reason": "외부 작용에 반응하는 개념을 자극과 반응의 기본형으로 학습하는 편이 효율적이다."
+    },
+    {
+      "sourceId": 34869,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "보류",
+      "topic": "S4-T31",
+      "reason": "신경을 자극하는 성질과 생물의 반응 가능성이라는 두 뜻을 구분할 필요가 있어 자극 기본어와 대조한다."
+    },
+    {
+      "sourceId": 35555,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "제외",
+      "topic": null,
+      "reason": "다른 환경에서 실시하는 특정 훈련 방식으로 운동 일반 개념보다 학습 전이 범위가 좁다."
+    },
+    {
+      "sourceId": 37509,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T01",
+      "reason": "사후에 관등이나 훈장을 올리는 공적 절차를 생전 포상과 구별하여 기사 독해에 활용한다."
+    },
+    {
+      "sourceId": 37510,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "제외",
+      "topic": null,
+      "reason": "추서의 피동형으로 사후 포상이라는 동일 개념을 반복한다."
+    },
+    {
+      "sourceId": 37563,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "보류",
+      "topic": "S3-T04",
+      "reason": "봄철 피로를 가리키는 일상 건강 표현이나 계절 변화만으로 증상의 원인을 단정하지 않도록 한다."
+    },
+    {
+      "sourceId": 37934,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "제외",
+      "topic": null,
+      "reason": "대뇌를 나타내는 명칭으로 교과에서 더 일반적인 대뇌와 함께 설명할 때 충분하다."
+    },
+    {
+      "sourceId": 38852,
+      "senseIndex": 0,
+      "stage": 5,
+      "decision": "보류",
+      "topic": "S5-T22",
+      "reason": "신화 속 고유명사이며 교육 심리의 피그말리온 효과와는 원본 뜻이 다르므로 그대로 연결하지 않는다."
+    },
+    {
+      "sourceId": 23172,
+      "senseIndex": 0,
+      "stage": 5,
+      "decision": "제외",
+      "topic": null,
+      "reason": "케라틴으로 변하는 전문 과정의 피동형으로 각질 및 표피 개념보다 범위가 좁다."
+    },
+    {
+      "sourceId": 23199,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "제외",
+      "topic": null,
+      "reason": "간과 세포의 결합으로 의미를 짐작할 수 있으며 세포의 일반 기능보다 우선하기 어렵다."
+    },
+    {
+      "sourceId": 24731,
+      "senseIndex": 1,
+      "stage": 3,
+      "decision": "제외",
+      "topic": null,
+      "reason": "곤란한 처지를 나타내는 비유 의미는 더 흔하고 강한 구렁텅이와 겹쳐 후자를 대표로 남긴다."
+    },
+    {
+      "sourceId": 24732,
+      "senseIndex": 1,
+      "stage": 3,
+      "decision": "선정",
+      "topic": "S3-T11",
+      "reason": "빠져나오기 어려운 상황을 깊은 구덩이에 비유한 문맥을 해석하는 데 유용하다."
+    },
+    {
+      "sourceId": 25061,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "제외",
+      "topic": null,
+      "reason": "특정 국제단체 명칭으로 환경 운동의 일반 개념보다 우선하지 않는다."
+    },
+    {
+      "sourceId": 25215,
+      "senseIndex": 1,
+      "stage": 3,
+      "decision": "선정",
+      "topic": "S3-T09",
+      "reason": "문제 해결에서 가장 중요한 지점을 가리키는 비유적 뜻으로 활용할 수 있다."
+    },
+    {
+      "sourceId": 25308,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T31",
+      "reason": "한쪽이 이익을 얻고 다른 쪽이 해를 입는 생물 관계를 공생 및 경쟁과 비교한다."
+    },
+    {
+      "sourceId": 25309,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "제외",
+      "topic": null,
+      "reason": "기생의 동사형으로 동일한 생태 관계를 별도 선정하지 않는다."
+    },
+    {
+      "sourceId": 25872,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "제외",
+      "topic": null,
+      "reason": "건축물 내부 마감 재료의 명칭으로 기술 교과의 보편 개념보다 전문 용례가 좁다."
+    },
+    {
+      "sourceId": 26436,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T31",
+      "reason": "간에서 만들어져 지방 소화를 돕는 액체로 소화 기관의 역할을 구분하는 데 쓰인다."
+    },
+    {
+      "sourceId": 26984,
+      "senseIndex": 0,
+      "stage": 5,
+      "decision": "제외",
+      "topic": null,
+      "reason": "동물을 연구하는 학문이라는 합성 의미가 투명하고 생물학의 세부 분야명이다."
+    },
+    {
+      "sourceId": 27897,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "보류",
+      "topic": "S4-T24",
+      "reason": "섬유 생산과 산업사에서 가치가 있지만 목화와 동일 대상을 가리키므로 기존 후보와 대표 명칭을 비교한다."
+    },
+    {
+      "sourceId": 28146,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "보류",
+      "topic": "S4-T29",
+      "reason": "원본은 생명이 없는 물질이라는 뜻이어서 탄소 화합물 분류에서 유기물과 대비하는 현대 화학 개념에 바로 연결하기 어렵다."
+    },
+    {
+      "sourceId": 28464,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "제외",
+      "topic": null,
+      "reason": "미생물학을 연구하는 사람이라는 조합이 투명하며 학문 개념 학습으로 뜻을 추론할 수 있다."
+    },
+    {
+      "sourceId": 29305,
+      "senseIndex": 1,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T05",
+      "reason": "증상이 없는 상태에서도 병원체를 보유할 수 있음을 감염과 발병의 차이로 설명한다."
+    },
+    {
+      "sourceId": 30335,
+      "senseIndex": 0,
+      "stage": 5,
+      "decision": "보류",
+      "topic": "S5-T19",
+      "reason": "배당체의 구체 유형은 전문성이 높고 원본의 인체 독성 단정은 그대로 학습 자료에 쓰기 어렵다."
+    },
+    {
+      "sourceId": 30704,
+      "senseIndex": 0,
+      "stage": 5,
+      "decision": "제외",
+      "topic": null,
+      "reason": "생명을 넋으로 표현하는 드문 문어적 용례로 보편적인 독해 전이성이 낮다."
+    },
+    {
+      "sourceId": 30710,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "제외",
+      "topic": null,
+      "reason": "생명을 살리는 물이라는 비유적 합성어로 문맥에서 추론하기 쉽고 특정 종교 뜻은 별도 보편 선정 필요가 낮다."
+    },
+    {
+      "sourceId": 30747,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "제외",
+      "topic": null,
+      "reason": "생활에 관련된다는 투명한 파생 표현으로 생활 기본어와 중복된다."
+    },
+    {
+      "sourceId": 31016,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T31",
+      "reason": "생물의 생식 관련 신체 특징을 구분하는 교과 개념이며 행동에 대한 낡은 유형화는 그대로 가르치지 않는다."
+    },
+    {
+      "sourceId": 31094,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T31",
+      "reason": "식물 세포 바깥의 구조가 형태 유지 및 보호에 기여함을 세포막과 구별한다."
+    },
+    {
+      "sourceId": 31302,
+      "senseIndex": 0,
+      "stage": 2,
+      "decision": "제외",
+      "topic": null,
+      "reason": "특정 조류 종명으로 관찰 사례는 될 수 있지만 생물 분류 및 생태를 설명하는 핵심어보다 우선하지 않는다."
+    },
+    {
+      "sourceId": 31505,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T31",
+      "reason": "수정이 된 난자가 개체 발육을 시작하는 과정을 생식의 순서와 연결한다."
+    },
+    {
+      "sourceId": 31641,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "제외",
+      "topic": null,
+      "reason": "연수의 별칭으로 호흡과 순환의 신경 조절을 다루되 교과의 대표 명칭을 우선한다."
+    },
+    {
+      "sourceId": 31771,
+      "senseIndex": 1,
+      "stage": 3,
+      "decision": "선정",
+      "topic": "S3-T11",
+      "reason": "열악한 환경이나 처지를 더러운 공간에 빗대는 문학적 표현을 읽을 때 유용하다."
+    },
+    {
+      "sourceId": 31881,
+      "senseIndex": 0,
+      "stage": 5,
+      "decision": "제외",
+      "topic": null,
+      "reason": "식물 연구라는 조합 의미가 투명하며 세부 분야 명칭을 모두 핵심어로 선정할 필요는 낮다."
+    },
+    {
+      "sourceId": 32149,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "보류",
+      "topic": "S4-T31",
+      "reason": "떡잎 수에 따른 식물 비교는 유용하지만 원본의 전통 분류와 현대 계통 분류를 대조하고 외떡잎식물 후보도 확인한다."
+    },
+    {
+      "sourceId": 32183,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "제외",
+      "topic": null,
+      "reason": "담즙과 원본 정의가 동일하다. 쓸개즙은 동의어로 설명하고 별도 선정하지 않는다."
+    },
+    {
+      "sourceId": 32324,
+      "senseIndex": 1,
+      "stage": 3,
+      "decision": "선정",
+      "topic": "S3-T03",
+      "reason": "좋지 않은 인연을 표현하여 인물 관계가 갈등으로 발전하는 맥락을 파악한다."
+    },
+    {
+      "sourceId": 33165,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T31",
+      "reason": "유전 정보를 담은 구조를 세포 분열과 유전의 관계에서 이해하는 데 필요한 핵심어다."
+    },
+    {
+      "sourceId": 33219,
+      "senseIndex": 0,
+      "stage": 5,
+      "decision": "보류",
+      "topic": "S5-T12",
+      "reason": "영원한 삶이라는 철학·종교적 개념은 독해에 쓰이나 불멸과 종교 맥락을 대조해 선정 여부를 결정한다."
+    },
+    {
+      "sourceId": 33360,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "선정",
+      "topic": "S3-T04",
+      "reason": "새로운 환경에 적응하기 위한 안내 및 교육 활동을 생활 속 학교·기관 사례에서 설명한다."
+    },
+    {
+      "sourceId": 34111,
+      "senseIndex": 1,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T31",
+      "reason": "부모의 형질이 자손에게 전해지는 과정을 나타내며 개인의 후천적 변화와 구별한다."
+    },
+    {
+      "sourceId": 34113,
+      "senseIndex": 1,
+      "stage": 4,
+      "decision": "제외",
+      "topic": null,
+      "reason": "유전되다와 과학적 뜻이 겹치며 형질이 전해지는 설명에서 유전되다를 대표로 사용한다."
+    },
+    {
+      "sourceId": 34245,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "보류",
+      "topic": "S4-T31",
+      "reason": "생식기관의 해부학적 명칭으로 정확한 성교육에는 의미가 있으나 전체 생식 관련 후보와 함께 배치 필요성을 판단한다."
+    },
+    {
+      "sourceId": 34461,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "보류",
+      "topic": "S3-T18",
+      "reason": "발효에 쓰이는 균류의 생활 사례이지만 효모와 동의 관계이므로 대표 표제어를 대조한다."
+    },
+    {
+      "sourceId": 35100,
+      "senseIndex": 1,
+      "stage": 5,
+      "decision": "제외",
+      "topic": null,
+      "reason": "배양 과정에 섞인 세균을 뜻하는 전문 용례로 오염과 미생물이라는 일반 개념보다 우선하지 않는다."
+    },
+    {
+      "sourceId": 37749,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "선정",
+      "topic": "S3-T18",
+      "reason": "환경 오염을 줄이는 선택을 판단하고 제품이나 활동의 환경적 특성을 설명하는 데 쓰인다."
+    },
+    {
+      "sourceId": 37954,
+      "senseIndex": 1,
+      "stage": 3,
+      "decision": "보류",
+      "topic": "S3-T10",
+      "reason": "서사의 갈등이 최고조에 이르는 뜻은 유용하나 절정이라는 대표 문학 용어와 중복되어 비교 후 선정한다."
+    },
+    {
+      "sourceId": 38038,
+      "senseIndex": 1,
+      "stage": 5,
+      "decision": "제외",
+      "topic": null,
+      "reason": "특정 감염병 명칭으로 감염·병원체·전염의 일반 학습에 비해 활용 범위가 좁다."
+    },
+    {
+      "sourceId": 38676,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T31",
+      "reason": "포자를 통해 새로운 개체가 생기는 방식을 종자 및 유성 생식과 비교하는 데 쓰인다."
+    },
+    {
+      "sourceId": 38833,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "보류",
+      "topic": "S4-T31",
+      "reason": "현미경 관찰에서 필요한 표본 명칭이지만 현미경·표본·슬라이드 등 일반 용어와 사용 빈도를 대조한다."
+    },
+    {
+      "sourceId": 38855,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "제외",
+      "topic": null,
+      "reason": "혈액의 순환을 가리키는 말로 현대 교과의 대표 표현인 혈액 순환과 겹친다."
+    },
+    {
+      "sourceId": 39016,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T01",
+      "reason": "학교에 보존되는 학생의 등록·변동 기록이라는 행정 개념을 입학과 전학 절차에 연결한다."
+    },
+    {
+      "sourceId": 39506,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "제외",
+      "topic": null,
+      "reason": "동성애자를 지칭하는 표현은 낙인이나 비하로 사용될 수 있어 일반 핵심 학습어로 선정하지 않는다. 생물학의 다른 뜻은 동형 접두 요소 및 별도 전문 개념과 대조할 수 있다."
+    },
+    {
+      "sourceId": 39692,
+      "senseIndex": 1,
+      "stage": 3,
+      "decision": "선정",
+      "topic": "S3-T10",
+      "reason": "죽은 인물이 다시 태어나는 서사 설정을 부활이나 시간 이동과 구별하여 이야기 이해에 활용한다."
+    },
+    {
+      "sourceId": 2449,
+      "senseIndex": 0,
+      "stage": 2,
+      "decision": "선정",
+      "topic": "S2-T03",
+      "reason": "여러 가능성 중 하나를 고르는 행동을 자신의 선택 기준과 함께 말하게 한다."
+    },
+    {
+      "sourceId": 5239,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "보류",
+      "topic": "S3-T18",
+      "reason": "일상에서 균은 폭넓게 쓰이지만 원본의 세균과 균류 설명이 현대 분류와 어긋나는 부분을 대조한다."
+    },
+    {
+      "sourceId": 5413,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "선정",
+      "topic": "S3-T18",
+      "reason": "세포를 이루고 생명 활동에 관여하는 영양소를 식품과 우리 몸의 관계에서 설명한다."
+    },
+    {
+      "sourceId": 6034,
+      "senseIndex": 0,
+      "stage": 2,
+      "decision": "선정",
+      "topic": "S2-T16",
+      "reason": "동물과 식물 등을 살아 있는 대상으로 묶는 공통 범주를 관찰하게 한다."
+    },
+    {
+      "sourceId": 6178,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "선정",
+      "topic": "S3-T01",
+      "reason": "어려운 환경에서 경험하는 심리적·신체적 긴장을 단순한 기분과 구별해 원인을 설명한다."
+    },
+    {
+      "sourceId": 6972,
+      "senseIndex": 1,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T31",
+      "reason": "세대에 걸친 생물의 변화를 개인의 성장 및 일시적 적응과 구별하는 데 필요하다."
+    },
+    {
+      "sourceId": 7382,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T27",
+      "reason": "의지를 가지고 하는 일을 도덕적 판단의 대상으로 읽으며 단순 반응과 구별한다."
+    },
+    {
+      "sourceId": 11604,
+      "senseIndex": 1,
+      "stage": 3,
+      "decision": "선정",
+      "topic": "S3-T18",
+      "reason": "생물이 주변 환경과 맞는 특성을 나타내는 관계를 생활 사례로 설명하되 진화와 혼동하지 않는다."
+    },
+    {
+      "sourceId": 16281,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "보류",
+      "topic": "S3-T18",
+      "reason": "발효와 부패를 설명하는 데 유용하나 세균과 동의 관계이며 원본의 하등 생물 서술은 현대 분류에 맞게 보완해야 한다."
+    },
+    {
+      "sourceId": 17509,
+      "senseIndex": 0,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T20",
+      "reason": "생명 현상을 물질 및 화학 반응의 수준에서 설명하는 학문적 관점을 생리 현상과 연결한다."
+    },
+    {
+      "sourceId": 17983,
+      "senseIndex": 1,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T11",
+      "reason": "여러 의견을 하나로 모아 정리하는 과정은 일방적 결론과 구분되며 토론 및 협의에서 활용된다."
+    },
+    {
+      "sourceId": 19536,
+      "senseIndex": 1,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T29",
+      "reason": "탄소 화합물의 주요 범주를 이해하며 생물체에서만 만들어지는 물질이라는 옛 개념을 구별한다."
+    },
+    {
+      "sourceId": 20273,
+      "senseIndex": 1,
+      "stage": 3,
+      "decision": "제외",
+      "topic": null,
+      "reason": "적응의 피동 파생형으로 생물과 환경의 같은 관계를 반복한다."
+    },
+    {
+      "sourceId": 25037,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "보류",
+      "topic": "S4-T31",
+      "reason": "원본이 세균까지 포함한 하등 식물 분류를 제시해 현대의 균류 개념과 맞지 않는 부분을 먼저 정리한다."
+    },
+    {
+      "sourceId": 31401,
+      "senseIndex": 1,
+      "stage": 4,
+      "decision": "제외",
+      "topic": null,
+      "reason": "의견을 모으는 수렴의 동사형은 선정한 명사와 중복된다. 생물학의 수렴 진화는 별도 용어를 우선 대조한다."
+    },
+    {
+      "sourceId": 31611,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T03",
+      "reason": "환경이나 체계에 맞추어 따르는 태도를 적극적 변화나 저항과 비교할 수 있다."
+    },
+    {
+      "sourceId": 36589,
+      "senseIndex": 0,
+      "stage": 5,
+      "decision": "선정",
+      "topic": "S5-T20",
+      "reason": "특정 종의 분포로 환경 조건을 추론하는 근거와 그 한계를 검토하는 생태 연구 개념이다."
+    },
+    {
+      "sourceId": 23057,
+      "senseIndex": 0,
+      "stage": 2,
+      "decision": "제외",
+      "topic": null,
+      "reason": "물고기를 잡는 조류의 특정 명칭으로 생물 관찰 사례는 가능하나 핵심 개념의 대표어로는 범위가 좁다."
+    },
+    {
+      "sourceId": 23064,
+      "senseIndex": 0,
+      "stage": 2,
+      "decision": "제외",
+      "topic": null,
+      "reason": "특정 침엽수 종명으로 나무 분류 및 환경의 일반 설명을 먼저 익히는 편이 효율적이다."
+    },
+    {
+      "sourceId": 23066,
+      "senseIndex": 0,
+      "stage": 2,
+      "decision": "제외",
+      "topic": null,
+      "reason": "특정 민물고기 이름으로 생물의 생활 조건을 설명하는 핵심 개념보다 활용 범위가 좁다."
+    },
+    {
+      "sourceId": 23102,
+      "senseIndex": 0,
+      "stage": 3,
+      "decision": "보류",
+      "topic": "S3-T18",
+      "reason": "물고기 움직임을 기관의 기능으로 설명할 수 있으나 지느러미의 기본어와 함께 대표 어휘를 결정한다."
+    },
+    {
+      "sourceId": 23103,
+      "senseIndex": 0,
+      "stage": 2,
+      "decision": "제외",
+      "topic": null,
+      "reason": "특정 민물고기의 이름으로 번식 행동의 예시로는 활용할 수 있지만 독립 핵심어로는 좁다."
+    },
+    {
+      "sourceId": 23105,
+      "senseIndex": 0,
+      "stage": 2,
+      "decision": "제외",
+      "topic": null,
+      "reason": "가시와 넝쿨의 투명한 결합으로 각각의 식물 특징을 표현하는 어휘보다 우선하기 어렵다."
+    },
+    {
+      "sourceId": 23118,
+      "senseIndex": 0,
+      "stage": 2,
+      "decision": "선정",
+      "topic": "S2-T15",
+      "reason": "가을에 곡식을 거두는 농경 생활을 계절과 지역의 생활 문화에 연결한다."
+    },
+    {
+      "sourceId": 23171,
+      "senseIndex": 0,
+      "stage": 4,
+      "decision": "선정",
+      "topic": "S4-T31",
+      "reason": "케라틴 성분으로 이루어진 표피 보호 물질이라는 공통 개념을 손톱과 비늘의 구조에 적용한다."
+    },
+    {
+      "sourceId": 23243,
+      "senseIndex": 0,
+      "stage": 2,
+      "decision": "제외",
+      "topic": null,
+      "reason": "특정 하천 어종의 명칭으로 어종 관찰 자료에는 유용하나 일반 어휘 교육에서는 우선도가 낮다."
+    }
+  ],
+  "lessons": [
+    {
+      "topic": "S4-T31",
+      "slot": 1,
+      "title": "세포와 기관에서 생태계까지: 생물이 물질을 얻고 이용하는 과정",
+      "items": [
+        [
+          31094,
+          0
+        ],
+        [
+          3928,
+          4
+        ],
+        [
+          14224,
+          0
+        ],
+        [
+          33178,
+          0
+        ],
+        [
+          19048,
+          0
+        ],
+        [
+          25241,
+          0
+        ],
+        [
+          13871,
+          1
+        ],
+        [
+          31975,
+          0
+        ],
+        [
+          26436,
+          0
+        ],
+        [
+          34603,
+          0
+        ],
+        [
+          16463,
+          1
+        ],
+        [
+          17488,
+          1
+        ],
+        [
+          10302,
+          1
+        ],
+        [
+          16932,
+          0
+        ],
+        [
+          25308,
+          0
+        ]
+      ]
+    }
+  ]
 }
