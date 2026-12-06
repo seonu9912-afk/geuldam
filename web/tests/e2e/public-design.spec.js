@@ -31,3 +31,15 @@ test('unified home, navigation, textbook glossary, growth and information',async
  }
  expect(errors).toEqual([]);
 });
+
+test('original illustrated home remains visible and links to the new textbook',async({page})=>{
+ await page.goto('/');
+ const image=page.locator('.daily-heroart img');
+ await expect(image).toBeVisible();
+ await expect.poll(()=>image.evaluate(img=>img.complete&&img.naturalWidth>0)).toBe(true);
+ await expect(page.getByRole('button',{name:'오늘의 학습 시작 ›',exact:true})).toBeVisible();
+ await expect(page.locator('#textbookWordCount')).toHaveText('3,109개');
+ await expect(page.locator('#homeCompleted')).toHaveText('0회');
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+1)).toBe(true);
+ await page.locator('#startLearn').click();await expect(page.locator('.tb-card').first()).toBeVisible();
+});
