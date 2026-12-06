@@ -1,3 +1,4 @@
+import {scrollContentToTop} from './layout-scroll.js';
 import DATA from './data/game-data.json';
 import { renderGradeCatalog } from './learning/grade-catalog.js';
 import { renderCurriculum } from './learning/curriculum-catalog.js';
@@ -23,7 +24,7 @@ function dailyRecord({word,cat='기타',meaning='',example='',game,correct=null}
 }
 const DAILY_CATS=['국어','사회','과학','예술','생활'];
 const DAILY_NAV=[["home","홈"],["learn","어휘 학습"],["games","어휘 게임"],["record","어휘 도감"],["growth","성장 기록"],["info","정보"]];
-function layout(page){document.body.dataset.page=page;homeBtn.classList.toggle('hidden',DAILY_NAV.some(x=>x[0]===page));homeBtn.textContent=page==='diagnostic'?'홈으로':page==='editor'?'정보':'게임 목록';version.classList.add('hidden');const nav=$('dailyNav');if(nav)for(const b of nav.querySelectorAll('button')){const active=b.dataset.nav===page||(b.dataset.nav==='games'&&['cross','complete','context'].includes(page));b.classList.toggle('active',active);if(active)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');}if(typeof window!=='undefined')window.scrollTo(0,0);}
+function layout(page){document.body.dataset.page=page;homeBtn.classList.toggle('hidden',DAILY_NAV.some(x=>x[0]===page));homeBtn.textContent=page==='diagnostic'?'홈으로':page==='editor'?'정보':'게임 목록';version.classList.add('hidden');const nav=$('dailyNav');if(nav)for(const b of nav.querySelectorAll('button')){const active=b.dataset.nav===page||(b.dataset.nav==='games'&&['cross','complete','context'].includes(page));b.classList.toggle('active',active);if(active)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');}scrollContentToTop();}
 homeBtn.onclick=()=>document.body.dataset.page==='diagnostic'?home():document.body.dataset.page==='editor'?info():games();
 function dailyNav(page){({home,learn,games,record,growth,info})[page]?.();}
 function dailyEl(tag,cls,txt){const el=document.createElement(tag);if(cls)el.className=cls;if(txt!==undefined)el.textContent=txt;return el;}
