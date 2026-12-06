@@ -44,7 +44,7 @@ export async function renderTextbook(root,{games,legacy,initialStage}={}){
   const response=await fetch('/textbook/textbook.json');
   if(!response.ok)throw Error('not available');
   data=validateTextbook(await response.json());
-  if(data.mode!=='release')throw Error('unpublished manuscript');
+  if(data.mode!=='release'&&!(import.meta.env.DEV&&new URLSearchParams(location.search).get('textbookPreview')==='1'))throw Error('unpublished manuscript');
  }catch{
   if(!alive())return;
   shell.replaceChildren(make('p','tb-notice','교재가 아직 준비되지 않았어요.'));
@@ -112,6 +112,7 @@ export async function renderTextbook(root,{games,legacy,initialStage}={}){
    line.append(make('p','',w.definition),star);right.append(line);
    const examples=make('div','tb-examples');
    for(const e of w.examples){const p=make('p');for(const part of exampleParts(e,w.word,w.pos))p.append(part.hit?make('strong','tb-highlight',part.value):document.createTextNode(part.value));examples.append(p);}right.append(examples);
+   if(text(w.explanation)){const explanation=make('div','tb-explanation');explanation.append(make('strong','','추가 설명'),make('p','',w.explanation));right.append(explanation);}
    for(const [key,label] of [['synonyms','유의어'],['antonyms','반의어'],['related','관련 어휘']]){const values=Array.isArray(w[key])?w[key].filter(text):[];if(values.length)right.append(make('p','tb-related',label+' · '+values.join(', ')));}
    article.append(left,right);paper.append(article);
   }
