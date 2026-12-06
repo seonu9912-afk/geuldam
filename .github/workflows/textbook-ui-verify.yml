@@ -1,8 +1,8 @@
 name: Textbook UI verification
 on:
   push:
-    branches: ['feat/textbook-import', 'fix/restore-home', 'fix/stable-scroll', 'fix/crossword-initials']
-    paths: ['web/src/**', 'web/index.html', 'web/public/home-student.png', 'web/public/textbook/**', 'web/tests/**', 'web/package*.json', 'web/vite.config.js', 'web/vercel.json', '.github/workflows/textbook-ui-verify.yml']
+    branches: ['feat/textbook-import', 'fix/restore-home', 'fix/stable-scroll', 'fix/crossword-initials', 'feat/expression-textbook']
+    paths: ['web/src/**', 'web/index.html', 'web/public/home-student.png', 'web/public/textbook/**', 'web/public/expressions/**', 'web/tests/**', 'web/package*.json', 'web/vite.config.js', 'web/vercel.json', '.github/workflows/textbook-ui-verify.yml']
 permissions:
   contents: read
 jobs:
