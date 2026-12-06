@@ -6,7 +6,10 @@
 Node 24. web에서 npm install, npm run dev. npm run test, npm run build, npx playwright install chromium, npm run test:e2e 순으로 확인. 최초 검증 뒤 package-lock.json을 생성하여 검토·커밋하고 npm ci로 전환한다.
 
 ## 배포
-Vercel 프로젝트의 Root Directory: web, Framework: Vite, Output: dist. Git 자동 배포는 비활성화 설정. 검증 완료 전 기존 Cloudflare 운영 URL과 DB는 변경하지 않는다. API는 /api 경로를 기존 Cloudflare Worker로 프록시한다(현재 외부 사전 API 장애 가능). 향후 D1 데이터 연결 이후에 검증한다.
+Vercel 프로젝트의 Root Directory: web, Framework: Vite, Output: dist. Git 자동 배포는 비활성화 설정. 검증 완료 전 기존 Cloudflare 운영 URL과 DB는 변경하지 않는다. 끝말잇기를 제외하면서 외부 사전 API 프록시를 제거했다. 새 프런트엔드는 정적 어휘 자료를 사용한다. 기존 Cloudflare 운영 프로토타입은 변경하지 않는다.
+
+## 게임
+십자말 풀이, 이어 말하기, 문맥의 달인 3종을 제공한다. 기존 게임 데이터는 교재 데이터 연동이 완료될 때까지 유지한다.
 
 ## 데이터 및 개인정보
 사전 원본/교육용 어휘 등급은 버전·출처·동형어번호·의미를 보존하고, 학습 데이터는 별도로 관리한다. 기존 localStorage 키 유지. 단, 브라우저 저장소는 도메인별로 격리되므로 Vercel 전환 전 내보내기/가져오기 또는 별도 이전 절차가 필요하다. 이번 단계에서 회원가입, 학생 정보 수집, 데이터 업로드 및 운영 배포는 하지 않는다.
