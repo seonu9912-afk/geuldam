@@ -322,3 +322,31 @@ body[data-page=context] #app{max-width:880px;margin-inline:auto}
  #dailyNav button{font-size:10px;padding-inline:1px}.daily-header{justify-content:space-between}
 }
 @media(max-width:360px){#dailyNav button{font-size:9px}.home-stage small{font-size:10px}.home-stage strong{font-size:14px}.home-welcome h1{font-size:25px}.home-welcome{gap:8px}}
+
+/* Manuscript editor: the same light textbook visual language, with a compact working table. */
+.editor-page{max-width:1000px;gap:14px}
+.editor-heading{display:flex;align-items:center;gap:10px;min-width:0}.editor-heading h1{font-size:clamp(23px,3vw,30px);margin:0;flex:1}
+.editor-heading>.ghost{font-size:13px;padding:8px 13px;min-height:36px}
+.editor-login{width:min(100%,460px);margin-inline:auto;padding:26px}.editor-login h2{font-size:20px;margin:0 0 16px}
+.editor-form{display:grid;gap:13px}.editor-field{display:grid;gap:5px;font-size:13px;color:#526783;font-weight:650;min-width:0}
+.editor-field input,.editor-field textarea,.editor-filters input,.editor-filters select{display:block;width:100%;min-width:0;padding:11px 13px;border:1px solid #dfe7f3;border-radius:11px;background:white;color:#334155;font:inherit;font-weight:400;font-size:15px;line-height:1.6}
+.editor-field textarea{resize:vertical;min-height:70px;white-space:pre-wrap;overflow-wrap:anywhere}
+.editor-field textarea:focus-visible{outline:2px solid #3973db;outline-offset:2px}
+.editor-notice{margin:0;color:#526d99;font-size:13px;line-height:1.65;overflow-wrap:anywhere}.editor-notice:empty{display:none}
+.editor-filters{display:flex;gap:8px;align-items:center}.editor-filters input{flex:1}.editor-filters select{width:auto;max-width:45%;font-size:13px}
+.editor-list{padding:10px 18px;overflow-x:auto}.editor-list>.simple-note{padding:6px 0}
+.editor-table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px;color:#334155}
+.editor-table th{background:#edf3ff;color:#526d99;text-align:left;font-size:12px;padding:10px 8px;font-weight:700}
+.editor-table th:first-child{width:23%}.editor-table th:nth-child(2){width:23%}.editor-table th:last-child{width:52px;text-align:center}
+.editor-table td{padding:10px 8px;border-bottom:1px solid #eaeff5;vertical-align:middle;overflow-wrap:anywhere}
+.editor-table tbody tr:last-child td{border-bottom:0}.editor-round{font-size:12px;color:#66768e}.editor-word{font-weight:750;color:#3973db}
+.editor-table .tb-icon{width:32px;height:34px;font-size:19px;color:#3973db}
+.editor-detail{max-width:800px;width:100%;margin-inline:auto}.editor-detail h2{margin:4px 0 16px}
+.editor-detail .primary,.editor-login .primary{justify-self:end;padding-inline:24px}
+.editor-history{padding:0 20px}.editor-history>.simple-note{padding:20px 0}.editor-history-row{padding:18px 0;border-bottom:1px solid #eaeff5;display:grid;gap:8px}.editor-history-row:last-child{border-bottom:0}
+.editor-history-head{display:flex;align-items:center;justify-content:space-between;gap:8px}.editor-history-head strong{font-size:18px;color:#3973db}.editor-state{font-size:12px;background:#edf3ff;color:#2d62bc;border-radius:99px;padding:4px 9px}
+.editor-history-content{font-size:14px;line-height:1.65;color:#334155;overflow-wrap:anywhere}.editor-history-content summary{color:#2d62bc;cursor:pointer;font-size:13px}.editor-history-content p{margin:7px 0;white-space:pre-wrap}
+.editor-actions{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}.editor-actions button{font-size:13px;padding:8px 14px}
+.tb-edit{font-size:19px;color:#3973db;flex:0 0 32px;width:32px;height:36px}
+@media print{.tb-edit{display:none!important}}
+@media(max-width:780px){.editor-page{gap:10px}.editor-list{padding:7px 10px}.editor-table{font-size:12px}.editor-table th,.editor-table td{padding:8px 5px}.editor-table th:first-child{width:24%}.editor-table th:nth-child(2){width:22%}.editor-table th:last-child{width:36px}.editor-round{font-size:11px}.editor-table .tb-icon{width:28px}.editor-history{padding:0 14px}.editor-detail .primary,.editor-login .primary{justify-self:stretch}.editor-field input,.editor-field textarea{font-size:16px}.editor-heading .ghost{font-size:12px;padding:7px 10px}}
