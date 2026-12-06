@@ -1,3 +1,4 @@
+import {scrollContentToTop} from '../layout-scroll.js';
 import {validateBank,newSession,pickItem,recordAnswer,placement,shouldFinish,startStage,MAX_ITEMS} from './diagnostic-engine.js';
 const el=(tag,cls,label)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(label!==undefined)n.textContent=label;return n};
 const button=(cls,label,fn)=>{const n=el('button',cls,label);n.type='button';n.onclick=fn;return n};
@@ -5,7 +6,7 @@ export function renderDiagnostic(root,{home,learn}={}){
  const shell=el('section','diagnostic-shell');root.replaceChildren(shell);
  let school=null,grade=null,bank=null,session=null,busy=false;
  const alive=()=>shell.parentNode===root;
- const top=()=>window.scrollTo(0,0);
+ const top=scrollContentToTop;
  function panel(title){
   shell.replaceChildren();const p=el('div','diagnostic-card'),h=el('h1','diagnostic-title',title);p.append(h);shell.append(p);return p;
  }

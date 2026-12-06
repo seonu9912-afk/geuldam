@@ -1,3 +1,4 @@
+import {scrollContentToTop} from '../layout-scroll.js';
 // Textbook UI: release data is independent of the legacy dictionary.
 import {editorConfig,publishedEdits,mergePublished} from './editor-api.js';
 const KEY='dailyvocab.textbook.v1';
@@ -75,7 +76,7 @@ export async function renderTextbook(root,{games,legacy,initialStage,initialLess
  let warning=false;
  function save(id,patch){if(!setWordProgress(progress,id,patch))warning=true;}
  function warn(){if(warning)shell.append(make('p','tb-notice','이 브라우저에 학습 기록을 저장하지 못했어요.'));}
- function top(){if(typeof window!=='undefined')window.scrollTo(0,0);}
+ function top(){scrollContentToTop();}
  function catalog(){
   shell.replaceChildren();
   const tabs=make('div','tb-stages');tabs.setAttribute('aria-label','학습 단계');
