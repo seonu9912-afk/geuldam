@@ -50,3 +50,16 @@ test('optional explanation appears only on entries with authored content',async(
  await expect(page.locator('.tb-explanation')).toHaveCount(1);
  await expect(page.locator('.tb-explanation')).toContainText('오늘의 바로 다음 날을 뜻해요.');
 });
+
+test('actual fifth-review textbook renders all five stage counts',async({page})=>{
+ await page.goto('/');await page.locator('#dailyNav [data-nav="learn"]').click();
+ for(const [stage,lessons,words] of [[1,40,230],[2,41,323],[3,42,407],[4,82,1184],[5,75,965]]){
+  await page.getByRole('button',{name:stage+'단계',exact:true}).click();
+  await expect(page.locator('.tb-card')).toHaveCount(lessons);
+  await expect(page.locator('.tb-summary')).toContainText(lessons+'회차 · '+words.toLocaleString('ko-KR')+'개 어휘');
+ }
+ await page.getByRole('button',{name:'1단계',exact:true}).click();
+ await page.locator('.tb-card').first().click();
+ await expect(page.locator('.tb-entry')).toHaveCount(6);
+ await expect(page.locator('.tb-entry').first()).toContainText('정수리');
+});
