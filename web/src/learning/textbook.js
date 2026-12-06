@@ -17,6 +17,24 @@ export function validateTextbook(data){
  }
  return data;
 }
+// The distribution manifest authorizes rendering; source editorial status remains unchanged.
+export async function loadTextbook(fetcher=globalThis.fetch){
+ const response=await fetcher('/textbook/textbook.json');
+ if(!response.ok)throw Error('not available');
+ const data=await response.json();
+ if(!Array.isArray(data.stageFiles))return validateTextbook(data);
+ if(data.schemaVersion!==1||data.mode!=='release'||data.stageFiles.length!==5)throw Error('invalid manifest');
+ const files=data.stageFiles;
+ if(!files.every((file,i)=>file.path==='stage-'+(i+1)+'.json'&&Number.isInteger(file.lessons)&&Number.isInteger(file.words)))throw Error('invalid stage manifest');
+ const stages=await Promise.all(files.map(async(file,i)=>{
+  const response=await fetcher('/textbook/'+file.path);
+  if(!response.ok)throw Error('missing stage');
+  const stage=validateTextbook(await response.json());
+  if(stage.lessons.some(l=>l.stage!==i+1)||stage.lessons.length!==file.lessons||stage.lessons.reduce((n,l)=>n+l.words.length,0)!==file.words)throw Error('stage mismatch');
+  return stage.lessons;
+ }));
+ return validateTextbook({...data,lessons:stages.flat()});
+}
 export function readTextbookProgress(storage){try{const p=JSON.parse((storage??globalThis.localStorage).getItem(KEY)||'null');if(p?.version===1&&p.entries&&typeof p.entries==='object'&&!Array.isArray(p.entries))return p;}catch{}return {version:1,entries:{}};}
 export function lessonComplete(l,p){return l.words.length>0&&l.words.every(w=>p.entries['w:'+w.id]?.checked===true);}
 export function setWordProgress(p,id,patch,storage){const key='w:'+id;p.entries[key]={...p.entries[key],...patch};try{(storage??globalThis.localStorage).setItem(KEY,JSON.stringify(p));return true;}catch{return false;}}
@@ -41,9 +59,7 @@ export async function renderTextbook(root,{games,legacy,initialStage}={}){
  shell.append(make('p','tb-notice','교재를 불러오는 중…'));
  let data;
  try{
-  const response=await fetch('/textbook/textbook.json');
-  if(!response.ok)throw Error('not available');
-  data=validateTextbook(await response.json());
+  data=await loadTextbook();
   if(data.mode!=='release'&&!(import.meta.env.DEV&&new URLSearchParams(location.search).get('textbookPreview')==='1'))throw Error('unpublished manuscript');
  }catch{
   if(!alive())return;
