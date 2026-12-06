@@ -40,3 +40,13 @@ test('unpublished textbook does not expose draft content',async({page})=>{
  await page.getByRole('button',{name:'기존 어휘 자료'}).click();
  await expect(page.getByRole('button',{name:'공식 등급별 어휘'})).toBeVisible();
 });
+
+test('optional explanation appears only on entries with authored content',async({page})=>{
+ const fixture=structuredClone(sample);fixture.lessons[0].words[0].explanation='오늘의 바로 다음 날을 뜻해요.';
+ await page.route('**/textbook/textbook.json',r=>r.fulfill({json:fixture}));
+ await page.goto('/');await page.locator('#dailyNav [data-nav="learn"]').click();
+ await page.getByRole('button',{name:'1단계',exact:true}).click();
+ await page.getByRole('button',{name:/시간/}).first().click();
+ await expect(page.locator('.tb-explanation')).toHaveCount(1);
+ await expect(page.locator('.tb-explanation')).toContainText('오늘의 바로 다음 날을 뜻해요.');
+});
