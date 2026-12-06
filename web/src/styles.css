@@ -350,3 +350,5 @@ body[data-page=context] #app{max-width:880px;margin-inline:auto}
 .tb-edit{font-size:19px;color:#3973db;flex:0 0 32px;width:32px;height:36px}
 @media print{.tb-edit{display:none!important}}
 @media(max-width:780px){.editor-page{gap:10px}.editor-list{padding:7px 10px}.editor-table{font-size:12px}.editor-table th,.editor-table td{padding:8px 5px}.editor-table th:first-child{width:24%}.editor-table th:nth-child(2){width:22%}.editor-table th:last-child{width:36px}.editor-round{font-size:11px}.editor-table .tb-icon{width:28px}.editor-history{padding:0 14px}.editor-detail .primary,.editor-login .primary{justify-self:stretch}.editor-field input,.editor-field textarea{font-size:16px}.editor-heading .ghost{font-size:12px;padding:7px 10px}}
+
+.daily-brandicon{background:none!important;box-shadow:none!important;padding:0!important;display:grid;place-items:center}.daily-brandicon svg{width:100%;height:100%}
