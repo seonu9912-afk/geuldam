@@ -33,7 +33,8 @@ export function exampleParts(sentence,word,pos=''){
  return out;
 }
 let stage=1;
-export async function renderTextbook(root,{games,legacy}={}){
+export async function renderTextbook(root,{games,legacy,initialStage}={}){
+ if(Number.isInteger(initialStage)&&initialStage>=1&&initialStage<=5)stage=initialStage;
  const shell=make('section','tb-shell');
  root.replaceChildren(shell);
  const alive=()=>shell.parentNode===root;
