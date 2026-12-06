@@ -173,9 +173,15 @@ function select(i,k,focus=false){if(!p[i])return;cancelCheck();if(composing)retu
 function moveClue(delta){if(composing||!p.length)return;for(let step=1;step<=p.length;step++){const i=(selected+delta*step+p.length*2)%p.length;if(!solved.has(i)){select(i,null,true);return}}select((selected+delta+p.length)%p.length,null,true);}
 function build(){
  cells=new Map();cellEls=new Map();for(let i=0;i<p.length;i++){const w=p[i];for(let j=0;j<w.a.length;j++){const k=pos(w,j);if(!cells.has(k))cells.set(k,[]);cells.get(k).push({i,j});}}
- board.style.setProperty('--cols',N);board.replaceChildren();const nums=new Map(p.map(w=>[pos(w,0),w.n]));
- for(let r=0;r<N;r++)for(let c=0;c<N;c++){const k=r+','+c,entries=cells.get(k);if(!entries){const el=document.createElement('div');el.className='blank';board.append(el);continue}
- const el=document.createElement('button');el.type='button';el.className='cell';el.tabIndex=-1;el.setAttribute('aria-label',(r+1)+'행 '+(c+1)+'열');if(nums.has(k)){const b=document.createElement('b');b.textContent=nums.get(k);el.append(b)}const letter=document.createElement('span');letter.className='cross-letter';el.append(letter);cellEls.set(k,el);
+ // Crop unused outer rows and columns, and render only actual answer cells.
+ const positions=[...cells.keys()].map(k=>k.split(',').map(Number));
+ const minR=Math.min(...positions.map(([r])=>r)),maxR=Math.max(...positions.map(([r])=>r));
+ const minC=Math.min(...positions.map(([,c])=>c)),maxC=Math.max(...positions.map(([,c])=>c));
+ const displayRows=maxR-minR+1,displayCols=maxC-minC+1;
+ board.style.setProperty('--cols',displayCols);board.style.setProperty('--rows',displayRows);
+ board.replaceChildren();const nums=new Map(p.map(w=>[pos(w,0),w.n]));
+ for(let r=minR;r<=maxR;r++)for(let c=minC;c<=maxC;c++){const k=r+','+c,entries=cells.get(k);if(!entries)continue;
+ const el=document.createElement('button');el.type='button';el.className='cell';el.style.gridRow=String(r-minR+1);el.style.gridColumn=String(c-minC+1);el.tabIndex=-1;el.setAttribute('aria-label',(r+1)+'행 '+(c+1)+'열');if(nums.has(k)){const b=document.createElement('b');b.textContent=nums.get(k);el.append(b)}const letter=document.createElement('span');letter.className='cross-letter';el.append(letter);cellEls.set(k,el);
  el.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse')e.preventDefault();});
  el.onclick=()=>{if(composing)return;const current=entries.find(x=>x.i===selected);const next=(current&&entries.length>1&&lastClicked===k?entries.find(x=>x.i!==selected&&!solved.has(x.i)):null)||current||entries.find(x=>!solved.has(x.i))||entries[0];select(next.i,k,true);lastClicked=k;};
  board.append(el);}
@@ -198,7 +204,7 @@ function reset(){cancelCheck();composing=false;p=[];drafts=new Map();entry.value
  p=next;previous=signature(p);selected=0;solved=new Set();fixed=new Map();drafts=new Map();hints=cfg.hints;usedHints=0;mistakes=0;started=Date.now();activeKey=pos(p[0],0);lastWrong='';lastClicked='';
  if(level==='easy'){for(const w of p){const key=pos(w,0);if(!fixed.has(key)&&p.every(other=>[...other.a].some((_,j)=>{const k=pos(other,j);return k!==key&&!fixed.has(k)})))fixed.set(key,w.a[0]);}}
  const themed=p.filter(w=>w.cat===category).length;
- $('crossLevelNote').textContent=N+'×'+N+' · '+p.length+'개 낱말 · '+(category==='종합'?'여러 분야':category+' '+themed+'개 + 다른 분야 '+(p.length-themed)+'개')+' · '+(level==='easy'?'일부 첫 글자 공개 / 힌트 무제한':level==='normal'?'힌트 3회':'문맥·개념 단서 일부 / 힌트 없음');
+ $('crossLevelNote').textContent=p.length+'개 낱말 · '+(category==='종합'?'여러 분야':category+' '+themed+'개 + 다른 분야 '+(p.length-themed)+'개')+' · '+(level==='easy'?'일부 첫 글자 공개 / 힌트 무제한':level==='normal'?'힌트 3회':'문맥·개념 단서 일부 / 힌트 없음');
  $('newPuzzle').disabled=false;$('crossInput').value='';build();},20);}
 $('newPuzzle').onclick=reset;$('category').onchange=reset;$('crossLevel').onchange=reset;
 $('crossHint').onclick=()=>{if(composing||!p.length||hints===0||solved.has(selected))return;cancelCheck();const w=p[selected],ks=keys(w),i=ks.findIndex(k=>!fixed.has(k));if(i<0){confirm(true);return;}const before=getProjection().display;fixed.set(ks[i],w.a[i]);if(hints!==Infinity)hints--;usedHints++;const rest=ks.map((k,j)=>fixed.has(k)?'':before[j]||'').join('');entry.value=rest;drafts.set(selected,rest);updateCells();renderDetails();msg('한 글자를 공개했어요.');entry.focus({preventScroll:true});scheduleCheck();};
